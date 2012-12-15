@@ -29,6 +29,18 @@
 		22201F5A167BEF610059BE4F /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 22201F27167BEF610059BE4F /* Foundation.framework */; };
 		22201F62167BEF610059BE4F /* InfoPlist.strings in Resources */ = {isa = PBXBuildFile; fileRef = 22201F60167BEF610059BE4F /* InfoPlist.strings */; };
 		22201F65167BEF610059BE4F /* RouteTheMusicTests.m in Sources */ = {isa = PBXBuildFile; fileRef = 22201F64167BEF610059BE4F /* RouteTheMusicTests.m */; };
+		22759874167BF21300748EC1 /* QuartzCore.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 22759873167BF21300748EC1 /* QuartzCore.framework */; };
+		22759877167BF21800748EC1 /* CoreLocation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 22759876167BF21800748EC1 /* CoreLocation.framework */; };
+		2275987E167BF49600748EC1 /* libCloudMadeApi.a in Frameworks */ = {isa = PBXBuildFile; fileRef = 2275987D167BF49600748EC1 /* libCloudMadeApi.a */; };
+		2275987F167BF49600748EC1 /* libCloudMadeApi.a in Frameworks */ = {isa = PBXBuildFile; fileRef = 2275987D167BF49600748EC1 /* libCloudMadeApi.a */; };
+		22759881167BF4EA00748EC1 /* libProj4.a in Frameworks */ = {isa = PBXBuildFile; fileRef = 22759880167BF4EA00748EC1 /* libProj4.a */; };
+		22759882167BF4EA00748EC1 /* libProj4.a in Frameworks */ = {isa = PBXBuildFile; fileRef = 22759880167BF4EA00748EC1 /* libProj4.a */; };
+		22759884167BF4F700748EC1 /* libMapView.a in Frameworks */ = {isa = PBXBuildFile; fileRef = 22759883167BF4F700748EC1 /* libMapView.a */; };
+		22759885167BF4F700748EC1 /* libMapView.a in Frameworks */ = {isa = PBXBuildFile; fileRef = 22759883167BF4F700748EC1 /* libMapView.a */; };
+		22759887167BF55600748EC1 /* libsqlite3.dylib in Frameworks */ = {isa = PBXBuildFile; fileRef = 22759886167BF55600748EC1 /* libsqlite3.dylib */; };
+		22759888167BF55600748EC1 /* libsqlite3.dylib in Frameworks */ = {isa = PBXBuildFile; fileRef = 22759886167BF55600748EC1 /* libsqlite3.dylib */; };
+		2275988A167BFBA300748EC1 /* marker-blue.png in Resources */ = {isa = PBXBuildFile; fileRef = 22759889167BFBA300748EC1 /* marker-blue.png */; };
+		2275988B167BFBA300748EC1 /* marker-blue.png in Resources */ = {isa = PBXBuildFile; fileRef = 22759889167BFBA300748EC1 /* marker-blue.png */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
@@ -52,25 +64,32 @@
 		22201F33167BEF610059BE4F /* RouteTheMusic-Prefix.pch */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = "RouteTheMusic-Prefix.pch"; sourceTree = "<group>"; };
 		22201F34167BEF610059BE4F /* RTMAppDelegate.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = RTMAppDelegate.h; sourceTree = "<group>"; };
 		22201F35167BEF610059BE4F /* RTMAppDelegate.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = RTMAppDelegate.m; sourceTree = "<group>"; };
-		22201F37167BEF610059BE4F /* Default.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = Default.png; sourceTree = "<group>"; };
-		22201F39167BEF610059BE4F /* Default@2x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "Default@2x.png"; sourceTree = "<group>"; };
-		22201F3B167BEF610059BE4F /* Default-568h@2x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "Default-568h@2x.png"; sourceTree = "<group>"; };
+		22201F37167BEF610059BE4F /* Default.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; name = Default.png; path = RouteTheMusic/Default.png; sourceTree = "<group>"; };
+		22201F39167BEF610059BE4F /* Default@2x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; name = "Default@2x.png"; path = "RouteTheMusic/Default@2x.png"; sourceTree = "<group>"; };
+		22201F3B167BEF610059BE4F /* Default-568h@2x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; name = "Default-568h@2x.png"; path = "RouteTheMusic/Default-568h@2x.png"; sourceTree = "<group>"; };
 		22201F3E167BEF610059BE4F /* en */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = en; path = en.lproj/MainStoryboard_iPhone.storyboard; sourceTree = "<group>"; };
 		22201F41167BEF610059BE4F /* en */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = en; path = en.lproj/MainStoryboard_iPad.storyboard; sourceTree = "<group>"; };
 		22201F43167BEF610059BE4F /* RTMFirstViewController.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = RTMFirstViewController.h; sourceTree = "<group>"; };
 		22201F44167BEF610059BE4F /* RTMFirstViewController.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = RTMFirstViewController.m; sourceTree = "<group>"; };
-		22201F46167BEF610059BE4F /* first.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = first.png; sourceTree = "<group>"; };
-		22201F48167BEF610059BE4F /* first@2x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "first@2x.png"; sourceTree = "<group>"; };
+		22201F46167BEF610059BE4F /* first.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; name = first.png; path = RouteTheMusic/first.png; sourceTree = "<group>"; };
+		22201F48167BEF610059BE4F /* first@2x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; name = "first@2x.png"; path = "RouteTheMusic/first@2x.png"; sourceTree = "<group>"; };
 		22201F4A167BEF610059BE4F /* RTMSecondViewController.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = RTMSecondViewController.h; sourceTree = "<group>"; };
 		22201F4B167BEF610059BE4F /* RTMSecondViewController.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = RTMSecondViewController.m; sourceTree = "<group>"; };
-		22201F4D167BEF610059BE4F /* second.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = second.png; sourceTree = "<group>"; };
-		22201F4F167BEF610059BE4F /* second@2x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "second@2x.png"; sourceTree = "<group>"; };
+		22201F4D167BEF610059BE4F /* second.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; name = second.png; path = RouteTheMusic/second.png; sourceTree = "<group>"; };
+		22201F4F167BEF610059BE4F /* second@2x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; name = "second@2x.png"; path = "RouteTheMusic/second@2x.png"; sourceTree = "<group>"; };
 		22201F56167BEF610059BE4F /* RouteTheMusicTests.octest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = RouteTheMusicTests.octest; sourceTree = BUILT_PRODUCTS_DIR; };
 		22201F57167BEF610059BE4F /* SenTestingKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = SenTestingKit.framework; path = Library/Frameworks/SenTestingKit.framework; sourceTree = DEVELOPER_DIR; };
 		22201F5F167BEF610059BE4F /* RouteTheMusicTests-Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = "RouteTheMusicTests-Info.plist"; sourceTree = "<group>"; };
 		22201F61167BEF610059BE4F /* en */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = en; path = en.lproj/InfoPlist.strings; sourceTree = "<group>"; };
 		22201F63167BEF610059BE4F /* RouteTheMusicTests.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = RouteTheMusicTests.h; sourceTree = "<group>"; };
 		22201F64167BEF610059BE4F /* RouteTheMusicTests.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = RouteTheMusicTests.m; sourceTree = "<group>"; };
+		22759873167BF21300748EC1 /* QuartzCore.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = QuartzCore.framework; path = System/Library/Frameworks/QuartzCore.framework; sourceTree = SDKROOT; };
+		22759876167BF21800748EC1 /* CoreLocation.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = CoreLocation.framework; path = System/Library/Frameworks/CoreLocation.framework; sourceTree = SDKROOT; };
+		2275987D167BF49600748EC1 /* libCloudMadeApi.a */ = {isa = PBXFileReference; lastKnownFileType = archive.ar; name = libCloudMadeApi.a; path = ../CloudMade/lib/CloudMade/libCloudMadeApi.a; sourceTree = "<group>"; };
+		22759880167BF4EA00748EC1 /* libProj4.a */ = {isa = PBXFileReference; lastKnownFileType = archive.ar; name = libProj4.a; path = ../CloudMade/lib/Proj4/libProj4.a; sourceTree = "<group>"; };
+		22759883167BF4F700748EC1 /* libMapView.a */ = {isa = PBXFileReference; lastKnownFileType = archive.ar; name = libMapView.a; path = "../CloudMade/lib/route-me/libMapView.a"; sourceTree = "<group>"; };
+		22759886167BF55600748EC1 /* libsqlite3.dylib */ = {isa = PBXFileReference; lastKnownFileType = "compiled.mach-o.dylib"; name = libsqlite3.dylib; path = ../../../../usr/lib/libsqlite3.dylib; sourceTree = "<group>"; };
+		22759889167BFBA300748EC1 /* marker-blue.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; name = "marker-blue.png"; path = "RouteTheMusic/Images/marker-blue.png"; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -78,9 +97,15 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				22759877167BF21800748EC1 /* CoreLocation.framework in Frameworks */,
+				22759874167BF21300748EC1 /* QuartzCore.framework in Frameworks */,
 				22201F26167BEF610059BE4F /* UIKit.framework in Frameworks */,
 				22201F28167BEF610059BE4F /* Foundation.framework in Frameworks */,
 				22201F2A167BEF610059BE4F /* CoreGraphics.framework in Frameworks */,
+				2275987E167BF49600748EC1 /* libCloudMadeApi.a in Frameworks */,
+				22759881167BF4EA00748EC1 /* libProj4.a in Frameworks */,
+				22759884167BF4F700748EC1 /* libMapView.a in Frameworks */,
+				22759887167BF55600748EC1 /* libsqlite3.dylib in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -91,6 +116,10 @@
 				22201F58167BEF610059BE4F /* SenTestingKit.framework in Frameworks */,
 				22201F59167BEF610059BE4F /* UIKit.framework in Frameworks */,
 				22201F5A167BEF610059BE4F /* Foundation.framework in Frameworks */,
+				2275987F167BF49600748EC1 /* libCloudMadeApi.a in Frameworks */,
+				22759882167BF4EA00748EC1 /* libProj4.a in Frameworks */,
+				22759885167BF4F700748EC1 /* libMapView.a in Frameworks */,
+				22759888167BF55600748EC1 /* libsqlite3.dylib in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -104,6 +133,7 @@
 				22201F5D167BEF610059BE4F /* RouteTheMusicTests */,
 				22201F24167BEF610059BE4F /* Frameworks */,
 				22201F22167BEF610059BE4F /* Products */,
+				2275988C167BFBB100748EC1 /* Images */,
 			);
 			sourceTree = "<group>";
 		};
@@ -119,6 +149,12 @@
 		22201F24167BEF610059BE4F /* Frameworks */ = {
 			isa = PBXGroup;
 			children = (
+				22759886167BF55600748EC1 /* libsqlite3.dylib */,
+				22759880167BF4EA00748EC1 /* libProj4.a */,
+				2275987D167BF49600748EC1 /* libCloudMadeApi.a */,
+				22759883167BF4F700748EC1 /* libMapView.a */,
+				22759876167BF21800748EC1 /* CoreLocation.framework */,
+				22759873167BF21300748EC1 /* QuartzCore.framework */,
 				22201F25167BEF610059BE4F /* UIKit.framework */,
 				22201F27167BEF610059BE4F /* Foundation.framework */,
 				22201F29167BEF610059BE4F /* CoreGraphics.framework */,
@@ -136,12 +172,8 @@
 				22201F40167BEF610059BE4F /* MainStoryboard_iPad.storyboard */,
 				22201F43167BEF610059BE4F /* RTMFirstViewController.h */,
 				22201F44167BEF610059BE4F /* RTMFirstViewController.m */,
-				22201F46167BEF610059BE4F /* first.png */,
-				22201F48167BEF610059BE4F /* first@2x.png */,
 				22201F4A167BEF610059BE4F /* RTMSecondViewController.h */,
 				22201F4B167BEF610059BE4F /* RTMSecondViewController.m */,
-				22201F4D167BEF610059BE4F /* second.png */,
-				22201F4F167BEF610059BE4F /* second@2x.png */,
 				22201F2C167BEF610059BE4F /* Supporting Files */,
 			);
 			path = RouteTheMusic;
@@ -154,9 +186,6 @@
 				22201F2E167BEF610059BE4F /* InfoPlist.strings */,
 				22201F31167BEF610059BE4F /* main.m */,
 				22201F33167BEF610059BE4F /* RouteTheMusic-Prefix.pch */,
-				22201F37167BEF610059BE4F /* Default.png */,
-				22201F39167BEF610059BE4F /* Default@2x.png */,
-				22201F3B167BEF610059BE4F /* Default-568h@2x.png */,
 			);
 			name = "Supporting Files";
 			sourceTree = "<group>";
@@ -178,6 +207,21 @@
 				22201F60167BEF610059BE4F /* InfoPlist.strings */,
 			);
 			name = "Supporting Files";
+			sourceTree = "<group>";
+		};
+		2275988C167BFBB100748EC1 /* Images */ = {
+			isa = PBXGroup;
+			children = (
+				22201F37167BEF610059BE4F /* Default.png */,
+				22201F39167BEF610059BE4F /* Default@2x.png */,
+				22201F3B167BEF610059BE4F /* Default-568h@2x.png */,
+				22201F46167BEF610059BE4F /* first.png */,
+				22201F48167BEF610059BE4F /* first@2x.png */,
+				22201F4D167BEF610059BE4F /* second.png */,
+				22201F4F167BEF610059BE4F /* second@2x.png */,
+				22759889167BFBA300748EC1 /* marker-blue.png */,
+			);
+			name = Images;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
@@ -262,6 +306,7 @@
 				22201F49167BEF610059BE4F /* first@2x.png in Resources */,
 				22201F4E167BEF610059BE4F /* second.png in Resources */,
 				22201F50167BEF610059BE4F /* second@2x.png in Resources */,
+				2275988A167BFBA300748EC1 /* marker-blue.png in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -270,6 +315,7 @@
 			buildActionMask = 2147483647;
 			files = (
 				22201F62167BEF610059BE4F /* InfoPlist.strings in Resources */,
+				2275988B167BFBA300748EC1 /* marker-blue.png in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -379,7 +425,7 @@
 				GCC_WARN_ABOUT_RETURN_TYPE = YES;
 				GCC_WARN_UNINITIALIZED_AUTOS = YES;
 				GCC_WARN_UNUSED_VARIABLE = YES;
-				IPHONEOS_DEPLOYMENT_TARGET = 6.0;
+				IPHONEOS_DEPLOYMENT_TARGET = 5.0;
 				ONLY_ACTIVE_ARCH = YES;
 				SDKROOT = iphoneos;
 				TARGETED_DEVICE_FAMILY = "1,2";
@@ -401,7 +447,7 @@
 				GCC_WARN_ABOUT_RETURN_TYPE = YES;
 				GCC_WARN_UNINITIALIZED_AUTOS = YES;
 				GCC_WARN_UNUSED_VARIABLE = YES;
-				IPHONEOS_DEPLOYMENT_TARGET = 6.0;
+				IPHONEOS_DEPLOYMENT_TARGET = 5.0;
 				OTHER_CFLAGS = "-DNS_BLOCK_ASSERTIONS=1";
 				SDKROOT = iphoneos;
 				TARGETED_DEVICE_FAMILY = "1,2";
@@ -414,7 +460,19 @@
 			buildSettings = {
 				GCC_PRECOMPILE_PREFIX_HEADER = YES;
 				GCC_PREFIX_HEADER = "RouteTheMusic/RouteTheMusic-Prefix.pch";
+				HEADER_SEARCH_PATHS = (
+					"$(SRCROOT)/../CloudMade/inc/CloudMade",
+					"$(SRCROOT)/../CloudMade/inc/Proj4",
+					"$(SRCROOT)/../CloudMade/inc/route-me",
+				);
 				INFOPLIST_FILE = "RouteTheMusic/RouteTheMusic-Info.plist";
+				IPHONEOS_DEPLOYMENT_TARGET = 5.0;
+				LIBRARY_SEARCH_PATHS = (
+					"$(SRCROOT)/../CloudMade/lib/CloudMade",
+					"$(SRCROOT)/../CloudMade/lib/Proj4",
+					"$(SRCROOT)/../CloudMade/lib/route-me",
+				);
+				OTHER_LDFLAGS = "";
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				WRAPPER_EXTENSION = app;
 			};
@@ -425,7 +483,19 @@
 			buildSettings = {
 				GCC_PRECOMPILE_PREFIX_HEADER = YES;
 				GCC_PREFIX_HEADER = "RouteTheMusic/RouteTheMusic-Prefix.pch";
+				HEADER_SEARCH_PATHS = (
+					"$(SRCROOT)/../CloudMade/inc/CloudMade",
+					"$(SRCROOT)/../CloudMade/inc/Proj4",
+					"$(SRCROOT)/../CloudMade/inc/route-me",
+				);
 				INFOPLIST_FILE = "RouteTheMusic/RouteTheMusic-Info.plist";
+				IPHONEOS_DEPLOYMENT_TARGET = 5.0;
+				LIBRARY_SEARCH_PATHS = (
+					"$(SRCROOT)/../CloudMade/lib/CloudMade",
+					"$(SRCROOT)/../CloudMade/lib/Proj4",
+					"$(SRCROOT)/../CloudMade/lib/route-me",
+				);
+				OTHER_LDFLAGS = "";
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				WRAPPER_EXTENSION = app;
 			};
@@ -442,6 +512,13 @@
 				GCC_PRECOMPILE_PREFIX_HEADER = YES;
 				GCC_PREFIX_HEADER = "RouteTheMusic/RouteTheMusic-Prefix.pch";
 				INFOPLIST_FILE = "RouteTheMusicTests/RouteTheMusicTests-Info.plist";
+				LIBRARY_SEARCH_PATHS = (
+					"$(inherited)",
+					"\"$(SRCROOT)/../CloudMade/lib/CloudMade\"",
+					"\"$(SRCROOT)/../CloudMade/lib/Proj4\"",
+					"\"$(SRCROOT)/../CloudMade/lib/route-me\"",
+				);
+				OTHER_LDFLAGS = "";
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				TEST_HOST = "$(BUNDLE_LOADER)";
 				WRAPPER_EXTENSION = octest;
@@ -459,6 +536,13 @@
 				GCC_PRECOMPILE_PREFIX_HEADER = YES;
 				GCC_PREFIX_HEADER = "RouteTheMusic/RouteTheMusic-Prefix.pch";
 				INFOPLIST_FILE = "RouteTheMusicTests/RouteTheMusicTests-Info.plist";
+				LIBRARY_SEARCH_PATHS = (
+					"$(inherited)",
+					"\"$(SRCROOT)/../CloudMade/lib/CloudMade\"",
+					"\"$(SRCROOT)/../CloudMade/lib/Proj4\"",
+					"\"$(SRCROOT)/../CloudMade/lib/route-me\"",
+				);
+				OTHER_LDFLAGS = "";
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				TEST_HOST = "$(BUNDLE_LOADER)";
 				WRAPPER_EXTENSION = octest;
@@ -484,6 +568,7 @@
 				22201F6A167BEF610059BE4F /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
 		};
 		22201F6B167BEF610059BE4F /* Build configuration list for PBXNativeTarget "RouteTheMusicTests" */ = {
 			isa = XCConfigurationList;
@@ -492,6 +577,7 @@
 				22201F6D167BEF610059BE4F /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
 		};
 /* End XCConfigurationList section */
 	};

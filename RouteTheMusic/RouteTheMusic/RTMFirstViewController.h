@@ -7,7 +7,10 @@
 //
 
 #import <UIKit/UIKit.h>
+#import "RMMapView.h"
 
 @interface RTMFirstViewController : UIViewController
+
+@property IBOutlet RMMapView* mapView;
 
 @end
