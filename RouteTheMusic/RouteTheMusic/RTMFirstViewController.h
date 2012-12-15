@@ -8,9 +8,12 @@
 
 #import <UIKit/UIKit.h>
 #import "RMMapView.h"
+#import "GeocoderManager.h"
 
-@interface RTMFirstViewController : UIViewController
+@interface RTMFirstViewController : UIViewController <GeoCoderDelegate, UISearchBarDelegate>
 
-@property IBOutlet RMMapView* mapView;
+@property (weak, nonatomic) IBOutlet RMMapView* mapView;
+@property (strong, nonatomic) GeocoderManager* geocoder;
+@property (weak, nonatomic) IBOutlet UISearchBar *searchBar;
 
 @end

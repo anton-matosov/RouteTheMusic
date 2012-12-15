@@ -9,6 +9,9 @@
 #import "RTMFirstViewController.h"
 #import "RMCloudMadeMapSource.h"
 #import "RMMarkerManager.h"
+#import "Location.h"
+
+NSString* apiKey = @"c58b66906d4e4e29b1fd1bb9685034cb";
 
 @interface RTMFirstViewController ()
 
@@ -17,17 +20,28 @@
 @implementation RTMFirstViewController
 
 @synthesize mapView = _mapView;
+@synthesize geocoder = _geocoder;
+@synthesize searchBar = _searchBar;
+
+-(GeocoderManager*) geocoder
+{
+  if ( ! _geocoder)
+  {
+    _geocoder = [[GeocoderManager alloc] initWithApikey:apiKey searchFor:nil];
+    _geocoder.delegate = self;
+  }
+  return _geocoder;
+}
 
 -(void)viewDidLoad
 {
   [super viewDidLoad];
   [RMMapView class];
+  self.searchBar.delegate = self;
 	
   NSLog(@"View did load");
 	// init CloudMade tilesourse
-	id cmTilesource = [[RMCloudMadeMapSource alloc]
-                     initWithAccessKey:@"c58b66906d4e4e29b1fd1bb9685034cb"
-                     styleNumber:1];
+	id cmTilesource = [[RMCloudMadeMapSource alloc] initWithAccessKey:apiKey styleNumber:1];
 	
 	// have to initialize the RMMapContents object explicitly if we want it to use a particular tilesource
 	id content = [[RMMapContents alloc] initWithView:self.mapView tilesource: cmTilesource];
@@ -62,4 +76,38 @@
   [self.mapView didReceiveMemoryWarning];
 }
 
+- (void)searchBarSearchButtonClicked:(UISearchBar *)lSearchBar
+{
+  NSLog(@"Search started");
+  [UIApplication sharedApplication].networkActivityIndicatorVisible = YES;
+  [self.geocoder addSearchTask:[self.searchBar text]];
+  //searchHelper.hidden = YES;
+  [self.searchBar resignFirstResponder];
+}
+
+-(void) searchIsFinished:(NSArray*) results inBounds:(BBox*) bounds
+{
+  [self.mapView.contents.markerManager removeMarkers];
+  CLLocationCoordinate2D markerPosition;
+  for(Location* location in results)
+  {
+    markerPosition.latitude = location.fLatitude;
+    markerPosition.longitude = location.fLongitude;
+    [self addMarkerAt:markerPosition];
+  }
+  
+  if(bounds)
+  {
+    CLLocationCoordinate2D ne = {bounds.northernLatitude, bounds.easternLongitude};
+    CLLocationCoordinate2D sw = {bounds.southernLatitude, bounds.westernLongitude};
+    [self.mapView.contents zoomWithLatLngBoundsNorthEast:ne SouthWest:sw];
+  }
+  
+  [UIApplication sharedApplication].networkActivityIndicatorVisible = NO;
+}
+
+- (void)viewDidUnload {
+  [self setSearchBar:nil];
+  [super viewDidUnload];
+}
 @end
