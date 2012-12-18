@@ -7,6 +7,12 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
+		2203FE88167FCD04000B82EE /* current-location-blue.png in Resources */ = {isa = PBXBuildFile; fileRef = 2203FE85167FCD04000B82EE /* current-location-blue.png */; };
+		2203FE89167FCD04000B82EE /* maps.png in Resources */ = {isa = PBXBuildFile; fileRef = 2203FE86167FCD04000B82EE /* maps.png */; };
+		2203FE8A167FCD04000B82EE /* Music.png in Resources */ = {isa = PBXBuildFile; fileRef = 2203FE87167FCD04000B82EE /* Music.png */; };
+		2203FE8D167FCD5B000B82EE /* maps2.png in Resources */ = {isa = PBXBuildFile; fileRef = 2203FE8C167FCD5B000B82EE /* maps2.png */; };
+		2203FE94167FD006000B82EE /* marker-bubble-azure-32.png in Resources */ = {isa = PBXBuildFile; fileRef = 2203FE92167FD006000B82EE /* marker-bubble-azure-32.png */; };
+		2203FE95167FD006000B82EE /* marker-bubble-azure-64.png in Resources */ = {isa = PBXBuildFile; fileRef = 2203FE93167FD006000B82EE /* marker-bubble-azure-64.png */; };
 		22201F26167BEF610059BE4F /* UIKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 22201F25167BEF610059BE4F /* UIKit.framework */; };
 		22201F28167BEF610059BE4F /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 22201F27167BEF610059BE4F /* Foundation.framework */; };
 		22201F2A167BEF610059BE4F /* CoreGraphics.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 22201F29167BEF610059BE4F /* CoreGraphics.framework */; };
@@ -63,7 +69,13 @@
 /* End PBXContainerItemProxy section */
 
 /* Begin PBXFileReference section */
-		22201F21167BEF610059BE4F /* RouteTheMusic.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = RouteTheMusic.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		2203FE85167FCD04000B82EE /* current-location-blue.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; name = "current-location-blue.png"; path = "RouteTheMusic/Images/current-location-blue.png"; sourceTree = "<group>"; };
+		2203FE86167FCD04000B82EE /* maps.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; name = maps.png; path = RouteTheMusic/Images/maps.png; sourceTree = "<group>"; };
+		2203FE87167FCD04000B82EE /* Music.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; name = Music.png; path = RouteTheMusic/Images/Music.png; sourceTree = "<group>"; };
+		2203FE8C167FCD5B000B82EE /* maps2.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; name = maps2.png; path = RouteTheMusic/Images/maps2.png; sourceTree = "<group>"; };
+		2203FE92167FD006000B82EE /* marker-bubble-azure-32.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; name = "marker-bubble-azure-32.png"; path = "RouteTheMusic/Images/marker-bubble-azure-32.png"; sourceTree = "<group>"; };
+		2203FE93167FD006000B82EE /* marker-bubble-azure-64.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; name = "marker-bubble-azure-64.png"; path = "RouteTheMusic/Images/marker-bubble-azure-64.png"; sourceTree = "<group>"; };
+		22201F21167BEF610059BE4F /* Route The Music.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "Route The Music.app"; sourceTree = BUILT_PRODUCTS_DIR; };
 		22201F25167BEF610059BE4F /* UIKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = UIKit.framework; path = System/Library/Frameworks/UIKit.framework; sourceTree = SDKROOT; };
 		22201F27167BEF610059BE4F /* Foundation.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Foundation.framework; path = System/Library/Frameworks/Foundation.framework; sourceTree = SDKROOT; };
 		22201F29167BEF610059BE4F /* CoreGraphics.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = CoreGraphics.framework; path = System/Library/Frameworks/CoreGraphics.framework; sourceTree = SDKROOT; };
@@ -83,7 +95,7 @@
 		22201F57167BEF610059BE4F /* SenTestingKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = SenTestingKit.framework; path = Library/Frameworks/SenTestingKit.framework; sourceTree = DEVELOPER_DIR; };
 		22201F5F167BEF610059BE4F /* RouteTheMusicTests-Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = "RouteTheMusicTests-Info.plist"; sourceTree = "<group>"; };
 		22201F61167BEF610059BE4F /* en */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = en; path = en.lproj/InfoPlist.strings; sourceTree = "<group>"; };
-		22201F63167BEF610059BE4F /* RouteTheMusicTests.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = RouteTheMusicTests.h; sourceTree = "<group>"; };
+		22201F63167BEF610059BE4F /* RouteTheMusicTests.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; name = RouteTheMusicTests.h; path = RouteTheMusicTests/RouteTheMusicTests.h; sourceTree = SOURCE_ROOT; };
 		22201F64167BEF610059BE4F /* RouteTheMusicTests.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = RouteTheMusicTests.m; sourceTree = "<group>"; };
 		22759873167BF21300748EC1 /* QuartzCore.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = QuartzCore.framework; path = System/Library/Frameworks/QuartzCore.framework; sourceTree = SDKROOT; };
 		22759876167BF21800748EC1 /* CoreLocation.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = CoreLocation.framework; path = System/Library/Frameworks/CoreLocation.framework; sourceTree = SDKROOT; };
@@ -152,7 +164,7 @@
 		22201F22167BEF610059BE4F /* Products */ = {
 			isa = PBXGroup;
 			children = (
-				22201F21167BEF610059BE4F /* RouteTheMusic.app */,
+				22201F21167BEF610059BE4F /* Route The Music.app */,
 				22201F56167BEF610059BE4F /* RouteTheMusicTests.octest */,
 			);
 			name = Products;
@@ -226,6 +238,12 @@
 			isa = PBXGroup;
 			children = (
 				227598A8167C006400748EC1 /* marker-blue.png */,
+				2203FE85167FCD04000B82EE /* current-location-blue.png */,
+				2203FE92167FD006000B82EE /* marker-bubble-azure-32.png */,
+				2203FE93167FD006000B82EE /* marker-bubble-azure-64.png */,
+				2203FE86167FCD04000B82EE /* maps.png */,
+				2203FE8C167FCD5B000B82EE /* maps2.png */,
+				2203FE87167FCD04000B82EE /* Music.png */,
 				2275988D167BFC9100748EC1 /* Default-568h@2x.png */,
 				2275988E167BFC9100748EC1 /* Default.png */,
 				2275988F167BFC9100748EC1 /* Default@2x.png */,
@@ -240,9 +258,9 @@
 /* End PBXGroup section */
 
 /* Begin PBXNativeTarget section */
-		22201F20167BEF610059BE4F /* RouteTheMusic */ = {
+		22201F20167BEF610059BE4F /* Route The Music */ = {
 			isa = PBXNativeTarget;
-			buildConfigurationList = 22201F68167BEF610059BE4F /* Build configuration list for PBXNativeTarget "RouteTheMusic" */;
+			buildConfigurationList = 22201F68167BEF610059BE4F /* Build configuration list for PBXNativeTarget "Route The Music" */;
 			buildPhases = (
 				22201F1D167BEF610059BE4F /* Sources */,
 				22201F1E167BEF610059BE4F /* Frameworks */,
@@ -252,9 +270,9 @@
 			);
 			dependencies = (
 			);
-			name = RouteTheMusic;
+			name = "Route The Music";
 			productName = RouteTheMusic;
-			productReference = 22201F21167BEF610059BE4F /* RouteTheMusic.app */;
+			productReference = 22201F21167BEF610059BE4F /* Route The Music.app */;
 			productType = "com.apple.product-type.application";
 		};
 		22201F55167BEF610059BE4F /* RouteTheMusicTests */ = {
@@ -298,7 +316,7 @@
 			projectDirPath = "";
 			projectRoot = "";
 			targets = (
-				22201F20167BEF610059BE4F /* RouteTheMusic */,
+				22201F20167BEF610059BE4F /* Route The Music */,
 				22201F55167BEF610059BE4F /* RouteTheMusicTests */,
 			);
 		};
@@ -320,6 +338,12 @@
 				227598A1167BFC9100748EC1 /* second.png in Resources */,
 				227598A3167BFC9100748EC1 /* second@2x.png in Resources */,
 				227598A9167C006400748EC1 /* marker-blue.png in Resources */,
+				2203FE88167FCD04000B82EE /* current-location-blue.png in Resources */,
+				2203FE89167FCD04000B82EE /* maps.png in Resources */,
+				2203FE8A167FCD04000B82EE /* Music.png in Resources */,
+				2203FE8D167FCD5B000B82EE /* maps2.png in Resources */,
+				2203FE94167FD006000B82EE /* marker-bubble-azure-32.png in Resources */,
+				2203FE95167FD006000B82EE /* marker-bubble-azure-64.png in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -382,7 +406,7 @@
 /* Begin PBXTargetDependency section */
 		22201F5C167BEF610059BE4F /* PBXTargetDependency */ = {
 			isa = PBXTargetDependency;
-			target = 22201F20167BEF610059BE4F /* RouteTheMusic */;
+			target = 22201F20167BEF610059BE4F /* Route The Music */;
 			targetProxy = 22201F5B167BEF610059BE4F /* PBXContainerItemProxy */;
 		};
 /* End PBXTargetDependency section */
@@ -492,8 +516,13 @@
 					"$(SRCROOT)/../CloudMade/lib/Proj4",
 					"$(SRCROOT)/../CloudMade/lib/route-me",
 				);
-				OTHER_LDFLAGS = "-all_load";
+				OTHER_LDFLAGS = (
+					"-all_load",
+					"-v",
+				);
 				PRODUCT_NAME = "$(TARGET_NAME)";
+				VALID_ARCHS = armv7;
+				"VALID_ARCHS[sdk=*]" = armv7;
 				WRAPPER_EXTENSION = app;
 			};
 			name = Debug;
@@ -515,8 +544,12 @@
 					"$(SRCROOT)/../CloudMade/lib/Proj4",
 					"$(SRCROOT)/../CloudMade/lib/route-me",
 				);
-				OTHER_LDFLAGS = "-all_load";
+				OTHER_LDFLAGS = (
+					"-all_load",
+					"-v",
+				);
 				PRODUCT_NAME = "$(TARGET_NAME)";
+				VALID_ARCHS = armv7;
 				WRAPPER_EXTENSION = app;
 			};
 			name = Release;
@@ -581,7 +614,7 @@
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
-		22201F68167BEF610059BE4F /* Build configuration list for PBXNativeTarget "RouteTheMusic" */ = {
+		22201F68167BEF610059BE4F /* Build configuration list for PBXNativeTarget "Route The Music" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
 				22201F69167BEF610059BE4F /* Debug */,

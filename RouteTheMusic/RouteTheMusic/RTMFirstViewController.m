@@ -9,6 +9,7 @@
 #import "RTMFirstViewController.h"
 #import "RMCloudMadeMapSource.h"
 #import "RMMarkerManager.h"
+#import "GeocoderManager.h"
 #import "Location.h"
 
 NSString* apiKey = @"c58b66906d4e4e29b1fd1bb9685034cb";
@@ -19,9 +20,7 @@ NSString* apiKey = @"c58b66906d4e4e29b1fd1bb9685034cb";
 
 @implementation RTMFirstViewController
 
-@synthesize mapView = _mapView;
-@synthesize geocoder = _geocoder;
-@synthesize searchBar = _searchBar;
+#pragma mark Properties
 
 -(GeocoderManager*) geocoder
 {
@@ -32,6 +31,30 @@ NSString* apiKey = @"c58b66906d4e4e29b1fd1bb9685034cb";
   }
   return _geocoder;
 }
+
+-(CMRoutingManager*) routingManager
+{
+  if ( ! _routingManager)
+  {
+    _routingManager = [[CMRoutingManager alloc] initWithMapView:self.mapView tokenManager:[[TokenManager alloc] init]];;
+    _routingManager.delegate = self;
+  }
+  return _routingManager;
+}
+
+-(CLLocationManager*) locationManager
+{
+  if ( ! _locationManager)
+  {
+    _locationManager = [CLLocationManager new];
+    _locationManager.delegate = self;
+    
+    _locationManager.desiredAccuracy = kCLLocationAccuracyNearestTenMeters;//kCLLocationAccuracyBestForNavigation;
+  }
+  return _locationManager;
+}
+
+#pragma mark View Load/Unload
 
 -(void)viewDidLoad
 {
@@ -48,24 +71,33 @@ NSString* apiKey = @"c58b66906d4e4e29b1fd1bb9685034cb";
 	(void)content;
   
 	//Set Map For Some initial location (by Default Sydney, Australia - RouteMe author's place)
-	CLLocationCoordinate2D initLocation;
+	CLLocationCoordinate2D initLocation = self.locationManager.location.coordinate;
 	// somewhere in London...
 	// Web PermLink: http://maps.cloudmade.com/?lat=51.51383&lng=-0.127523&zoom=16&styleId=1&opened_tab=0
-	initLocation.longitude = -0.127523;
-	initLocation.latitude  = 51.51383;
+	//initLocation.longitude = -0.127523;
+	//initLocation.latitude  = 51.51383;
 	
 	// point map to location and set apropriate zoom
 	[self.mapView moveToLatLong: initLocation];
 	[self.mapView.contents setZoom: 15];
   
-  [self addMarkerAt:initLocation];
+  self.currentLocation = [self addMarkerAt:initLocation];
+  
+  [self.locationManager startUpdatingLocation];
 }
 
--(void) addMarkerAt:(CLLocationCoordinate2D) markerPosition
+-(RMMarker *) addMarkerAt:(CLLocationCoordinate2D) markerPosition
 {
-  UIImage *blueMarkerImage = [UIImage imageNamed:@"marker-blue.png"];
+  UIImage *blueMarkerImage = [UIImage imageNamed:@"marker-bubble-azure-32.png"];
   RMMarker *newMarker = [[RMMarker alloc] initWithUIImage:blueMarkerImage anchorPoint:CGPointMake(.5, 1.)];
   [self.mapView.contents.markerManager addMarker:newMarker AtLatLong:markerPosition];
+  
+  return newMarker;
+}
+
+- (void)viewDidUnload {
+  [self setSearchBar:nil];
+  [super viewDidUnload];
 }
 
 - (void)didReceiveMemoryWarning
@@ -76,17 +108,39 @@ NSString* apiKey = @"c58b66906d4e4e29b1fd1bb9685034cb";
   [self.mapView didReceiveMemoryWarning];
 }
 
-- (void)searchBarSearchButtonClicked:(UISearchBar *)lSearchBar
+#pragma mark Current location
+
+- (void)locationManager:(CLLocationManager *)manager
+    didUpdateToLocation:(CLLocation *)newLocation
+           fromLocation:(CLLocation *)oldLocation
 {
-  NSLog(@"Search started");
+  if ( ! self.currentLocation)
+  {
+    self.currentLocation = [self addMarkerAt:newLocation.coordinate];
+  }
+  else
+  {
+    [self.mapView.contents.markerManager moveMarker:self.currentLocation AtLatLon:newLocation.coordinate];
+  }
+  
+  
+	[self.mapView moveToLatLong:newLocation.coordinate];
+}
+
+#pragma mark Geo-seraching
+
+- (void)searchBarSearchButtonClicked:(UISearchBar *)searchBar
+{
+  NSLog(@"Search was started");
   [UIApplication sharedApplication].networkActivityIndicatorVisible = YES;
-  [self.geocoder addSearchTask:[self.searchBar text]];
+  [self.geocoder addSearchTask:[searchBar text]];
   //searchHelper.hidden = YES;
-  [self.searchBar resignFirstResponder];
+  [searchBar resignFirstResponder];
 }
 
 -(void) searchIsFinished:(NSArray*) results inBounds:(BBox*) bounds
 {
+  NSLog(@"Search is finished");
   [self.mapView.contents.markerManager removeMarkers];
   CLLocationCoordinate2D markerPosition;
   for(Location* location in results)
@@ -105,9 +159,35 @@ NSString* apiKey = @"c58b66906d4e4e29b1fd1bb9685034cb";
   
   [UIApplication sharedApplication].networkActivityIndicatorVisible = NO;
 }
+//
+//#pragma mark GeoCoderDelegate
+//-(void) searchIsFinished:(NSArray*) results inBounds:(BBox*) bounds
+//{
+//  [self.mapView.contents.markerManager removeMarkers];
+//  CLLocationCoordinate2D markerPosition;
+//  if([results count])
+//  {
+//    Location* location = [results objectAtIndex:0];
+//    if(location)
+//    {
+//      markerPosition.latitude = location.fLatitude;
+//      markerPosition.longitude = location.fLongitude;
+//      int sg = segmentedControl.selectedSegmentIndex;
+//      [self.routingManager findRouteFrom:[GPSFixManager shareSingleton].gpsPosition to:markerPosition onVehicle:sg];
+//    }
+//  }
+//  else
+//  {
+//    UIAlertView* alert = [[UIAlertView alloc] initWithTitle:@"" message:@"Destination couldn't be found!" delegate:nil cancelButtonTitle:@"OK" otherButtonTitles:nil];
+//    [alert show];
+//  }
+//  
+//  // [UIApplication sharedApplication].networkActivityIndicatorVisible = NO;
+//}
 
-- (void)viewDidUnload {
-  [self setSearchBar:nil];
-  [super viewDidUnload];
+-(void) routeDidFind:(CMRoute*) route summary:(CMRouteSummary*) routeSummary
+{
+  
 }
+
 @end

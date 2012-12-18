@@ -15,8 +15,8 @@
             <BuildableReference
                BuildableIdentifier = "primary"
                BlueprintIdentifier = "22201F20167BEF610059BE4F"
-               BuildableName = "RouteTheMusic.app"
-               BlueprintName = "RouteTheMusic"
+               BuildableName = "Route The Music.app"
+               BlueprintName = "Route The Music"
                ReferencedContainer = "container:RouteTheMusic.xcodeproj">
             </BuildableReference>
          </BuildActionEntry>
@@ -43,8 +43,8 @@
          <BuildableReference
             BuildableIdentifier = "primary"
             BlueprintIdentifier = "22201F20167BEF610059BE4F"
-            BuildableName = "RouteTheMusic.app"
-            BlueprintName = "RouteTheMusic"
+            BuildableName = "Route The Music.app"
+            BlueprintName = "Route The Music"
             ReferencedContainer = "container:RouteTheMusic.xcodeproj">
          </BuildableReference>
       </MacroExpansion>
@@ -62,8 +62,8 @@
          <BuildableReference
             BuildableIdentifier = "primary"
             BlueprintIdentifier = "22201F20167BEF610059BE4F"
-            BuildableName = "RouteTheMusic.app"
-            BlueprintName = "RouteTheMusic"
+            BuildableName = "Route The Music.app"
+            BlueprintName = "Route The Music"
             ReferencedContainer = "container:RouteTheMusic.xcodeproj">
          </BuildableReference>
       </BuildableProductRunnable>
@@ -80,8 +80,8 @@
          <BuildableReference
             BuildableIdentifier = "primary"
             BlueprintIdentifier = "22201F20167BEF610059BE4F"
-            BuildableName = "RouteTheMusic.app"
-            BlueprintName = "RouteTheMusic"
+            BuildableName = "Route The Music.app"
+            BlueprintName = "Route The Music"
             ReferencedContainer = "container:RouteTheMusic.xcodeproj">
          </BuildableReference>
       </BuildableProductRunnable>
