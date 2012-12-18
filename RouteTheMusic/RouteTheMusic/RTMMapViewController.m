@@ -35,6 +35,9 @@
 -(void)viewDidLoad
 {
   [super viewDidLoad];
+  (void)self.currentLocation; //initialize ASAP to get current location
+  
+  self.tabBarController.delegate = self;
   
 	// init CloudMade tilesourse
 	id cmTilesource = [[RMCloudMadeMapSource alloc] initWithAccessKey:apiKey styleNumber:1];
@@ -49,21 +52,15 @@
                            withLocation:self.currentLocation
                               withImage:[UIImage imageNamed:@"current-location-blue.png"]
                         withAnchorPoint:CGPointMake(.5, .5)];
-
-  [self.currentLocationMarker showOnMap];
-  self.currentLocationMarker.autoMove = YES;
-  
-  /*
-	CLLocationCoordinate2D initLocation = self.locationManager.location.coordinate;
-	
-	// point map to location and set apropriate zoom
-	[self.mapView moveToLatLong: initLocation];
-  
-  self.currentLocation = [self addMarkerAt:initLocation];
-  
-  [self.locationManager startUpdatingLocation];
-*/
 }
 
+-(void)tabBarController:(UITabBarController *)tabBarController
+didSelectViewController:(UIViewController *)viewController
+{
+  if (viewController == self)
+  {
+    [self.currentLocationMarker showOnMap];
+  }
+}
 
 @end

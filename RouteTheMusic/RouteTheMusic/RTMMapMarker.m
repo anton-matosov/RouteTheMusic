@@ -12,6 +12,7 @@
 @interface RTMMapMarker ()
 
 @property (weak, nonatomic) RMMapView* mapView;
+@property (nonatomic) BOOL singleShotUpdate;
 
 @end
 
@@ -31,6 +32,7 @@
   if (self)
   {
     currentLocation.delegate = self;
+    self.singleShotUpdate = YES;
   }
   
   return self;
@@ -66,9 +68,10 @@
     [self.mapView.contents.markerManager moveMarker:self.marker AtLatLon:position];
   }
   
-  if (self.autoMove)
+  if (self.autoMove || self.singleShotUpdate)
   {
     [self showOnMap];
+    self.singleShotUpdate = NO;
   }
 }
 

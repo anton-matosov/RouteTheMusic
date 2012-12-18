@@ -11,7 +11,7 @@
 #import "RTMMapMarker.h"
 #import "RTMCurrentLocation.h"
 
-@interface RTMMapViewController : UIViewController
+@interface RTMMapViewController : UIViewController<UITabBarControllerDelegate>
 
 @property (weak, nonatomic) IBOutlet RMMapView* mapView;
 @property (weak, nonatomic) IBOutlet UISearchBar *searchBar;
