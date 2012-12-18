@@ -17,7 +17,6 @@
       GeoCoderDelegate
     , CMRoutingManagerDelegate
     , UISearchBarDelegate
-    , CLLocationManagerDelegate
   >
 
 @property (weak, nonatomic) IBOutlet RMMapView* mapView;
@@ -25,7 +24,6 @@
 
 @property (strong, nonatomic) GeocoderManager* geocoder;
 @property (strong, nonatomic) CMRoutingManager* routingManager;
-@property (strong, nonatomic) CLLocationManager* locationManager;
 @property (strong, nonatomic) RMMarker* currentLocation;
 
 @end

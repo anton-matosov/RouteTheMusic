@@ -1,0 +1,81 @@
+//
+//  RTMMapMarker.m
+//  RouteTheMusic
+//
+//  Created by Anton Matosov on 12/18/12.
+//  Copyright (c) 2012 Anton Matosov. All rights reserved.
+//
+
+#import "RTMMapMarker.h"
+#import <RMMarkerManager.h>
+
+@interface RTMMapMarker ()
+
+@property (weak, nonatomic) RMMapView* mapView;
+
+@end
+
+@implementation RTMMapMarker
+
+
+-(id) initWithMapView:(RMMapView*) mapView
+         withLocation:(RTMCurrentLocation*) currentLocation
+            withImage:(UIImage*) image
+      withAnchorPoint:(CGPoint) anchorPoint
+{
+  self = [self initWithMapView:mapView
+                    atPosition:currentLocation.location.coordinate
+                     withImage:image
+               withAnchorPoint:anchorPoint];
+  
+  if (self)
+  {
+    currentLocation.delegate = self;
+  }
+  
+  return self;
+}
+
+-(id) initWithMapView:(RMMapView*) mapView
+           atPosition:(CLLocationCoordinate2D) position
+            withImage:(UIImage*) image
+      withAnchorPoint:(CGPoint) anchorPoint;
+{
+  self = [self init];
+  if ( ! self) {
+    return self;
+  }
+  
+  self.mapView = mapView;
+  self.marker = [[RMMarker alloc] initWithUIImage:image anchorPoint:anchorPoint];
+  [mapView.contents.markerManager addMarker:self.marker AtLatLong:position];
+  
+  return self;
+}
+
+-(void)locationChanged:(RTMCurrentLocation *)currentLocation
+{
+  self.position = currentLocation.location.coordinate;
+}
+
+-(void)setPosition:(CLLocationCoordinate2D)position
+{
+  _position = position;
+  if (self.marker)
+  {
+    [self.mapView.contents.markerManager moveMarker:self.marker AtLatLon:position];
+  }
+  
+  if (self.autoMove)
+  {
+    [self showOnMap];
+  }
+}
+
+-(void) showOnMap
+{
+  [self.mapView moveToLatLong:self.position];
+}
+
+
+@end

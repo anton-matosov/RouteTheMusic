@@ -12,7 +12,11 @@
 		2203FE8A167FCD04000B82EE /* Music.png in Resources */ = {isa = PBXBuildFile; fileRef = 2203FE87167FCD04000B82EE /* Music.png */; };
 		2203FE8D167FCD5B000B82EE /* maps2.png in Resources */ = {isa = PBXBuildFile; fileRef = 2203FE8C167FCD5B000B82EE /* maps2.png */; };
 		2203FE94167FD006000B82EE /* marker-bubble-azure-32.png in Resources */ = {isa = PBXBuildFile; fileRef = 2203FE92167FD006000B82EE /* marker-bubble-azure-32.png */; };
-		2203FE95167FD006000B82EE /* marker-bubble-azure-64.png in Resources */ = {isa = PBXBuildFile; fileRef = 2203FE93167FD006000B82EE /* marker-bubble-azure-64.png */; };
+		2203FE981680FDAC000B82EE /* RTMMapViewController.m in Sources */ = {isa = PBXBuildFile; fileRef = 2203FE971680FDAC000B82EE /* RTMMapViewController.m */; };
+		2203FE9C16810084000B82EE /* RTMMapMarker.m in Sources */ = {isa = PBXBuildFile; fileRef = 2203FE9B16810084000B82EE /* RTMMapMarker.m */; };
+		2203FE9D16810084000B82EE /* RTMMapMarker.m in Sources */ = {isa = PBXBuildFile; fileRef = 2203FE9B16810084000B82EE /* RTMMapMarker.m */; };
+		2203FEA016810F78000B82EE /* RTMCurrentLocation.m in Sources */ = {isa = PBXBuildFile; fileRef = 2203FE9F16810F78000B82EE /* RTMCurrentLocation.m */; };
+		2203FEA116810F78000B82EE /* RTMCurrentLocation.m in Sources */ = {isa = PBXBuildFile; fileRef = 2203FE9F16810F78000B82EE /* RTMCurrentLocation.m */; };
 		22201F26167BEF610059BE4F /* UIKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 22201F25167BEF610059BE4F /* UIKit.framework */; };
 		22201F28167BEF610059BE4F /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 22201F27167BEF610059BE4F /* Foundation.framework */; };
 		22201F2A167BEF610059BE4F /* CoreGraphics.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 22201F29167BEF610059BE4F /* CoreGraphics.framework */; };
@@ -74,7 +78,13 @@
 		2203FE87167FCD04000B82EE /* Music.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; name = Music.png; path = RouteTheMusic/Images/Music.png; sourceTree = "<group>"; };
 		2203FE8C167FCD5B000B82EE /* maps2.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; name = maps2.png; path = RouteTheMusic/Images/maps2.png; sourceTree = "<group>"; };
 		2203FE92167FD006000B82EE /* marker-bubble-azure-32.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; name = "marker-bubble-azure-32.png"; path = "RouteTheMusic/Images/marker-bubble-azure-32.png"; sourceTree = "<group>"; };
-		2203FE93167FD006000B82EE /* marker-bubble-azure-64.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; name = "marker-bubble-azure-64.png"; path = "RouteTheMusic/Images/marker-bubble-azure-64.png"; sourceTree = "<group>"; };
+		2203FE961680FDAC000B82EE /* RTMMapViewController.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = RTMMapViewController.h; sourceTree = "<group>"; };
+		2203FE971680FDAC000B82EE /* RTMMapViewController.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = RTMMapViewController.m; sourceTree = "<group>"; };
+		2203FE991680FEBC000B82EE /* RTMConfig.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = RTMConfig.h; sourceTree = "<group>"; };
+		2203FE9A16810084000B82EE /* RTMMapMarker.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = RTMMapMarker.h; sourceTree = "<group>"; };
+		2203FE9B16810084000B82EE /* RTMMapMarker.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = RTMMapMarker.m; sourceTree = "<group>"; };
+		2203FE9E16810F78000B82EE /* RTMCurrentLocation.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = RTMCurrentLocation.h; sourceTree = "<group>"; };
+		2203FE9F16810F78000B82EE /* RTMCurrentLocation.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = RTMCurrentLocation.m; sourceTree = "<group>"; };
 		22201F21167BEF610059BE4F /* Route The Music.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "Route The Music.app"; sourceTree = BUILT_PRODUCTS_DIR; };
 		22201F25167BEF610059BE4F /* UIKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = UIKit.framework; path = System/Library/Frameworks/UIKit.framework; sourceTree = SDKROOT; };
 		22201F27167BEF610059BE4F /* Foundation.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Foundation.framework; path = System/Library/Frameworks/Foundation.framework; sourceTree = SDKROOT; };
@@ -191,6 +201,7 @@
 		22201F2B167BEF610059BE4F /* RouteTheMusic */ = {
 			isa = PBXGroup;
 			children = (
+				2203FE991680FEBC000B82EE /* RTMConfig.h */,
 				22201F34167BEF610059BE4F /* RTMAppDelegate.h */,
 				22201F35167BEF610059BE4F /* RTMAppDelegate.m */,
 				22201F3D167BEF610059BE4F /* MainStoryboard_iPhone.storyboard */,
@@ -199,6 +210,12 @@
 				22201F44167BEF610059BE4F /* RTMFirstViewController.m */,
 				22201F4A167BEF610059BE4F /* RTMSecondViewController.h */,
 				22201F4B167BEF610059BE4F /* RTMSecondViewController.m */,
+				2203FE961680FDAC000B82EE /* RTMMapViewController.h */,
+				2203FE9E16810F78000B82EE /* RTMCurrentLocation.h */,
+				2203FE9F16810F78000B82EE /* RTMCurrentLocation.m */,
+				2203FE971680FDAC000B82EE /* RTMMapViewController.m */,
+				2203FE9A16810084000B82EE /* RTMMapMarker.h */,
+				2203FE9B16810084000B82EE /* RTMMapMarker.m */,
 				22201F2C167BEF610059BE4F /* Supporting Files */,
 			);
 			path = RouteTheMusic;
@@ -240,7 +257,6 @@
 				227598A8167C006400748EC1 /* marker-blue.png */,
 				2203FE85167FCD04000B82EE /* current-location-blue.png */,
 				2203FE92167FD006000B82EE /* marker-bubble-azure-32.png */,
-				2203FE93167FD006000B82EE /* marker-bubble-azure-64.png */,
 				2203FE86167FCD04000B82EE /* maps.png */,
 				2203FE8C167FCD5B000B82EE /* maps2.png */,
 				2203FE87167FCD04000B82EE /* Music.png */,
@@ -343,7 +359,6 @@
 				2203FE8A167FCD04000B82EE /* Music.png in Resources */,
 				2203FE8D167FCD5B000B82EE /* maps2.png in Resources */,
 				2203FE94167FD006000B82EE /* marker-bubble-azure-32.png in Resources */,
-				2203FE95167FD006000B82EE /* marker-bubble-azure-64.png in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -390,6 +405,9 @@
 				22201F36167BEF610059BE4F /* RTMAppDelegate.m in Sources */,
 				22201F45167BEF610059BE4F /* RTMFirstViewController.m in Sources */,
 				22201F4C167BEF610059BE4F /* RTMSecondViewController.m in Sources */,
+				2203FE981680FDAC000B82EE /* RTMMapViewController.m in Sources */,
+				2203FE9C16810084000B82EE /* RTMMapMarker.m in Sources */,
+				2203FEA016810F78000B82EE /* RTMCurrentLocation.m in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -398,6 +416,8 @@
 			buildActionMask = 2147483647;
 			files = (
 				22201F65167BEF610059BE4F /* RouteTheMusicTests.m in Sources */,
+				2203FE9D16810084000B82EE /* RTMMapMarker.m in Sources */,
+				2203FEA116810F78000B82EE /* RTMCurrentLocation.m in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};

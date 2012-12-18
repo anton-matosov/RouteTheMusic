@@ -6,10 +6,10 @@
         <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="1930"/>
     </dependencies>
     <scenes>
-        <!--First View Controller - Map-->
+        <!--Map View Controller - Map-->
         <scene sceneID="11">
             <objects>
-                <viewController title="Map" id="2" customClass="RTMFirstViewController" sceneMemberID="viewController">
+                <viewController title="Map" id="2" customClass="RTMMapViewController" sceneMemberID="viewController">
                     <view key="view" contentMode="scaleToFill" id="16">
                         <rect key="frame" x="0.0" y="20" width="320" height="499"/>
                         <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
@@ -29,7 +29,7 @@
                     </view>
                     <tabBarItem key="tabBarItem" title="Map" image="maps.png" id="7"/>
                     <connections>
-                        <outlet property="mapView" destination="YRH-nB-C7c" id="sEh-py-gTm"/>
+                        <outlet property="mapView" destination="YRH-nB-C7c" id="OsR-XB-ToW"/>
                         <outlet property="searchBar" destination="pmR-Bs-VNg" id="diR-bp-1xy"/>
                     </connections>
                 </viewController>
@@ -45,14 +45,14 @@
                         <rect key="frame" x="0.0" y="20" width="320" height="499"/>
                         <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
                         <subviews>
-                            <label opaque="NO" clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleToFill" text="Second View" textAlignment="center" lineBreakMode="tailTruncation" minimumFontSize="10" id="22">
+                            <label opaque="NO" clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleToFill" text="Music player" textAlignment="center" lineBreakMode="tailTruncation" minimumFontSize="10" id="22">
                                 <rect key="frame" x="20" y="123" width="280" height="43"/>
                                 <color key="backgroundColor" white="1" alpha="1" colorSpace="custom" customColorSpace="calibratedWhite"/>
                                 <fontDescription key="fontDescription" name="Helvetica" family="Helvetica" pointSize="36"/>
                                 <color key="textColor" cocoaTouchSystemColor="darkTextColor"/>
                                 <nil key="highlightedColor"/>
                             </label>
-                            <textView opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" userInteractionEnabled="NO" contentMode="scaleToFill" showsHorizontalScrollIndicator="NO" delaysContentTouches="NO" canCancelContentTouches="NO" minimumZoomScale="0.0" maximumZoomScale="0.0" bouncesZoom="NO" editable="NO" text="Loaded by the second view controller — an instance of RTMSecondViewController — specified in the app delegate." textAlignment="center" id="23">
+                            <textView opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" userInteractionEnabled="NO" contentMode="scaleToFill" showsHorizontalScrollIndicator="NO" delaysContentTouches="NO" canCancelContentTouches="NO" minimumZoomScale="0.0" maximumZoomScale="0.0" bouncesZoom="NO" editable="NO" text="This view will be used for the basic music player functionality" textAlignment="center" id="23">
                                 <rect key="frame" x="20" y="206" width="280" height="88"/>
                                 <fontDescription key="fontDescription" type="system" size="system"/>
                                 <textInputTraits key="textInputTraits"/>
@@ -94,9 +94,17 @@
         <class className="RMMapView" superclassName="UIView">
             <source key="sourceIdentifier" type="project" relativePath="./Classes/RMMapView.h"/>
         </class>
-        <class className="RTMFirstViewController" superclassName="UIViewController">
-            <source key="sourceIdentifier" type="project" relativePath="./Classes/RTMFirstViewController.h"/>
+        <class className="RTMCurrentLocation" superclassName="NSObject">
+            <source key="sourceIdentifier" type="project" relativePath="./Classes/RTMCurrentLocation.h"/>
+        </class>
+        <class className="RTMMapMarker" superclassName="NSObject">
+            <source key="sourceIdentifier" type="project" relativePath="./Classes/RTMMapMarker.h"/>
+        </class>
+        <class className="RTMMapViewController" superclassName="UIViewController">
+            <source key="sourceIdentifier" type="project" relativePath="./Classes/RTMMapViewController.h"/>
             <relationships>
+                <relationship kind="outlet" name="currentLocation" candidateClass="RTMCurrentLocation"/>
+                <relationship kind="outlet" name="currentLocationMarker" candidateClass="RTMMapMarker"/>
                 <relationship kind="outlet" name="mapView" candidateClass="RMMapView"/>
                 <relationship kind="outlet" name="searchBar" candidateClass="UISearchBar"/>
             </relationships>
