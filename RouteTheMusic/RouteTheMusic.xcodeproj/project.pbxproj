@@ -17,6 +17,26 @@
 		2203FE9D16810084000B82EE /* RTMMapMarker.m in Sources */ = {isa = PBXBuildFile; fileRef = 2203FE9B16810084000B82EE /* RTMMapMarker.m */; };
 		2203FEA016810F78000B82EE /* RTMCurrentLocation.m in Sources */ = {isa = PBXBuildFile; fileRef = 2203FE9F16810F78000B82EE /* RTMCurrentLocation.m */; };
 		2203FEA116810F78000B82EE /* RTMCurrentLocation.m in Sources */ = {isa = PBXBuildFile; fileRef = 2203FE9F16810F78000B82EE /* RTMCurrentLocation.m */; };
+		2203FEAD1681395F000B82EE /* Icon-72.png in Resources */ = {isa = PBXBuildFile; fileRef = 2203FEA31681395F000B82EE /* Icon-72.png */; };
+		2203FEAE1681395F000B82EE /* Icon-72.png in Resources */ = {isa = PBXBuildFile; fileRef = 2203FEA31681395F000B82EE /* Icon-72.png */; };
+		2203FEAF1681395F000B82EE /* Icon-72@2x.png in Resources */ = {isa = PBXBuildFile; fileRef = 2203FEA41681395F000B82EE /* Icon-72@2x.png */; };
+		2203FEB01681395F000B82EE /* Icon-72@2x.png in Resources */ = {isa = PBXBuildFile; fileRef = 2203FEA41681395F000B82EE /* Icon-72@2x.png */; };
+		2203FEB11681395F000B82EE /* Icon-Small-50.png in Resources */ = {isa = PBXBuildFile; fileRef = 2203FEA51681395F000B82EE /* Icon-Small-50.png */; };
+		2203FEB21681395F000B82EE /* Icon-Small-50.png in Resources */ = {isa = PBXBuildFile; fileRef = 2203FEA51681395F000B82EE /* Icon-Small-50.png */; };
+		2203FEB31681395F000B82EE /* Icon-Small-50@2x.png in Resources */ = {isa = PBXBuildFile; fileRef = 2203FEA61681395F000B82EE /* Icon-Small-50@2x.png */; };
+		2203FEB41681395F000B82EE /* Icon-Small-50@2x.png in Resources */ = {isa = PBXBuildFile; fileRef = 2203FEA61681395F000B82EE /* Icon-Small-50@2x.png */; };
+		2203FEB51681395F000B82EE /* Icon-Small.png in Resources */ = {isa = PBXBuildFile; fileRef = 2203FEA71681395F000B82EE /* Icon-Small.png */; };
+		2203FEB61681395F000B82EE /* Icon-Small.png in Resources */ = {isa = PBXBuildFile; fileRef = 2203FEA71681395F000B82EE /* Icon-Small.png */; };
+		2203FEB71681395F000B82EE /* Icon-Small@2x.png in Resources */ = {isa = PBXBuildFile; fileRef = 2203FEA81681395F000B82EE /* Icon-Small@2x.png */; };
+		2203FEB81681395F000B82EE /* Icon-Small@2x.png in Resources */ = {isa = PBXBuildFile; fileRef = 2203FEA81681395F000B82EE /* Icon-Small@2x.png */; };
+		2203FEB91681395F000B82EE /* Icon.png in Resources */ = {isa = PBXBuildFile; fileRef = 2203FEA91681395F000B82EE /* Icon.png */; };
+		2203FEBA1681395F000B82EE /* Icon.png in Resources */ = {isa = PBXBuildFile; fileRef = 2203FEA91681395F000B82EE /* Icon.png */; };
+		2203FEBB1681395F000B82EE /* Icon@2x.png in Resources */ = {isa = PBXBuildFile; fileRef = 2203FEAA1681395F000B82EE /* Icon@2x.png */; };
+		2203FEBC1681395F000B82EE /* Icon@2x.png in Resources */ = {isa = PBXBuildFile; fileRef = 2203FEAA1681395F000B82EE /* Icon@2x.png */; };
+		2203FEBD1681395F000B82EE /* iTunesArtwork.png in Resources */ = {isa = PBXBuildFile; fileRef = 2203FEAB1681395F000B82EE /* iTunesArtwork.png */; };
+		2203FEBE1681395F000B82EE /* iTunesArtwork.png in Resources */ = {isa = PBXBuildFile; fileRef = 2203FEAB1681395F000B82EE /* iTunesArtwork.png */; };
+		2203FEBF1681395F000B82EE /* iTunesArtwork@2x.png in Resources */ = {isa = PBXBuildFile; fileRef = 2203FEAC1681395F000B82EE /* iTunesArtwork@2x.png */; };
+		2203FEC01681395F000B82EE /* iTunesArtwork@2x.png in Resources */ = {isa = PBXBuildFile; fileRef = 2203FEAC1681395F000B82EE /* iTunesArtwork@2x.png */; };
 		22201F26167BEF610059BE4F /* UIKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 22201F25167BEF610059BE4F /* UIKit.framework */; };
 		22201F28167BEF610059BE4F /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 22201F27167BEF610059BE4F /* Foundation.framework */; };
 		22201F2A167BEF610059BE4F /* CoreGraphics.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 22201F29167BEF610059BE4F /* CoreGraphics.framework */; };
@@ -48,18 +68,14 @@
 		22759898167BFC9100748EC1 /* Default.png in Resources */ = {isa = PBXBuildFile; fileRef = 2275988E167BFC9100748EC1 /* Default.png */; };
 		22759899167BFC9100748EC1 /* Default@2x.png in Resources */ = {isa = PBXBuildFile; fileRef = 2275988F167BFC9100748EC1 /* Default@2x.png */; };
 		2275989A167BFC9100748EC1 /* Default@2x.png in Resources */ = {isa = PBXBuildFile; fileRef = 2275988F167BFC9100748EC1 /* Default@2x.png */; };
-		2275989B167BFC9100748EC1 /* first.png in Resources */ = {isa = PBXBuildFile; fileRef = 22759890167BFC9100748EC1 /* first.png */; };
-		2275989C167BFC9100748EC1 /* first.png in Resources */ = {isa = PBXBuildFile; fileRef = 22759890167BFC9100748EC1 /* first.png */; };
-		2275989D167BFC9100748EC1 /* first@2x.png in Resources */ = {isa = PBXBuildFile; fileRef = 22759891167BFC9100748EC1 /* first@2x.png */; };
-		2275989E167BFC9100748EC1 /* first@2x.png in Resources */ = {isa = PBXBuildFile; fileRef = 22759891167BFC9100748EC1 /* first@2x.png */; };
-		227598A1167BFC9100748EC1 /* second.png in Resources */ = {isa = PBXBuildFile; fileRef = 22759893167BFC9100748EC1 /* second.png */; };
-		227598A2167BFC9100748EC1 /* second.png in Resources */ = {isa = PBXBuildFile; fileRef = 22759893167BFC9100748EC1 /* second.png */; };
-		227598A3167BFC9100748EC1 /* second@2x.png in Resources */ = {isa = PBXBuildFile; fileRef = 22759894167BFC9100748EC1 /* second@2x.png */; };
-		227598A4167BFC9100748EC1 /* second@2x.png in Resources */ = {isa = PBXBuildFile; fileRef = 22759894167BFC9100748EC1 /* second@2x.png */; };
 		227598A9167C006400748EC1 /* marker-blue.png in Resources */ = {isa = PBXBuildFile; fileRef = 227598A8167C006400748EC1 /* marker-blue.png */; };
 		227598AA167C006400748EC1 /* marker-blue.png in Resources */ = {isa = PBXBuildFile; fileRef = 227598A8167C006400748EC1 /* marker-blue.png */; };
 		227598AC167C045A00748EC1 /* libstdc++.6.0.9.dylib in Frameworks */ = {isa = PBXBuildFile; fileRef = 227598AB167C045900748EC1 /* libstdc++.6.0.9.dylib */; };
 		227598AD167C045A00748EC1 /* libstdc++.6.0.9.dylib in Frameworks */ = {isa = PBXBuildFile; fileRef = 227598AB167C045900748EC1 /* libstdc++.6.0.9.dylib */; };
+		22EF6143168235ED00C35C88 /* RTMAutoHideController.m in Sources */ = {isa = PBXBuildFile; fileRef = 22EF6142168235ED00C35C88 /* RTMAutoHideController.m */; };
+		22EF6144168235ED00C35C88 /* RTMAutoHideController.m in Sources */ = {isa = PBXBuildFile; fileRef = 22EF6142168235ED00C35C88 /* RTMAutoHideController.m */; };
+		22EF614816827E6800C35C88 /* RTMSearchResultsTableViewController.m in Sources */ = {isa = PBXBuildFile; fileRef = 22EF614716827E6800C35C88 /* RTMSearchResultsTableViewController.m */; };
+		22EF614916827E6800C35C88 /* RTMSearchResultsTableViewController.m in Sources */ = {isa = PBXBuildFile; fileRef = 22EF614716827E6800C35C88 /* RTMSearchResultsTableViewController.m */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
@@ -85,6 +101,16 @@
 		2203FE9B16810084000B82EE /* RTMMapMarker.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = RTMMapMarker.m; sourceTree = "<group>"; };
 		2203FE9E16810F78000B82EE /* RTMCurrentLocation.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = RTMCurrentLocation.h; sourceTree = "<group>"; };
 		2203FE9F16810F78000B82EE /* RTMCurrentLocation.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = RTMCurrentLocation.m; sourceTree = "<group>"; };
+		2203FEA31681395F000B82EE /* Icon-72.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "Icon-72.png"; sourceTree = "<group>"; };
+		2203FEA41681395F000B82EE /* Icon-72@2x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "Icon-72@2x.png"; sourceTree = "<group>"; };
+		2203FEA51681395F000B82EE /* Icon-Small-50.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "Icon-Small-50.png"; sourceTree = "<group>"; };
+		2203FEA61681395F000B82EE /* Icon-Small-50@2x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "Icon-Small-50@2x.png"; sourceTree = "<group>"; };
+		2203FEA71681395F000B82EE /* Icon-Small.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "Icon-Small.png"; sourceTree = "<group>"; };
+		2203FEA81681395F000B82EE /* Icon-Small@2x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "Icon-Small@2x.png"; sourceTree = "<group>"; };
+		2203FEA91681395F000B82EE /* Icon.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = Icon.png; sourceTree = "<group>"; };
+		2203FEAA1681395F000B82EE /* Icon@2x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "Icon@2x.png"; sourceTree = "<group>"; };
+		2203FEAB1681395F000B82EE /* iTunesArtwork.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = iTunesArtwork.png; sourceTree = "<group>"; };
+		2203FEAC1681395F000B82EE /* iTunesArtwork@2x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "iTunesArtwork@2x.png"; sourceTree = "<group>"; };
 		22201F21167BEF610059BE4F /* Route The Music.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "Route The Music.app"; sourceTree = BUILT_PRODUCTS_DIR; };
 		22201F25167BEF610059BE4F /* UIKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = UIKit.framework; path = System/Library/Frameworks/UIKit.framework; sourceTree = SDKROOT; };
 		22201F27167BEF610059BE4F /* Foundation.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Foundation.framework; path = System/Library/Frameworks/Foundation.framework; sourceTree = SDKROOT; };
@@ -116,12 +142,12 @@
 		2275988D167BFC9100748EC1 /* Default-568h@2x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; name = "Default-568h@2x.png"; path = "RouteTheMusic/Images/Default-568h@2x.png"; sourceTree = "<group>"; };
 		2275988E167BFC9100748EC1 /* Default.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; name = Default.png; path = RouteTheMusic/Images/Default.png; sourceTree = "<group>"; };
 		2275988F167BFC9100748EC1 /* Default@2x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; name = "Default@2x.png"; path = "RouteTheMusic/Images/Default@2x.png"; sourceTree = "<group>"; };
-		22759890167BFC9100748EC1 /* first.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; name = first.png; path = RouteTheMusic/Images/first.png; sourceTree = "<group>"; };
-		22759891167BFC9100748EC1 /* first@2x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; name = "first@2x.png"; path = "RouteTheMusic/Images/first@2x.png"; sourceTree = "<group>"; };
-		22759893167BFC9100748EC1 /* second.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; name = second.png; path = RouteTheMusic/Images/second.png; sourceTree = "<group>"; };
-		22759894167BFC9100748EC1 /* second@2x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; name = "second@2x.png"; path = "RouteTheMusic/Images/second@2x.png"; sourceTree = "<group>"; };
 		227598A8167C006400748EC1 /* marker-blue.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; name = "marker-blue.png"; path = "RouteTheMusic/Images/marker-blue.png"; sourceTree = "<group>"; };
 		227598AB167C045900748EC1 /* libstdc++.6.0.9.dylib */ = {isa = PBXFileReference; lastKnownFileType = "compiled.mach-o.dylib"; name = "libstdc++.6.0.9.dylib"; path = "/usr/lib/libstdc++.6.0.9.dylib"; sourceTree = "<absolute>"; };
+		22EF6141168235ED00C35C88 /* RTMAutoHideController.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = RTMAutoHideController.h; sourceTree = "<group>"; };
+		22EF6142168235ED00C35C88 /* RTMAutoHideController.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = RTMAutoHideController.m; sourceTree = "<group>"; };
+		22EF614616827E6800C35C88 /* RTMSearchResultsTableViewController.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = RTMSearchResultsTableViewController.h; sourceTree = "<group>"; };
+		22EF614716827E6800C35C88 /* RTMSearchResultsTableViewController.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = RTMSearchResultsTableViewController.m; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -160,6 +186,24 @@
 /* End PBXFrameworksBuildPhase section */
 
 /* Begin PBXGroup section */
+		2203FEA21681395F000B82EE /* AppIcon */ = {
+			isa = PBXGroup;
+			children = (
+				2203FEA31681395F000B82EE /* Icon-72.png */,
+				2203FEA41681395F000B82EE /* Icon-72@2x.png */,
+				2203FEA51681395F000B82EE /* Icon-Small-50.png */,
+				2203FEA61681395F000B82EE /* Icon-Small-50@2x.png */,
+				2203FEA71681395F000B82EE /* Icon-Small.png */,
+				2203FEA81681395F000B82EE /* Icon-Small@2x.png */,
+				2203FEA91681395F000B82EE /* Icon.png */,
+				2203FEAA1681395F000B82EE /* Icon@2x.png */,
+				2203FEAB1681395F000B82EE /* iTunesArtwork.png */,
+				2203FEAC1681395F000B82EE /* iTunesArtwork@2x.png */,
+			);
+			name = AppIcon;
+			path = RouteTheMusic/AppIcon;
+			sourceTree = "<group>";
+		};
 		22201F16167BEF610059BE4F = {
 			isa = PBXGroup;
 			children = (
@@ -206,9 +250,13 @@
 				22201F35167BEF610059BE4F /* RTMAppDelegate.m */,
 				22201F3D167BEF610059BE4F /* MainStoryboard_iPhone.storyboard */,
 				22201F40167BEF610059BE4F /* MainStoryboard_iPad.storyboard */,
+				22EF614616827E6800C35C88 /* RTMSearchResultsTableViewController.h */,
+				22EF614716827E6800C35C88 /* RTMSearchResultsTableViewController.m */,
 				22201F43167BEF610059BE4F /* RTMFirstViewController.h */,
 				22201F44167BEF610059BE4F /* RTMFirstViewController.m */,
 				22201F4A167BEF610059BE4F /* RTMSecondViewController.h */,
+				22EF6141168235ED00C35C88 /* RTMAutoHideController.h */,
+				22EF6142168235ED00C35C88 /* RTMAutoHideController.m */,
 				22201F4B167BEF610059BE4F /* RTMSecondViewController.m */,
 				2203FE9E16810F78000B82EE /* RTMCurrentLocation.h */,
 				2203FE9F16810F78000B82EE /* RTMCurrentLocation.m */,
@@ -254,6 +302,7 @@
 		2275988C167BFBB100748EC1 /* Images */ = {
 			isa = PBXGroup;
 			children = (
+				2203FEA21681395F000B82EE /* AppIcon */,
 				227598A8167C006400748EC1 /* marker-blue.png */,
 				2203FE85167FCD04000B82EE /* current-location-blue.png */,
 				2203FE92167FD006000B82EE /* marker-bubble-azure-32.png */,
@@ -263,10 +312,6 @@
 				2275988D167BFC9100748EC1 /* Default-568h@2x.png */,
 				2275988E167BFC9100748EC1 /* Default.png */,
 				2275988F167BFC9100748EC1 /* Default@2x.png */,
-				22759890167BFC9100748EC1 /* first.png */,
-				22759891167BFC9100748EC1 /* first@2x.png */,
-				22759893167BFC9100748EC1 /* second.png */,
-				22759894167BFC9100748EC1 /* second@2x.png */,
 			);
 			name = Images;
 			sourceTree = "<group>";
@@ -349,16 +394,22 @@
 				22759895167BFC9100748EC1 /* Default-568h@2x.png in Resources */,
 				22759897167BFC9100748EC1 /* Default.png in Resources */,
 				22759899167BFC9100748EC1 /* Default@2x.png in Resources */,
-				2275989B167BFC9100748EC1 /* first.png in Resources */,
-				2275989D167BFC9100748EC1 /* first@2x.png in Resources */,
-				227598A1167BFC9100748EC1 /* second.png in Resources */,
-				227598A3167BFC9100748EC1 /* second@2x.png in Resources */,
 				227598A9167C006400748EC1 /* marker-blue.png in Resources */,
 				2203FE88167FCD04000B82EE /* current-location-blue.png in Resources */,
 				2203FE89167FCD04000B82EE /* maps.png in Resources */,
 				2203FE8A167FCD04000B82EE /* Music.png in Resources */,
 				2203FE8D167FCD5B000B82EE /* maps2.png in Resources */,
 				2203FE94167FD006000B82EE /* marker-bubble-azure-32.png in Resources */,
+				2203FEAD1681395F000B82EE /* Icon-72.png in Resources */,
+				2203FEAF1681395F000B82EE /* Icon-72@2x.png in Resources */,
+				2203FEB11681395F000B82EE /* Icon-Small-50.png in Resources */,
+				2203FEB31681395F000B82EE /* Icon-Small-50@2x.png in Resources */,
+				2203FEB51681395F000B82EE /* Icon-Small.png in Resources */,
+				2203FEB71681395F000B82EE /* Icon-Small@2x.png in Resources */,
+				2203FEB91681395F000B82EE /* Icon.png in Resources */,
+				2203FEBB1681395F000B82EE /* Icon@2x.png in Resources */,
+				2203FEBD1681395F000B82EE /* iTunesArtwork.png in Resources */,
+				2203FEBF1681395F000B82EE /* iTunesArtwork@2x.png in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -370,11 +421,17 @@
 				22759896167BFC9100748EC1 /* Default-568h@2x.png in Resources */,
 				22759898167BFC9100748EC1 /* Default.png in Resources */,
 				2275989A167BFC9100748EC1 /* Default@2x.png in Resources */,
-				2275989C167BFC9100748EC1 /* first.png in Resources */,
-				2275989E167BFC9100748EC1 /* first@2x.png in Resources */,
-				227598A2167BFC9100748EC1 /* second.png in Resources */,
-				227598A4167BFC9100748EC1 /* second@2x.png in Resources */,
 				227598AA167C006400748EC1 /* marker-blue.png in Resources */,
+				2203FEAE1681395F000B82EE /* Icon-72.png in Resources */,
+				2203FEB01681395F000B82EE /* Icon-72@2x.png in Resources */,
+				2203FEB21681395F000B82EE /* Icon-Small-50.png in Resources */,
+				2203FEB41681395F000B82EE /* Icon-Small-50@2x.png in Resources */,
+				2203FEB61681395F000B82EE /* Icon-Small.png in Resources */,
+				2203FEB81681395F000B82EE /* Icon-Small@2x.png in Resources */,
+				2203FEBA1681395F000B82EE /* Icon.png in Resources */,
+				2203FEBC1681395F000B82EE /* Icon@2x.png in Resources */,
+				2203FEBE1681395F000B82EE /* iTunesArtwork.png in Resources */,
+				2203FEC01681395F000B82EE /* iTunesArtwork@2x.png in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -408,6 +465,8 @@
 				2203FE981680FDAC000B82EE /* RTMMapViewController.m in Sources */,
 				2203FE9C16810084000B82EE /* RTMMapMarker.m in Sources */,
 				2203FEA016810F78000B82EE /* RTMCurrentLocation.m in Sources */,
+				22EF6143168235ED00C35C88 /* RTMAutoHideController.m in Sources */,
+				22EF614816827E6800C35C88 /* RTMSearchResultsTableViewController.m in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -418,6 +477,8 @@
 				22201F65167BEF610059BE4F /* RouteTheMusicTests.m in Sources */,
 				2203FE9D16810084000B82EE /* RTMMapMarker.m in Sources */,
 				2203FEA116810F78000B82EE /* RTMCurrentLocation.m in Sources */,
+				22EF6144168235ED00C35C88 /* RTMAutoHideController.m in Sources */,
+				22EF614916827E6800C35C88 /* RTMSearchResultsTableViewController.m in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
