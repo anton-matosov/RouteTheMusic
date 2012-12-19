@@ -8,7 +8,12 @@
 
 #import "RTMMapViewController.h"
 #import "RMCloudMadeMapSource.h"
+#import "RTMAutoHideController.h"
 #import "RTMConfig.h"
+
+@interface RTMMapViewController ()
+@property (strong, nonatomic) RTMAutoHideController* autoHideController;
+@end
 
 @implementation RTMMapViewController
 
@@ -20,6 +25,17 @@
   }
   
   return _currentLocation;
+}
+
+
+-(RTMAutoHideController*) autoHideController
+{
+  if ( ! _autoHideController)
+  {
+    _autoHideController = [[RTMAutoHideController alloc] init];
+  }
+  
+  return _autoHideController;
 }
 
 - (void)didReceiveMemoryWarning
@@ -36,8 +52,9 @@
 {
   [super viewDidLoad];
   (void)self.currentLocation; //initialize ASAP to get current location
-  
+  self.autoHideController.animatedView = self.searchBar;
   self.tabBarController.delegate = self;
+
   
 	// init CloudMade tilesourse
 	id cmTilesource = [[RMCloudMadeMapSource alloc] initWithAccessKey:apiKey styleNumber:1];
