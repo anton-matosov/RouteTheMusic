@@ -76,6 +76,9 @@
 		22EF6144168235ED00C35C88 /* RTMAutoHideController.m in Sources */ = {isa = PBXBuildFile; fileRef = 22EF6142168235ED00C35C88 /* RTMAutoHideController.m */; };
 		22EF614816827E6800C35C88 /* RTMSearchResultsTableViewController.m in Sources */ = {isa = PBXBuildFile; fileRef = 22EF614716827E6800C35C88 /* RTMSearchResultsTableViewController.m */; };
 		22EF614916827E6800C35C88 /* RTMSearchResultsTableViewController.m in Sources */ = {isa = PBXBuildFile; fileRef = 22EF614716827E6800C35C88 /* RTMSearchResultsTableViewController.m */; };
+		22EF615B1683D34C00C35C88 /* RTMSearchResultCell.m in Sources */ = {isa = PBXBuildFile; fileRef = 22EF615A1683D34C00C35C88 /* RTMSearchResultCell.m */; };
+		22EF615C1683D34C00C35C88 /* RTMSearchResultCell.m in Sources */ = {isa = PBXBuildFile; fileRef = 22EF615A1683D34C00C35C88 /* RTMSearchResultCell.m */; };
+		22EF616B1683EDAB00C35C88 /* AddressBookUI.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 22EF616A1683EDAB00C35C88 /* AddressBookUI.framework */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
@@ -148,6 +151,10 @@
 		22EF6142168235ED00C35C88 /* RTMAutoHideController.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = RTMAutoHideController.m; sourceTree = "<group>"; };
 		22EF614616827E6800C35C88 /* RTMSearchResultsTableViewController.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = RTMSearchResultsTableViewController.h; sourceTree = "<group>"; };
 		22EF614716827E6800C35C88 /* RTMSearchResultsTableViewController.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = RTMSearchResultsTableViewController.m; sourceTree = "<group>"; };
+		22EF61591683D34C00C35C88 /* RTMSearchResultCell.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = RTMSearchResultCell.h; sourceTree = "<group>"; };
+		22EF615A1683D34C00C35C88 /* RTMSearchResultCell.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = RTMSearchResultCell.m; sourceTree = "<group>"; };
+		22EF61681683ED8700C35C88 /* AddressBook.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = AddressBook.framework; path = System/Library/Frameworks/AddressBook.framework; sourceTree = SDKROOT; };
+		22EF616A1683EDAB00C35C88 /* AddressBookUI.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = AddressBookUI.framework; path = System/Library/Frameworks/AddressBookUI.framework; sourceTree = SDKROOT; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -155,6 +162,7 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				22EF616B1683EDAB00C35C88 /* AddressBookUI.framework in Frameworks */,
 				22759877167BF21800748EC1 /* CoreLocation.framework in Frameworks */,
 				22759874167BF21300748EC1 /* QuartzCore.framework in Frameworks */,
 				22201F26167BEF610059BE4F /* UIKit.framework in Frameworks */,
@@ -207,6 +215,8 @@
 		22201F16167BEF610059BE4F = {
 			isa = PBXGroup;
 			children = (
+				22EF616A1683EDAB00C35C88 /* AddressBookUI.framework */,
+				22EF61681683ED8700C35C88 /* AddressBook.framework */,
 				22201F2B167BEF610059BE4F /* RouteTheMusic */,
 				22201F5D167BEF610059BE4F /* RouteTheMusicTests */,
 				22201F24167BEF610059BE4F /* Frameworks */,
@@ -252,6 +262,8 @@
 				22201F40167BEF610059BE4F /* MainStoryboard_iPad.storyboard */,
 				22EF614616827E6800C35C88 /* RTMSearchResultsTableViewController.h */,
 				22EF614716827E6800C35C88 /* RTMSearchResultsTableViewController.m */,
+				22EF61591683D34C00C35C88 /* RTMSearchResultCell.h */,
+				22EF615A1683D34C00C35C88 /* RTMSearchResultCell.m */,
 				22201F43167BEF610059BE4F /* RTMFirstViewController.h */,
 				22201F44167BEF610059BE4F /* RTMFirstViewController.m */,
 				22201F4A167BEF610059BE4F /* RTMSecondViewController.h */,
@@ -467,6 +479,7 @@
 				2203FEA016810F78000B82EE /* RTMCurrentLocation.m in Sources */,
 				22EF6143168235ED00C35C88 /* RTMAutoHideController.m in Sources */,
 				22EF614816827E6800C35C88 /* RTMSearchResultsTableViewController.m in Sources */,
+				22EF615B1683D34C00C35C88 /* RTMSearchResultCell.m in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -479,6 +492,7 @@
 				2203FEA116810F78000B82EE /* RTMCurrentLocation.m in Sources */,
 				22EF6144168235ED00C35C88 /* RTMAutoHideController.m in Sources */,
 				22EF614916827E6800C35C88 /* RTMSearchResultsTableViewController.m in Sources */,
+				22EF615C1683D34C00C35C88 /* RTMSearchResultCell.m in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};

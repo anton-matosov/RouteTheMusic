@@ -10,12 +10,18 @@
 #import "RMCloudMadeMapSource.h"
 #import "RTMAutoHideController.h"
 #import "RTMConfig.h"
+#import "RTMSearchResultsTableViewController.h"
 
 @interface RTMMapViewController ()
+
 @property (strong, nonatomic) RTMAutoHideController* autoHideController;
+@property (strong, nonatomic) RTMSearchResultsTableViewController* searchResults;
+
 @end
 
 @implementation RTMMapViewController
+
+#pragma mark Properties setters/getters
 
 -(RTMCurrentLocation*) currentLocation
 {
@@ -38,6 +44,19 @@
   return _autoHideController;
 }
 
+-(RTMSearchResultsTableViewController*) searchResults
+{
+  if (!_searchResults)
+  {
+    _searchResults = [self.storyboard instantiateViewControllerWithIdentifier:@"SearchResultsViewController"];
+    _searchResults.currentLocation = self.currentLocation;
+  }
+  
+  return _searchResults;
+}
+
+#pragma mark Other callbacks
+
 - (void)didReceiveMemoryWarning
 {
   [self.mapView didReceiveMemoryWarning];
@@ -54,7 +73,9 @@
   (void)self.currentLocation; //initialize ASAP to get current location
   self.autoHideController.animatedView = self.searchBar;
   self.tabBarController.delegate = self;
-
+  self.searchDisplayController.searchResultsDataSource = self.searchResults;
+  self.searchDisplayController.searchResultsDelegate = self.searchResults;
+  self.searchDisplayController.delegate = self.searchResults;
   
 	// init CloudMade tilesourse
 	id cmTilesource = [[RMCloudMadeMapSource alloc] initWithAccessKey:apiKey styleNumber:1];
@@ -79,5 +100,6 @@ didSelectViewController:(UIViewController *)viewController
     [self.currentLocationMarker showOnMap];
   }
 }
+
 
 @end
