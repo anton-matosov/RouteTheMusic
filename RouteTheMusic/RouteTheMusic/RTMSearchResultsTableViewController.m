@@ -7,14 +7,24 @@
 //
 
 #import "RTMSearchResultsTableViewController.h"
-#import <CoreLocation/CLGeocoder.h>
+#import "RTMConfig.h"
+#import "Location.h"
+#import "RTMGeocodingSearchHistory.h"
 #import <CoreLocation/CLPlacemark.h>
 #import <AddressBookUI/AddressBookUI.h>
 
 @interface RTMSearchResultsTableViewController ()
 
+#define STR(aString) aString ? aString : @"" 
+
+enum DisplayMode {displayHistory, displaySearchResults};
+
+@property (nonatomic) enum DisplayMode displayMode;
+@property (strong, nonatomic) RTMGeocodingSearchHistory* searchHistory;
 @property (strong, nonatomic) NSArray* searchResult;
-@property (strong, nonatomic) CLGeocoder* geocoder;
+@property (strong, nonatomic) GeocoderManager* geocoder;
+
+@property (weak, nonatomic) UITableView* resultsTableView;
 
 @end
 
@@ -24,9 +34,23 @@
 {
   self = [super initWithStyle:style];
   if (self) {
-    // Custom initialization
+    [self doInit];
   }
   return self;
+}
+
+-(void)awakeFromNib
+{
+  [self doInit];
+}
+
+-(void)doInit
+{
+  self.displayMode = displayHistory;
+  [self.searchHistory addEntryToHistory:@"aaaa"];
+  [self.searchHistory addEntryToHistory:@"ss"];
+  [self.searchHistory addEntryToHistory:@"ddd"];
+  [self.searchHistory addEntryToHistory:@"ffffff"];
 }
 
 - (void)viewDidLoad
@@ -56,101 +80,126 @@
   return _searchResult;
 }
 
--(CLGeocoder*) geocoder
+
+-(GeocoderManager*) geocoder
 {
-    if (!_geocoder)
-    {
-        _geocoder = [CLGeocoder new];
-    }
-    
-    return _geocoder;
+  if ( ! _geocoder)
+  {
+    _geocoder = [[GeocoderManager alloc] initWithApikey:apiKey searchFor:nil];
+    _geocoder.delegate = self;
+  }
+  return _geocoder;
+}
+
+-(RTMGeocodingSearchHistory*) searchHistory
+{
+  if (!_searchHistory)
+  {
+    _searchHistory = [RTMGeocodingSearchHistory new];
+  }
+  
+  return _searchHistory;
+}
+
+-(void) setResultsTableView:(UITableView*)newValue
+{
+  if (!_resultsTableView)
+  {
+    _resultsTableView = newValue;
+  }
 }
 
 #pragma mark - Search results collection
 
+- (void)searchBarSearchButtonClicked:(UISearchBar *)searchBar
+{
+  NSLog(@"Search was started");
+  [UIApplication sharedApplication].networkActivityIndicatorVisible = YES;
+  [self.geocoder addSearchTask:searchBar.text];
+  //searchHelper.hidden = YES;
+  [searchBar resignFirstResponder];
+  
+  [self.searchHistory addEntryToHistory:searchBar.text];
+}
+
+-(void) searchIsFinished:(NSArray*) results inBounds:(BBox*) bounds
+{
+  NSLog(@"Search is finished %@", results);
+  
+  self.searchResult = results;
+  self.displayMode = displaySearchResults;
+  [self.resultsTableView reloadData];
+  
+  [UIApplication sharedApplication].networkActivityIndicatorVisible = NO;
+}
+
+
 - (BOOL)searchDisplayController:(UISearchDisplayController *)controller shouldReloadTableForSearchString:(NSString *)searchString
 {
-//  [self filterContentForSearchText:searchString scope:
-//   [[self.searchDisplayController.searchBar scopeButtonTitles] objectAtIndex:[self.searchDisplayController.searchBar selectedScopeButtonIndex]]];
-  
-  //[self.searchResult addObject:controller.searchBar.text];
-  
-  [self.geocoder cancelGeocode];
-  [self.geocoder geocodeAddressString:controller.searchBar.text
-                    completionHandler:^(NSArray *placemarks, NSError *error)
-   {
-     NSLog(@"geocodeAddressString:completionHandler: Completion Handler called!");
-     if (error)
-     {
-       self.searchResult = nil;
-       [controller.searchResultsTableView reloadData];
-       
-       NSLog(@"Geocode failed with error: %@", error);
-       //[self displayError:error];
-       return;
-     }
-     
-     //NSLog(@"Received placemarks: %@", placemarks);
-     self.searchResult = placemarks;
-
-     //[self displayPlacemarks:placemarks];
-     [controller.searchResultsTableView reloadData];
-   }];
+//  scope = [[self.searchDisplayController.searchBar scopeButtonTitles] objectAtIndex:[self.searchDisplayController.searchBar selectedScopeButtonIndex]];
+ 
+  [self.searchHistory filterHistoryByMaks:searchString];
+  self.displayMode = displayHistory;
   
   // Return YES to cause the search result table view to be reloaded.
-  return NO;
+  return YES;
 }
 
-
-- (BOOL)searchDisplayController:(UISearchDisplayController *)controller shouldReloadTableForSearchScope:(NSInteger)searchOption
-{
-//  [self filterContentForSearchText:[self.searchDisplayController.searchBar text] scope:
-//   [[self.searchDisplayController.searchBar scopeButtonTitles] objectAtIndex:searchOption]];
-  
-  // Return YES to cause the search result table view to be reloaded.
-  return NO;
-}
+//- (BOOL)searchDisplayController:(UISearchDisplayController *)controller shouldReloadTableForSearchScope:(NSInteger)searchOption
+//{
+////  [self filterContentForSearchText:[self.searchDisplayController.searchBar text] scope:
+////   [[self.searchDisplayController.searchBar scopeButtonTitles] objectAtIndex:searchOption]];
+//  
+//  // Return YES to cause the search result table view to be reloaded.
+//  return NO;
+//}
 
 #pragma mark - Table view data source
 
 - (NSInteger)numberOfSectionsInTableView:(UITableView *)tableView
 {
+  self.resultsTableView = tableView;
   return 1;
 }
 
 - (NSInteger)tableView:(UITableView *)tableView numberOfRowsInSection:(NSInteger)section
 {
+  self.resultsTableView = tableView;
+  if (self.displayMode == displayHistory) {
+    return [self.searchHistory tableView:tableView numberOfRowsInSection:section];
+  }
   return self.searchResult.count;
-}
-
--(id)loadFromNib:(NSString*)name {
-	NSArray *objectsInNib = [[NSBundle mainBundle] loadNibNamed:name
-                                                        owner:self
-                                                      options:nil];
-	assert( objectsInNib.count == 1 );
-	return [objectsInNib objectAtIndex:0];
 }
 
 - (UITableViewCell *)tableView:(UITableView *)tableView cellForRowAtIndexPath:(NSIndexPath *)indexPath
 {
-  static NSString *CellIdentifier = @"SearchResultCell";
-  RTMSearchResultCell *cell = [self.tableView dequeueReusableCellWithIdentifier:CellIdentifier];
+  self.resultsTableView = tableView;
   
-  CLPlacemark* placemark = [self.searchResult objectAtIndex:indexPath.row];
+  if (self.displayMode == displayHistory) {
+    return [self.searchHistory tableView:tableView cellForRowAtIndexPath:indexPath];
+  }
   
-  NSMutableDictionary* address = placemark.addressDictionary.mutableCopy;
-  NSLog(@"address: %@", address);
+  static NSString *searchResultCellId = @"SearchResultCell";
+  RTMSearchResultCell *cell = [self.tableView dequeueReusableCellWithIdentifier:searchResultCellId];
   
-  [address setValue:nil forKey:@"Country"]; //remove country as ABCreateStringWithAddressDictionary ignores addCountryName parameter and still includes the country name
-  cell.name.text = ABCreateStringWithAddressDictionary(address, NO);
+  Location* location  = [self.searchResult objectAtIndex:indexPath.row];
   
-  CLLocationDistance distance = [placemark.location distanceFromLocation:self.currentLocation.location];
-  
-  //http://maps.google.com/maps/geo?q=kharkov
-  cell.location.text = [NSString stringWithFormat:@"%.1f km. %@", distance / 1000, placemark.country];
-  //cell.distance.text = [NSString stringWithFormat:@"%.1f km", distance / 1000];
-  
+  cell.name.text = location.strName;
+  cell.location.text = [self formatLocationAddress:location];
+
   return cell;
+}
+
+
+
+-(NSString*) formatLocationAddress:(Location*)location
+{
+  CLLocation* clLocation = [[CLLocation alloc] initWithLatitude:location.fLatitude longitude:location.fLongitude];
+  CLLocationDistance distance = [self.currentLocation.location distanceFromLocation:clLocation];
+  
+  return [NSString stringWithFormat:@"%.1f km. %@ %@ %@ %@ %@", distance / 1000,
+                        STR(location.houseNumber), STR(location.road), STR(location.postcode),
+                                                                         STR(location.city), STR(location.county)];
 }
 
 /*

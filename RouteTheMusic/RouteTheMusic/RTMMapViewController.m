@@ -73,6 +73,8 @@
   (void)self.currentLocation; //initialize ASAP to get current location
   self.autoHideController.animatedView = self.searchBar;
   self.tabBarController.delegate = self;
+
+  self.searchBar.delegate =  self.searchResults;
   self.searchDisplayController.searchResultsDataSource = self.searchResults;
   self.searchDisplayController.searchResultsDelegate = self.searchResults;
   self.searchDisplayController.delegate = self.searchResults;

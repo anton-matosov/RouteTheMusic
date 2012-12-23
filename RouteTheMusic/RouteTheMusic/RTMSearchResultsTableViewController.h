@@ -9,8 +9,9 @@
 #import <UIKit/UIKit.h>
 #import "RTMSearchResultCell.h"
 #import "RTMCurrentLocation.h"
+#import "GeocoderManager.h"
 
-@interface RTMSearchResultsTableViewController : UITableViewController<UISearchDisplayDelegate>
+@interface RTMSearchResultsTableViewController : UITableViewController<UISearchDisplayDelegate, GeoCoderDelegate, UISearchBarDelegate>
 //NSObject<UITableViewDataSource, UITableViewDelegate, UISearchBarDelegate, UISearchDisplayDelegate>
 
 @property (weak, nonatomic) RTMCurrentLocation* currentLocation;
