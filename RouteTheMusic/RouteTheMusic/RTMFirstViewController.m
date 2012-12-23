@@ -11,7 +11,7 @@
 #import "RMMarkerManager.h"
 #import "GeocoderManager.h"
 #import "Location.h"
-#include "RTMConfig.h"
+#import "RTMConfig.h"
 
 @interface RTMFirstViewController ()
 
