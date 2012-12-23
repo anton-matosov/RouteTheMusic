@@ -138,7 +138,7 @@ enum DisplayMode {displayHistory, displaySearchResults};
 {
 //  scope = [[self.searchDisplayController.searchBar scopeButtonTitles] objectAtIndex:[self.searchDisplayController.searchBar selectedScopeButtonIndex]];
  
-  [self.searchHistory filterHistoryByMaks:searchString];
+  [self.searchHistory filterHistoryByMask:searchString];
   self.displayMode = displayHistory;
   
   // Return YES to cause the search result table view to be reloaded.

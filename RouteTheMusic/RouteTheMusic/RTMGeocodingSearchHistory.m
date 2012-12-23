@@ -41,10 +41,10 @@
 -(void) addEntryToHistory:(NSString*) historyEntry
 {
   [self.historyItems addObject:historyEntry];
-  [self filterHistoryByMaks:self.filterMask];
+  [self filterHistoryByMask:self.filterMask];
 }
 
--(void) filterHistoryByMaks:(NSString*) filterMask
+-(void) filterHistoryByMask:(NSString*) filterMask
 {
   self.filterMask = filterMask;
   
