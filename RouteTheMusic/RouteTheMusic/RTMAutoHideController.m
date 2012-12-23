@@ -31,10 +31,10 @@
     
     UITapGestureRecognizer* tapGesture = [[UITapGestureRecognizer alloc] initWithTarget:self action:@selector(handleTap:)];
     [tapGesture setNumberOfTouchesRequired:1];
-    [view.superview addGestureRecognizer:tapGesture];
+    //[view.superview addGestureRecognizer:tapGesture];
   }
   
-  [self resetAutohideTimerWithDuration:uiAutohideDelayAtStartup];
+  //[self resetAutohideTimerWithDuration:uiAutohideDelayAtStartup];
 }
 
 -(void) invalidateAutohideTimer
