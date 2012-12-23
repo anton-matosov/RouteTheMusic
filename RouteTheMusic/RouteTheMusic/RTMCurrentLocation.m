@@ -18,6 +18,8 @@
 {
   CLLocation* _location;
   CMSearchParameters* _geoposition;
+  
+  NSMutableArray* _delegates;
 }
 @property (strong, nonatomic) CLLocationManager* locationManager;
 @property (strong, nonatomic) CMGeocoder* geocoder;
@@ -102,7 +104,25 @@ NSString* locationKey = @"currentLocation";
   if (!_geoposition) {
     [self geodecodeCurrentLocation];
   }
-  [self.delegate locationChanged:self];
+  
+  for (DelegateType* delegate in _delegates)
+  {
+    [delegate locationChanged:self];
+  }
+}
+
+#pragma mark - Delegate
+
+-(void) setDelegate:(DelegateType *)delegate
+{
+  if (!_delegates || !delegate)
+  {
+    _delegates = [NSMutableArray new];
+  }
+  
+  if (delegate) {
+    [_delegates addObject: delegate];
+  }
 }
 
 #pragma mark Reverse geocoding
