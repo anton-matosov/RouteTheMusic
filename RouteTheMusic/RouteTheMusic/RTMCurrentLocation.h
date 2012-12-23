@@ -8,6 +8,7 @@
 
 #import <Foundation/Foundation.h>
 #import <CoreLocation/CLLocation.h>
+#import "CMSearchParameters.h"
 
 @class RTMCurrentLocation;
 @protocol RTMCurrentLocationNotifications <NSObject>
@@ -23,5 +24,8 @@ typedef NSObject<RTMCurrentLocationNotifications> DelegateType;
 
 @property (weak, nonatomic) DelegateType* delegate;
 @property (strong, readonly, nonatomic) CLLocation* location;
+@property (strong, readonly, nonatomic) CMSearchParameters* geoposition;
+
+- (void)geodecodeCurrentLocation;
 
 @end
