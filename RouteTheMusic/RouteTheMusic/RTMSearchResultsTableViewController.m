@@ -8,12 +8,13 @@
 
 #import "RTMSearchResultsTableViewController.h"
 #import "RTMConfig.h"
-#import "Location.h"
+#import "CMLocation.h"
 #import "RTMGeocodingSearchHistory.h"
 #import <CoreLocation/CLPlacemark.h>
 #import <AddressBookUI/AddressBookUI.h>
+#import "CMGeocoder.h"
 
-@interface RTMSearchResultsTableViewController ()
+@interface RTMSearchResultsTableViewController () <CMGeocoderDelegate>
 
 #define STR(aString) aString ? aString : @"" 
 
@@ -22,13 +23,15 @@ enum DisplayMode {displayHistory, displaySearchResults};
 @property (nonatomic) enum DisplayMode displayMode;
 @property (strong, nonatomic) RTMGeocodingSearchHistory* searchHistory;
 @property (strong, nonatomic) NSArray* searchResult;
-@property (strong, nonatomic) GeocoderManager* geocoder;
+@property (strong, nonatomic) CMGeocoder* geocoder;
 
 @property (weak, nonatomic) UITableView* resultsTableView;
 
 @end
 
 @implementation RTMSearchResultsTableViewController
+
+#pragma mark - UIKit view related stuff
 
 - (id)initWithStyle:(UITableViewStyle)style
 {
@@ -47,21 +50,14 @@ enum DisplayMode {displayHistory, displaySearchResults};
 -(void)doInit
 {
   self.displayMode = displayHistory;
-  [self.searchHistory addEntryToHistory:@"aaaa"];
-  [self.searchHistory addEntryToHistory:@"ss"];
-  [self.searchHistory addEntryToHistory:@"ddd"];
-  [self.searchHistory addEntryToHistory:@"ffffff"];
 }
 
 - (void)viewDidLoad
 {
   [super viewDidLoad];
   
-  // Uncomment the following line to preserve selection between presentations.
-  // self.clearsSelectionOnViewWillAppear = NO;
-  
-  // Uncomment the following line to display an Edit button in the navigation bar for this view controller.
-  // self.navigationItem.rightBarButtonItem = self.editButtonItem;
+  self.clearsSelectionOnViewWillAppear = NO;
+  self.navigationItem.rightBarButtonItem = self.editButtonItem;
 }
 
 - (void)didReceiveMemoryWarning
@@ -69,6 +65,8 @@ enum DisplayMode {displayHistory, displaySearchResults};
   [super didReceiveMemoryWarning];
   // Dispose of any resources that can be recreated.
 }
+
+#pragma mark - Properties
 
 -(NSArray*) searchResult
 {
@@ -81,12 +79,22 @@ enum DisplayMode {displayHistory, displaySearchResults};
 }
 
 
--(GeocoderManager*) geocoder
+-(CMGeocoder*) geocoder
 {
   if ( ! _geocoder)
   {
-    _geocoder = [[GeocoderManager alloc] initWithApikey:apiKey searchFor:nil];
+    _geocoder = [CMGeocoder geocoderWithApikey:apiKey];
     _geocoder.delegate = self;
+    
+    CMGeosearchRequestParams * searchParams = [[CMGeosearchRequestParams alloc] init];
+    searchParams.returnResults = 20;
+    searchParams.skip = 0;
+    searchParams.returnGeometry = YES;
+    searchParams.returnLocation =YES;
+    searchParams.bbox = BoundingBoxZero;
+    searchParams.distance = 6000;
+    searchParams.bboxOnly = NO;
+    _geocoder.requestParameters = searchParams;
   }
   return _geocoder;
 }
@@ -109,35 +117,12 @@ enum DisplayMode {displayHistory, displaySearchResults};
   }
 }
 
-#pragma mark - Search results collection
-
-- (void)searchBarSearchButtonClicked:(UISearchBar *)searchBar
-{
-  NSLog(@"Search was started");
-  [UIApplication sharedApplication].networkActivityIndicatorVisible = YES;
-  [self.geocoder addSearchTask:searchBar.text];
-  //searchHelper.hidden = YES;
-  [searchBar resignFirstResponder];
-  
-  [self.searchHistory addEntryToHistory:searchBar.text];
-}
-
--(void) searchIsFinished:(NSArray*) results inBounds:(BBox*) bounds
-{
-  NSLog(@"Search is finished %@", results);
-  
-  self.searchResult = results;
-  self.displayMode = displaySearchResults;
-  [self.resultsTableView reloadData];
-  
-  [UIApplication sharedApplication].networkActivityIndicatorVisible = NO;
-}
-
+#pragma mark - Display controller delegate (filtering)
 
 - (BOOL)searchDisplayController:(UISearchDisplayController *)controller shouldReloadTableForSearchString:(NSString *)searchString
 {
-//  scope = [[self.searchDisplayController.searchBar scopeButtonTitles] objectAtIndex:[self.searchDisplayController.searchBar selectedScopeButtonIndex]];
- 
+  //  scope = [[self.searchDisplayController.searchBar scopeButtonTitles] objectAtIndex:[self.searchDisplayController.searchBar selectedScopeButtonIndex]];
+  
   [self.searchHistory filterHistoryByMask:searchString];
   self.displayMode = displayHistory;
   
@@ -149,10 +134,55 @@ enum DisplayMode {displayHistory, displaySearchResults};
 //{
 ////  [self filterContentForSearchText:[self.searchDisplayController.searchBar text] scope:
 ////   [[self.searchDisplayController.searchBar scopeButtonTitles] objectAtIndex:searchOption]];
-//  
+//
 //  // Return YES to cause the search result table view to be reloaded.
 //  return NO;
 //}
+
+
+#pragma mark - Search results collection
+
+- (void)searchBarSearchButtonClicked:(UISearchBar *)searchBar
+{
+  NSLog(@"Search was started");
+  [UIApplication sharedApplication].networkActivityIndicatorVisible = YES;
+  
+  //TODO: use "Free form address search"
+  //http://developers.cloudmade.com/projects/show/geocoding-http-api
+  //Allows you to find any address present in CloudMade’s databases. Address coverage varies by region and all address search services are rated “Alpha” services.
+  
+  [self.geocoder findObjectsWithName:searchBar.text type:@"address" aroundPoint:self.currentLocation.location.coordinate];
+  
+  //[self.geocoder findWithQuery:searchBar.text];
+  //[self.geocoder findWithGeosearchParamaters:[self decodeAddress:searchBar.text] ];
+  
+  [self.searchHistory addEntryToHistory:searchBar.text];
+}
+
+-(CMSearchParameters*) decodeAddress:(NSString*)fullAddress
+{
+  //CMSearchParameters* address = [CMSearchParameters new];
+  
+  return self.currentLocation.geoposition;
+}
+
+- (void)geocoder:(CMGeocoder *) geocoder didFindLocations:(NSArray *) locations
+{
+  NSLog(@"Search is finished %@", locations);
+ 
+  self.searchResult = locations;
+  self.displayMode = displaySearchResults;
+  [self.resultsTableView reloadData];
+  
+  [UIApplication sharedApplication].networkActivityIndicatorVisible = NO;
+}
+
+
+- (void)geocoder:(CMGeocoder *) geocoder didFailWithError:(NSError *) error
+{
+  NSLog(@"Geosearch failed with error: %@", error);
+  [UIApplication sharedApplication].networkActivityIndicatorVisible = NO;
+}
 
 #pragma mark - Table view data source
 
@@ -182,23 +212,24 @@ enum DisplayMode {displayHistory, displaySearchResults};
   static NSString *searchResultCellId = @"SearchResultCell";
   RTMSearchResultCell *cell = [self.tableView dequeueReusableCellWithIdentifier:searchResultCellId];
   
-  Location* location  = [self.searchResult objectAtIndex:indexPath.row];
+  CMLocation* location  = [self.searchResult objectAtIndex:indexPath.row];
   
-  cell.name.text = location.strName;
+  cell.name.text = location.name;
   cell.location.text = [self formatLocationAddress:location];
-
+  
   return cell;
 }
 
 
 
--(NSString*) formatLocationAddress:(Location*)location
+-(NSString*) formatLocationAddress:(CMLocation*)location
 {
-  CLLocation* clLocation = [[CLLocation alloc] initWithLatitude:location.fLatitude longitude:location.fLongitude];
+  CLLocationCoordinate2D coordinate = location.coordinate;
+  CLLocation* clLocation = [[CLLocation alloc] initWithLatitude:coordinate.latitude longitude:coordinate.longitude];
   CLLocationDistance distance = [self.currentLocation.location distanceFromLocation:clLocation];
   
   return [NSString stringWithFormat:@"%.1f km. %@ %@ %@ %@ %@", distance / 1000,
-                        STR(location.houseNumber), STR(location.road), STR(location.postcode),
+                        STR(location.house), STR(location.street), STR(location.postcode),
                                                                          STR(location.city), STR(location.county)];
 }
 

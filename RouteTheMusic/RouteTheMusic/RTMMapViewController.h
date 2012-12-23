@@ -18,5 +18,6 @@
 
 @property (strong, nonatomic) IBOutlet RTMCurrentLocation* currentLocation;
 @property (strong, nonatomic) IBOutlet RTMMapMarker* currentLocationMarker;
+@property (weak, nonatomic) IBOutlet UILabel *coordinatesLabel;
 
 @end

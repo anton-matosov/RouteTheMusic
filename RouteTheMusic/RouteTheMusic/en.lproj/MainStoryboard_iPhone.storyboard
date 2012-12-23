@@ -26,6 +26,13 @@
                                             <outlet property="delegate" destination="2" id="Nmn-MK-RYO"/>
                                         </connections>
                                     </searchBar>
+                                    <label opaque="NO" clipsSubviews="YES" userInteractionEnabled="NO" contentMode="left" text="Coordinates" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" id="0E4-pH-Ojh">
+                                        <rect key="frame" x="20" y="44" width="280" height="21"/>
+                                        <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                                        <fontDescription key="fontDescription" type="system" pointSize="17"/>
+                                        <color key="textColor" cocoaTouchSystemColor="darkTextColor"/>
+                                        <nil key="highlightedColor"/>
+                                    </label>
                                 </subviews>
                                 <color key="backgroundColor" red="0.85695482336956519" green="0.66992901411066352" blue="0.11432106166666167" alpha="1" colorSpace="calibratedRGB"/>
                             </view>
@@ -34,6 +41,7 @@
                     </view>
                     <tabBarItem key="tabBarItem" title="Map" image="maps.png" id="7"/>
                     <connections>
+                        <outlet property="coordinatesLabel" destination="0E4-pH-Ojh" id="CRZ-zI-ndm"/>
                         <outlet property="mapView" destination="YRH-nB-C7c" id="OsR-XB-ToW"/>
                         <outlet property="searchBar" destination="Wdv-lL-4kW" id="lMK-Dy-M5l"/>
                         <outlet property="searchDisplayController" destination="3vv-91-6v3" id="ae7-ST-w3L"/>

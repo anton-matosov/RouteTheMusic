@@ -12,7 +12,7 @@
 #import "RTMConfig.h"
 #import "RTMSearchResultsTableViewController.h"
 
-@interface RTMMapViewController ()
+@interface RTMMapViewController ()<RTMCurrentLocationNotifications>
 
 @property (strong, nonatomic) RTMAutoHideController* autoHideController;
 @property (strong, nonatomic) RTMSearchResultsTableViewController* searchResults;
@@ -28,6 +28,7 @@
   if ( ! _currentLocation)
   {
     _currentLocation = [[RTMCurrentLocation alloc] init];
+    _currentLocation.delegate = self;
   }
   
   return _currentLocation;
@@ -104,4 +105,13 @@ didSelectViewController:(UIViewController *)viewController
 }
 
 
+- (void)viewDidUnload {
+  [self setCoordinatesLabel:nil];
+  [super viewDidUnload];
+}
+
+-(void)locationChanged:(RTMCurrentLocation *)currentLocation
+{
+  self.coordinatesLabel.text = [NSString stringWithFormat:@"%.5f %.5f", currentLocation.location.coordinate.latitude, currentLocation.location.coordinate.longitude];
+}
 @end
