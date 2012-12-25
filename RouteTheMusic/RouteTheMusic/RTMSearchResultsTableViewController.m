@@ -29,6 +29,8 @@ enum DisplayMode {displayHistory, displaySearchResults};
 
 @implementation RTMSearchResultsTableViewController
 
+static NSString *searchResultCellId = @"SearchResultCell";
+
 #pragma mark - UIKit view related stuff
 
 - (id)initWithStyle:(UITableViewStyle)style
@@ -54,7 +56,7 @@ enum DisplayMode {displayHistory, displaySearchResults};
 {
   [super viewDidLoad];
   
-  self.clearsSelectionOnViewWillAppear = NO;
+  self.clearsSelectionOnViewWillAppear = YES;
   self.navigationItem.rightBarButtonItem = self.editButtonItem;
 }
 
@@ -207,7 +209,6 @@ enum DisplayMode {displayHistory, displaySearchResults};
     return [self.searchHistory tableView:tableView cellForRowAtIndexPath:indexPath];
   }
   
-  static NSString *searchResultCellId = @"SearchResultCell";
   RTMSearchResultCell *cell = [self.tableView dequeueReusableCellWithIdentifier:searchResultCellId];
   
   CMLocation* location  = [self.searchResult objectAtIndex:indexPath.row];
@@ -274,13 +275,10 @@ enum DisplayMode {displayHistory, displaySearchResults};
 
 - (void)tableView:(UITableView *)tableView didSelectRowAtIndexPath:(NSIndexPath *)indexPath
 {
-  // Navigation logic may go here. Create and push another view controller.
-  /*
-   <#DetailViewController#> *detailViewController = [[<#DetailViewController#> alloc] initWithNibName:@"<#Nib name#>" bundle:nil];
-   // ...
-   // Pass the selected object to the new view controller.
-   [self.navigationController pushViewController:detailViewController animated:YES];
-   */
+  if (self.displayMode == displayHistory) {
+    self.searchBar.text = [self.searchHistory objectAtIndex:indexPath.row];
+    return;
+  }
 }
 
 @end
