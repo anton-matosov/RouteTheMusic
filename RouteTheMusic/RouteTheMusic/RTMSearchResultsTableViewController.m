@@ -234,6 +234,10 @@ static NSString *searchResultCellId = @"SearchResultCell";
     cell.location.text = [NSString stringWithFormat:@"%@. %@", distanceString, address];
   }
 }
+
+- (CGFloat)tableView:(UITableView *)tableView heightForRowAtIndexPath:(NSIndexPath *)indexPath
+{
+  return self.tableView.rowHeight;
 }
 
 /*
