@@ -213,23 +213,27 @@ static NSString *searchResultCellId = @"SearchResultCell";
   
   CMLocation* location  = [self.searchResult objectAtIndex:indexPath.row];
   
-  cell.name.text = location.name;
-  cell.location.text = [self formatLocationAddress:location];
+  [self formatLocationAddress:location forTableCell:cell];
   
   return cell;
 }
 
-
-
--(NSString*) formatLocationAddress:(CMLocation*)location
+-(void) formatLocationAddress:(CMLocation*)location forTableCell:(RTMSearchResultCell*) cell
 {
   CLLocationCoordinate2D coordinate = location.coordinate;
   CLLocation* clLocation = [[CLLocation alloc] initWithLatitude:coordinate.latitude longitude:coordinate.longitude];
   CLLocationDistance distance = [self.currentLocation.location distanceFromLocation:clLocation];
   
-  return [NSString stringWithFormat:@"%.1f km. %@ %@ %@ %@ %@", distance / 1000,
-                        STR(location.house), STR(location.street), STR(location.postcode),
-                                                                         STR(location.city), STR(location.county)];
+  NSString* address = [NSString stringWithFormat:@"%@ %@ %@ %@ %@", STR(location.house), STR(location.street), STR(location.postcode), STR(location.city), STR(location.county)];
+  NSString* distanceString = [NSString stringWithFormat:@"%.1f km", distance / 1000];
+  if ([location.name compare:location.house] == NSOrderedSame) {
+    cell.name.text = address;
+    cell.location.text = distanceString;
+  } else {
+    cell.name.text = location.name;
+    cell.location.text = [NSString stringWithFormat:@"%@. %@", distanceString, address];
+  }
+}
 }
 
 /*
