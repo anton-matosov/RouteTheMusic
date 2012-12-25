@@ -1,0 +1,7 @@
+//
+// Prefix header for all source files of the 'LibGeocoding' target in the 'LibGeocoding' project
+//
+
+#ifdef __OBJC__
+  #import <Foundation/Foundation.h>
+#endif
