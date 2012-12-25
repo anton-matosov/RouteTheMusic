@@ -51,6 +51,7 @@
   {
     _searchResults = [self.storyboard instantiateViewControllerWithIdentifier:@"SearchResultsViewController"];
     _searchResults.currentLocation = self.currentLocation;
+    _searchResults.delegate = self;
   }
   
   return _searchResults;
@@ -75,6 +76,7 @@
   self.autoHideController.animatedView = self.searchBar;
   self.tabBarController.delegate = self;
 
+  self.searchResults.searchBar = self.searchBar;
   self.searchBar.delegate =  self.searchResults;
   self.searchDisplayController.searchResultsDataSource = self.searchResults;
   self.searchDisplayController.searchResultsDelegate = self.searchResults;
@@ -135,5 +137,18 @@ didSelectViewController:(UIViewController *)viewController
                                 STR(geoposition.house), STR(geoposition.street), STR(geoposition.postcode),
                                 STR(geoposition.city), STR(geoposition.county)];
 }
+
+-(void) showLocationOnMap:(CLLocationCoordinate2D)location withName:(NSString*)name
+{
+  RTMMapMarker* foundLocation =
+  [[RTMMapMarker alloc] initWithMapView:self.mapView
+                             atPosition:location
+                              withImage:[UIImage imageNamed:@"marker-bubble-azure-32"]
+                        withAnchorPoint:CGPointMake(.5, 1.)];
+  
+  [foundLocation showOnMap];
+  
+  [self.searchDisplayController setActive:NO animated:YES];
 }
+
 @end

@@ -287,6 +287,10 @@ static NSString *searchResultCellId = @"SearchResultCell";
     self.searchBar.text = [self.searchHistory objectAtIndex:indexPath.row];
     return;
   }
+  
+  CMLocation* location  = [self.searchResult objectAtIndex:indexPath.row];
+  
+  [self.delegate showLocationOnMap:location.coordinate withName:location.name];
 }
 
 @end

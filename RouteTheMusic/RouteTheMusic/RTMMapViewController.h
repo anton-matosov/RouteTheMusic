@@ -11,7 +11,14 @@
 #import "RTMMapMarker.h"
 #import "RTMCurrentLocation.h"
 
-@interface RTMMapViewController : UIViewController<UITabBarControllerDelegate>
+@protocol RTMMapDelegate <NSObject>
+
+@required
+-(void) showLocationOnMap:(CLLocationCoordinate2D)location withName:(NSString*)name;
+
+@end
+
+@interface RTMMapViewController : UIViewController<UITabBarControllerDelegate, RTMMapDelegate>
 
 @property (weak, nonatomic) IBOutlet RMMapView* mapView;
 @property (weak, nonatomic) IBOutlet UISearchBar *searchBar;
