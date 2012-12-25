@@ -31,8 +31,9 @@
   
   if (self)
   {
-    currentLocation.delegate = self;
     self.singleShotUpdate = YES;
+    currentLocation.delegate = self;
+    self.position = currentLocation.location.coordinate;
   }
   
   return self;
@@ -48,6 +49,7 @@
     return self;
   }
   
+  self.position = position;
   self.mapView = mapView;
   self.marker = [[RMMarker alloc] initWithUIImage:image anchorPoint:anchorPoint];
   [mapView.contents.markerManager addMarker:self.marker AtLatLong:position];
@@ -55,7 +57,7 @@
   return self;
 }
 
--(void)locationChanged:(RTMCurrentLocation *)currentLocation
+-(void)locationChanged:(RTMCurrentLocation *)currentLocation fromLocation:(CLLocation *)oldLocation
 {
   self.position = currentLocation.location.coordinate;
 }
