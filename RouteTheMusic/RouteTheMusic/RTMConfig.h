@@ -18,3 +18,7 @@ enum RTMDefaults
 static const double uiAutohideDelayAtStartup = 5.0;
 static const double uiAutohideDelay = 2.0;
 static const double uiAutohideAnimationDuration = 0.2;
+
+
+#define STR(aString) aString ? aString : @""
+

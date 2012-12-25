@@ -16,8 +16,6 @@
 
 @interface RTMSearchResultsTableViewController () <CMGeocoderDelegate>
 
-#define STR(aString) aString ? aString : @"" 
-
 enum DisplayMode {displayHistory, displaySearchResults};
 
 @property (nonatomic) enum DisplayMode displayMode;
