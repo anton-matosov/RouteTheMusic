@@ -4,6 +4,11 @@
 <dict>
 	<key>SchemeUserState</key>
 	<dict>
+		<key>LibGeocoding.xcscheme</key>
+		<dict>
+			<key>orderHint</key>
+			<integer>1</integer>
+		</dict>
 		<key>RouteTheMusic.xcscheme</key>
 		<dict>
 			<key>orderHint</key>
@@ -18,6 +23,16 @@
 			<true/>
 		</dict>
 		<key>22201F55167BEF610059BE4F</key>
+		<dict>
+			<key>primary</key>
+			<true/>
+		</dict>
+		<key>22EF618A16898C0000C35C88</key>
+		<dict>
+			<key>primary</key>
+			<true/>
+		</dict>
+		<key>22EF619816898C0100C35C88</key>
 		<dict>
 			<key>primary</key>
 			<true/>

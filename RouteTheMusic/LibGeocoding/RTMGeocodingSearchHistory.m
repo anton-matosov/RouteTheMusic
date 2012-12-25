@@ -7,6 +7,8 @@
 //
 
 #import "RTMGeocodingSearchHistory.h"
+#import <UIKit/UITableViewCell.h>
+#import <UIKit/UILabel.h>
 
 @interface RTMGeocodingSearchHistory ()
 
@@ -36,6 +38,11 @@
   }
   
   return _filteredHistoryItems;
+}
+
+-(NSString*) objectAtIndex:(NSInteger) index
+{
+  return [self.filteredHistoryItems objectAtIndex:index];
 }
 
 -(void) addEntryToHistory:(NSString*) historyEntry

@@ -7,6 +7,7 @@
 //
 
 #import "RTMCurrentLocation.h"
+#import <UIKit/UIKit.h>
 #import <CoreLocation/CLLocationManager.h>
 #import <CoreLocation/CLLocationManagerDelegate.h>
 #include <math.h>
@@ -18,8 +19,8 @@
 {
   CLLocation* _location;
   CMSearchParameters* _geoposition;
-  
   NSMutableArray* _delegates;
+  BOOL _geocodingInProgress;
 }
 @property (strong, nonatomic) CLLocationManager* locationManager;
 @property (strong, nonatomic) CMGeocoder* geocoder;
@@ -107,7 +108,9 @@ NSString* locationKey = @"currentLocation";
   
   for (DelegateType* delegate in _delegates)
   {
-    [delegate locationChanged:self];
+    if ([delegate respondsToSelector:@selector(locationChanged:fromLocation:)]) {
+      [delegate locationChanged:self fromLocation:oldLocation];
+    }
   }
 }
 
@@ -141,7 +144,7 @@ NSString* locationKey = @"currentLocation";
     searchParams.returnLocation = YES;
     searchParams.bbox = BoundingBoxZero;
     searchParams.bboxOnly = NO;
-    searchParams.distance = 1000;
+    searchParams.distance = 10000;
     
     _geocoder.requestParameters = searchParams;
   }
@@ -162,31 +165,82 @@ NSString* locationKey = @"currentLocation";
 
 - (void)geodecodeCurrentLocation
 {
-  NSLog(@"Reverse-geocoding started");
-  if (!_geoposition)
-  {
+  if (!_geoposition) {
     _geoposition = [CMSearchParameters new];
   }
   
-  [self.geocoder findObjects:@"address" aroundCoordinate:self.location.coordinate];
+  if (!_geocodingInProgress) {
+    _geocodingInProgress = YES;
+    
+    NSLog(@"Reverse-geocoding started");
+    
+    //[self.geocoder findObjects:@"address" aroundCoordinate:self.location.coordinate];
+    
+    static CLGeocoder* geo = nil;
+    if (!geo) {
+      geo = [CLGeocoder new];
+    }
+    
+    [geo reverseGeocodeLocation:self.location completionHandler:^(NSArray *placemarks, NSError *error){
+      if (error) {
+        [self geocoder:nil didFailWithError:error];
+        return;
+      }
+      
+      [self geocoder:nil didFindLocations:placemarks];
+      //CLPlacemark* place = [placemarks objectAtIndex:0];
+      //NSLog(@"Current geocoded location: %@", place.addressDictionary);
+    }];
+    
+  }
 }
 
 - (void)geocoder:(CMGeocoder *) geocoder didFailWithError:(NSError *) error
 {
   NSLog(@"Failed to get reverse-geocode current location with error: %@", error);
+  _geocodingInProgress = NO;
 }
 
 - (void)geocoder:(CMGeocoder *) geocoder didFindLocations:(NSArray *) locations
 {
-  CMLocation* geocodedLocation = [locations objectAtIndex:0];
+  _geocodingInProgress = NO;
+  if (locations.count == 0) {
+    NSLog(@"Shit happened. didFindLocations called, but with the empty locations array...");
+    return;
+  }
+  //CMLocation* geocodedLocation = [locations objectAtIndex:0];
+  CLPlacemark* geocodedLocation = [locations objectAtIndex:0];
   
-  _geoposition.city = geocodedLocation.city;
-  _geoposition.country = geocodedLocation.country;
-  _geoposition.county = geocodedLocation.county;
-  _geoposition.postcode = geocodedLocation.postcode;
-  _geoposition.street = geocodedLocation.street;
-  _geoposition.house = geocodedLocation.house;
+  BOOL changed = YES;/*([_geoposition.city compare:geocodedLocation.city] != NSOrderedSame
+                  || [_geoposition.country compare:geocodedLocation.country] != NSOrderedSame
+                  || [_geoposition.county compare:geocodedLocation.county] != NSOrderedSame
+                  || [_geoposition.postcode compare:geocodedLocation.postcode] != NSOrderedSame
+                  || [_geoposition.street compare:geocodedLocation.street] != NSOrderedSame
+                  || [_geoposition.house compare:geocodedLocation.house] != NSOrderedSame);*/
   
+  if (changed)
+  {
+//    _geoposition.city = geocodedLocation.city;
+//    _geoposition.country = geocodedLocation.country;
+//    _geoposition.county = geocodedLocation.county;
+//    _geoposition.postcode = geocodedLocation.postcode;
+//    _geoposition.street = geocodedLocation.street;
+//    _geoposition.house = geocodedLocation.house;
+    
+    _geoposition.city = geocodedLocation.locality;
+    _geoposition.country = geocodedLocation.country;
+    _geoposition.county = geocodedLocation.subLocality;
+    _geoposition.postcode = geocodedLocation.postalCode;
+    _geoposition.street = geocodedLocation.thoroughfare;
+    _geoposition.house = geocodedLocation.subThoroughfare;
+    
+    for (DelegateType* delegate in _delegates)
+    {
+      if ([delegate respondsToSelector:@selector(geopositionChanged:)]) {
+        [delegate geopositionChanged:self];
+      }
+    }
+  }
   
   NSLog(@"Current geocoded location: %@ %@ %@ %@", _geoposition.house, _geoposition.street, _geoposition.city, _geoposition.country);
 }

@@ -20,6 +20,48 @@
                ReferencedContainer = "container:RouteTheMusic.xcodeproj">
             </BuildableReference>
          </BuildActionEntry>
+         <BuildActionEntry
+            buildForTesting = "YES"
+            buildForRunning = "NO"
+            buildForProfiling = "NO"
+            buildForArchiving = "NO"
+            buildForAnalyzing = "NO">
+            <BuildableReference
+               BuildableIdentifier = "primary"
+               BlueprintIdentifier = "22201F55167BEF610059BE4F"
+               BuildableName = "RouteTheMusicTests.octest"
+               BlueprintName = "RouteTheMusicTests"
+               ReferencedContainer = "container:RouteTheMusic.xcodeproj">
+            </BuildableReference>
+         </BuildActionEntry>
+         <BuildActionEntry
+            buildForTesting = "YES"
+            buildForRunning = "NO"
+            buildForProfiling = "NO"
+            buildForArchiving = "NO"
+            buildForAnalyzing = "YES">
+            <BuildableReference
+               BuildableIdentifier = "primary"
+               BlueprintIdentifier = "22EF618A16898C0000C35C88"
+               BuildableName = "libLibGeocoding.a"
+               BlueprintName = "LibGeocoding"
+               ReferencedContainer = "container:RouteTheMusic.xcodeproj">
+            </BuildableReference>
+         </BuildActionEntry>
+         <BuildActionEntry
+            buildForTesting = "YES"
+            buildForRunning = "NO"
+            buildForProfiling = "NO"
+            buildForArchiving = "NO"
+            buildForAnalyzing = "YES">
+            <BuildableReference
+               BuildableIdentifier = "primary"
+               BlueprintIdentifier = "22EF619816898C0100C35C88"
+               BuildableName = "LibGeocodingTests.octest"
+               BlueprintName = "LibGeocodingTests"
+               ReferencedContainer = "container:RouteTheMusic.xcodeproj">
+            </BuildableReference>
+         </BuildActionEntry>
       </BuildActionEntries>
    </BuildAction>
    <TestAction

@@ -15,8 +15,6 @@
 		2203FE981680FDAC000B82EE /* RTMMapViewController.m in Sources */ = {isa = PBXBuildFile; fileRef = 2203FE971680FDAC000B82EE /* RTMMapViewController.m */; };
 		2203FE9C16810084000B82EE /* RTMMapMarker.m in Sources */ = {isa = PBXBuildFile; fileRef = 2203FE9B16810084000B82EE /* RTMMapMarker.m */; };
 		2203FE9D16810084000B82EE /* RTMMapMarker.m in Sources */ = {isa = PBXBuildFile; fileRef = 2203FE9B16810084000B82EE /* RTMMapMarker.m */; };
-		2203FEA016810F78000B82EE /* RTMCurrentLocation.m in Sources */ = {isa = PBXBuildFile; fileRef = 2203FE9F16810F78000B82EE /* RTMCurrentLocation.m */; };
-		2203FEA116810F78000B82EE /* RTMCurrentLocation.m in Sources */ = {isa = PBXBuildFile; fileRef = 2203FE9F16810F78000B82EE /* RTMCurrentLocation.m */; };
 		2203FEAD1681395F000B82EE /* Icon-72.png in Resources */ = {isa = PBXBuildFile; fileRef = 2203FEA31681395F000B82EE /* Icon-72.png */; };
 		2203FEAE1681395F000B82EE /* Icon-72.png in Resources */ = {isa = PBXBuildFile; fileRef = 2203FEA31681395F000B82EE /* Icon-72.png */; };
 		2203FEAF1681395F000B82EE /* Icon-72@2x.png in Resources */ = {isa = PBXBuildFile; fileRef = 2203FEA41681395F000B82EE /* Icon-72@2x.png */; };
@@ -79,8 +77,20 @@
 		22EF615B1683D34C00C35C88 /* RTMSearchResultCell.m in Sources */ = {isa = PBXBuildFile; fileRef = 22EF615A1683D34C00C35C88 /* RTMSearchResultCell.m */; };
 		22EF615C1683D34C00C35C88 /* RTMSearchResultCell.m in Sources */ = {isa = PBXBuildFile; fileRef = 22EF615A1683D34C00C35C88 /* RTMSearchResultCell.m */; };
 		22EF616B1683EDAB00C35C88 /* AddressBookUI.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 22EF616A1683EDAB00C35C88 /* AddressBookUI.framework */; };
-		22EF616E1684F22700C35C88 /* RTMGeocodingSearchHistory.m in Sources */ = {isa = PBXBuildFile; fileRef = 22EF616D1684F22700C35C88 /* RTMGeocodingSearchHistory.m */; };
-		22EF616F1684F22700C35C88 /* RTMGeocodingSearchHistory.m in Sources */ = {isa = PBXBuildFile; fileRef = 22EF616D1684F22700C35C88 /* RTMGeocodingSearchHistory.m */; };
+		22EF618C16898C0000C35C88 /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 22201F27167BEF610059BE4F /* Foundation.framework */; };
+		22EF619A16898C0100C35C88 /* SenTestingKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 22201F57167BEF610059BE4F /* SenTestingKit.framework */; };
+		22EF619B16898C0100C35C88 /* UIKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 22201F25167BEF610059BE4F /* UIKit.framework */; };
+		22EF619C16898C0100C35C88 /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 22201F27167BEF610059BE4F /* Foundation.framework */; };
+		22EF619F16898C0100C35C88 /* libLibGeocoding.a in Frameworks */ = {isa = PBXBuildFile; fileRef = 22EF618B16898C0000C35C88 /* libLibGeocoding.a */; };
+		22EF61A516898C0100C35C88 /* InfoPlist.strings in Resources */ = {isa = PBXBuildFile; fileRef = 22EF61A316898C0100C35C88 /* InfoPlist.strings */; };
+		22EF61A816898C0100C35C88 /* LibGeocodingTests.m in Sources */ = {isa = PBXBuildFile; fileRef = 22EF61A716898C0100C35C88 /* LibGeocodingTests.m */; };
+		22EF61B116898C7800C35C88 /* RTMGeocoder.m in Sources */ = {isa = PBXBuildFile; fileRef = 22EF61B016898C7800C35C88 /* RTMGeocoder.m */; };
+		22EF61B216898C7800C35C88 /* RTMGeocoder.m in Sources */ = {isa = PBXBuildFile; fileRef = 22EF61B016898C7800C35C88 /* RTMGeocoder.m */; };
+		22EF61B716898CF300C35C88 /* RTMCurrentLocation.m in Sources */ = {isa = PBXBuildFile; fileRef = 22EF61B416898CF300C35C88 /* RTMCurrentLocation.m */; };
+		22EF61B816898CF300C35C88 /* RTMCurrentLocation.m in Sources */ = {isa = PBXBuildFile; fileRef = 22EF61B416898CF300C35C88 /* RTMCurrentLocation.m */; };
+		22EF61B916898CF300C35C88 /* RTMGeocodingSearchHistory.m in Sources */ = {isa = PBXBuildFile; fileRef = 22EF61B616898CF300C35C88 /* RTMGeocodingSearchHistory.m */; };
+		22EF61BA16898CF300C35C88 /* RTMGeocodingSearchHistory.m in Sources */ = {isa = PBXBuildFile; fileRef = 22EF61B616898CF300C35C88 /* RTMGeocodingSearchHistory.m */; };
+		22EF61BD16898E6A00C35C88 /* libLibGeocoding.a in Frameworks */ = {isa = PBXBuildFile; fileRef = 22EF618B16898C0000C35C88 /* libLibGeocoding.a */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
@@ -91,7 +101,33 @@
 			remoteGlobalIDString = 22201F20167BEF610059BE4F;
 			remoteInfo = RouteTheMusic;
 		};
+		22EF619D16898C0100C35C88 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 22201F18167BEF610059BE4F /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 22EF618A16898C0000C35C88;
+			remoteInfo = LibGeocoding;
+		};
+		22EF61BB16898E0800C35C88 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 22201F18167BEF610059BE4F /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 22EF618A16898C0000C35C88;
+			remoteInfo = LibGeocoding;
+		};
 /* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		22EF618916898C0000C35C88 /* CopyFiles */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "include/${PRODUCT_NAME}";
+			dstSubfolderSpec = 16;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
 
 /* Begin PBXFileReference section */
 		2203FE85167FCD04000B82EE /* current-location-blue.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; name = "current-location-blue.png"; path = "RouteTheMusic/Images/current-location-blue.png"; sourceTree = "<group>"; };
@@ -104,8 +140,6 @@
 		2203FE991680FEBC000B82EE /* RTMConfig.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = RTMConfig.h; sourceTree = "<group>"; };
 		2203FE9A16810084000B82EE /* RTMMapMarker.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = RTMMapMarker.h; sourceTree = "<group>"; };
 		2203FE9B16810084000B82EE /* RTMMapMarker.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = RTMMapMarker.m; sourceTree = "<group>"; };
-		2203FE9E16810F78000B82EE /* RTMCurrentLocation.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = RTMCurrentLocation.h; sourceTree = "<group>"; };
-		2203FE9F16810F78000B82EE /* RTMCurrentLocation.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = RTMCurrentLocation.m; sourceTree = "<group>"; };
 		2203FEA31681395F000B82EE /* Icon-72.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "Icon-72.png"; sourceTree = "<group>"; };
 		2203FEA41681395F000B82EE /* Icon-72@2x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "Icon-72@2x.png"; sourceTree = "<group>"; };
 		2203FEA51681395F000B82EE /* Icon-Small-50.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "Icon-Small-50.png"; sourceTree = "<group>"; };
@@ -157,8 +191,19 @@
 		22EF615A1683D34C00C35C88 /* RTMSearchResultCell.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = RTMSearchResultCell.m; sourceTree = "<group>"; };
 		22EF61681683ED8700C35C88 /* AddressBook.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = AddressBook.framework; path = System/Library/Frameworks/AddressBook.framework; sourceTree = SDKROOT; };
 		22EF616A1683EDAB00C35C88 /* AddressBookUI.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = AddressBookUI.framework; path = System/Library/Frameworks/AddressBookUI.framework; sourceTree = SDKROOT; };
-		22EF616C1684F22700C35C88 /* RTMGeocodingSearchHistory.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = RTMGeocodingSearchHistory.h; sourceTree = "<group>"; };
-		22EF616D1684F22700C35C88 /* RTMGeocodingSearchHistory.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = RTMGeocodingSearchHistory.m; sourceTree = "<group>"; };
+		22EF618B16898C0000C35C88 /* libLibGeocoding.a */ = {isa = PBXFileReference; explicitFileType = archive.ar; includeInIndex = 0; path = libLibGeocoding.a; sourceTree = BUILT_PRODUCTS_DIR; };
+		22EF618F16898C0100C35C88 /* LibGeocoding-Prefix.pch */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = "LibGeocoding-Prefix.pch"; sourceTree = "<group>"; };
+		22EF619916898C0100C35C88 /* LibGeocodingTests.octest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = LibGeocodingTests.octest; sourceTree = BUILT_PRODUCTS_DIR; };
+		22EF61A216898C0100C35C88 /* LibGeocodingTests-Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = "LibGeocodingTests-Info.plist"; sourceTree = "<group>"; };
+		22EF61A416898C0100C35C88 /* en */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = en; path = en.lproj/InfoPlist.strings; sourceTree = "<group>"; };
+		22EF61A616898C0100C35C88 /* LibGeocodingTests.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = LibGeocodingTests.h; sourceTree = "<group>"; };
+		22EF61A716898C0100C35C88 /* LibGeocodingTests.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = LibGeocodingTests.m; sourceTree = "<group>"; };
+		22EF61AF16898C7800C35C88 /* RTMGeocoder.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = RTMGeocoder.h; sourceTree = "<group>"; };
+		22EF61B016898C7800C35C88 /* RTMGeocoder.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = RTMGeocoder.m; sourceTree = "<group>"; };
+		22EF61B316898CF300C35C88 /* RTMCurrentLocation.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = RTMCurrentLocation.h; sourceTree = "<group>"; };
+		22EF61B416898CF300C35C88 /* RTMCurrentLocation.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = RTMCurrentLocation.m; sourceTree = "<group>"; };
+		22EF61B516898CF300C35C88 /* RTMGeocodingSearchHistory.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = RTMGeocodingSearchHistory.h; sourceTree = "<group>"; };
+		22EF61B616898CF300C35C88 /* RTMGeocodingSearchHistory.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = RTMGeocodingSearchHistory.m; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -166,6 +211,7 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				22EF61BD16898E6A00C35C88 /* libLibGeocoding.a in Frameworks */,
 				22EF616B1683EDAB00C35C88 /* AddressBookUI.framework in Frameworks */,
 				22759877167BF21800748EC1 /* CoreLocation.framework in Frameworks */,
 				22759874167BF21300748EC1 /* QuartzCore.framework in Frameworks */,
@@ -195,6 +241,25 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
+		22EF618816898C0000C35C88 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				22EF618C16898C0000C35C88 /* Foundation.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		22EF619516898C0100C35C88 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				22EF619A16898C0100C35C88 /* SenTestingKit.framework in Frameworks */,
+				22EF619B16898C0100C35C88 /* UIKit.framework in Frameworks */,
+				22EF619C16898C0100C35C88 /* Foundation.framework in Frameworks */,
+				22EF619F16898C0100C35C88 /* libLibGeocoding.a in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 /* End PBXFrameworksBuildPhase section */
 
 /* Begin PBXGroup section */
@@ -219,10 +284,10 @@
 		22201F16167BEF610059BE4F = {
 			isa = PBXGroup;
 			children = (
-				22EF616A1683EDAB00C35C88 /* AddressBookUI.framework */,
-				22EF61681683ED8700C35C88 /* AddressBook.framework */,
 				22201F2B167BEF610059BE4F /* RouteTheMusic */,
 				22201F5D167BEF610059BE4F /* RouteTheMusicTests */,
+				22EF618D16898C0000C35C88 /* LibGeocoding */,
+				22EF61A016898C0100C35C88 /* LibGeocodingTests */,
 				22201F24167BEF610059BE4F /* Frameworks */,
 				22201F22167BEF610059BE4F /* Products */,
 				2275988C167BFBB100748EC1 /* Images */,
@@ -234,6 +299,8 @@
 			children = (
 				22201F21167BEF610059BE4F /* Route The Music.app */,
 				22201F56167BEF610059BE4F /* RouteTheMusicTests.octest */,
+				22EF618B16898C0000C35C88 /* libLibGeocoding.a */,
+				22EF619916898C0100C35C88 /* LibGeocodingTests.octest */,
 			);
 			name = Products;
 			sourceTree = "<group>";
@@ -246,6 +313,8 @@
 				22759880167BF4EA00748EC1 /* libProj4.a */,
 				2275987D167BF49600748EC1 /* libCloudMadeApi.a */,
 				22759883167BF4F700748EC1 /* libMapView.a */,
+				22EF61681683ED8700C35C88 /* AddressBook.framework */,
+				22EF616A1683EDAB00C35C88 /* AddressBookUI.framework */,
 				22759876167BF21800748EC1 /* CoreLocation.framework */,
 				22759873167BF21300748EC1 /* QuartzCore.framework */,
 				22201F25167BEF610059BE4F /* UIKit.framework */,
@@ -266,8 +335,6 @@
 				22201F40167BEF610059BE4F /* MainStoryboard_iPad.storyboard */,
 				22EF614616827E6800C35C88 /* RTMSearchResultsTableViewController.h */,
 				22EF614716827E6800C35C88 /* RTMSearchResultsTableViewController.m */,
-				22EF616C1684F22700C35C88 /* RTMGeocodingSearchHistory.h */,
-				22EF616D1684F22700C35C88 /* RTMGeocodingSearchHistory.m */,
 				22EF61591683D34C00C35C88 /* RTMSearchResultCell.h */,
 				22EF615A1683D34C00C35C88 /* RTMSearchResultCell.m */,
 				22201F43167BEF610059BE4F /* RTMFirstViewController.h */,
@@ -276,8 +343,6 @@
 				22EF6141168235ED00C35C88 /* RTMAutoHideController.h */,
 				22EF6142168235ED00C35C88 /* RTMAutoHideController.m */,
 				22201F4B167BEF610059BE4F /* RTMSecondViewController.m */,
-				2203FE9E16810F78000B82EE /* RTMCurrentLocation.h */,
-				2203FE9F16810F78000B82EE /* RTMCurrentLocation.m */,
 				2203FE961680FDAC000B82EE /* RTMMapViewController.h */,
 				2203FE971680FDAC000B82EE /* RTMMapViewController.m */,
 				2203FE9A16810084000B82EE /* RTMMapMarker.h */,
@@ -334,6 +399,47 @@
 			name = Images;
 			sourceTree = "<group>";
 		};
+		22EF618D16898C0000C35C88 /* LibGeocoding */ = {
+			isa = PBXGroup;
+			children = (
+				22EF61B316898CF300C35C88 /* RTMCurrentLocation.h */,
+				22EF61B416898CF300C35C88 /* RTMCurrentLocation.m */,
+				22EF61B516898CF300C35C88 /* RTMGeocodingSearchHistory.h */,
+				22EF61B616898CF300C35C88 /* RTMGeocodingSearchHistory.m */,
+				22EF61AF16898C7800C35C88 /* RTMGeocoder.h */,
+				22EF61B016898C7800C35C88 /* RTMGeocoder.m */,
+				22EF618E16898C0100C35C88 /* Supporting Files */,
+			);
+			path = LibGeocoding;
+			sourceTree = "<group>";
+		};
+		22EF618E16898C0100C35C88 /* Supporting Files */ = {
+			isa = PBXGroup;
+			children = (
+				22EF618F16898C0100C35C88 /* LibGeocoding-Prefix.pch */,
+			);
+			name = "Supporting Files";
+			sourceTree = "<group>";
+		};
+		22EF61A016898C0100C35C88 /* LibGeocodingTests */ = {
+			isa = PBXGroup;
+			children = (
+				22EF61A616898C0100C35C88 /* LibGeocodingTests.h */,
+				22EF61A716898C0100C35C88 /* LibGeocodingTests.m */,
+				22EF61A116898C0100C35C88 /* Supporting Files */,
+			);
+			path = LibGeocodingTests;
+			sourceTree = "<group>";
+		};
+		22EF61A116898C0100C35C88 /* Supporting Files */ = {
+			isa = PBXGroup;
+			children = (
+				22EF61A216898C0100C35C88 /* LibGeocodingTests-Info.plist */,
+				22EF61A316898C0100C35C88 /* InfoPlist.strings */,
+			);
+			name = "Supporting Files";
+			sourceTree = "<group>";
+		};
 /* End PBXGroup section */
 
 /* Begin PBXNativeTarget section */
@@ -348,6 +454,7 @@
 			buildRules = (
 			);
 			dependencies = (
+				22EF61BC16898E0800C35C88 /* PBXTargetDependency */,
 			);
 			name = "Route The Music";
 			productName = RouteTheMusic;
@@ -371,6 +478,42 @@
 			name = RouteTheMusicTests;
 			productName = RouteTheMusicTests;
 			productReference = 22201F56167BEF610059BE4F /* RouteTheMusicTests.octest */;
+			productType = "com.apple.product-type.bundle";
+		};
+		22EF618A16898C0000C35C88 /* LibGeocoding */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 22EF61A916898C0100C35C88 /* Build configuration list for PBXNativeTarget "LibGeocoding" */;
+			buildPhases = (
+				22EF618716898C0000C35C88 /* Sources */,
+				22EF618816898C0000C35C88 /* Frameworks */,
+				22EF618916898C0000C35C88 /* CopyFiles */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = LibGeocoding;
+			productName = LibGeocoding;
+			productReference = 22EF618B16898C0000C35C88 /* libLibGeocoding.a */;
+			productType = "com.apple.product-type.library.static";
+		};
+		22EF619816898C0100C35C88 /* LibGeocodingTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 22EF61AC16898C0100C35C88 /* Build configuration list for PBXNativeTarget "LibGeocodingTests" */;
+			buildPhases = (
+				22EF619416898C0100C35C88 /* Sources */,
+				22EF619516898C0100C35C88 /* Frameworks */,
+				22EF619616898C0100C35C88 /* Resources */,
+				22EF619716898C0100C35C88 /* ShellScript */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				22EF619E16898C0100C35C88 /* PBXTargetDependency */,
+			);
+			name = LibGeocodingTests;
+			productName = LibGeocodingTests;
+			productReference = 22EF619916898C0100C35C88 /* LibGeocodingTests.octest */;
 			productType = "com.apple.product-type.bundle";
 		};
 /* End PBXNativeTarget section */
@@ -397,6 +540,8 @@
 			targets = (
 				22201F20167BEF610059BE4F /* Route The Music */,
 				22201F55167BEF610059BE4F /* RouteTheMusicTests */,
+				22EF618A16898C0000C35C88 /* LibGeocoding */,
+				22EF619816898C0100C35C88 /* LibGeocodingTests */,
 			);
 		};
 /* End PBXProject section */
@@ -453,10 +598,31 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
+		22EF619616898C0100C35C88 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				22EF61A516898C0100C35C88 /* InfoPlist.strings in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 /* End PBXResourcesBuildPhase section */
 
 /* Begin PBXShellScriptBuildPhase section */
 		22201F54167BEF610059BE4F /* ShellScript */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputPaths = (
+			);
+			outputPaths = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "# Run the unit tests in this test bundle.\n\"${SYSTEM_DEVELOPER_DIR}/Tools/RunUnitTests\"\n";
+		};
+		22EF619716898C0100C35C88 /* ShellScript */ = {
 			isa = PBXShellScriptBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
@@ -482,11 +648,9 @@
 				22201F4C167BEF610059BE4F /* RTMSecondViewController.m in Sources */,
 				2203FE981680FDAC000B82EE /* RTMMapViewController.m in Sources */,
 				2203FE9C16810084000B82EE /* RTMMapMarker.m in Sources */,
-				2203FEA016810F78000B82EE /* RTMCurrentLocation.m in Sources */,
 				22EF6143168235ED00C35C88 /* RTMAutoHideController.m in Sources */,
 				22EF614816827E6800C35C88 /* RTMSearchResultsTableViewController.m in Sources */,
 				22EF615B1683D34C00C35C88 /* RTMSearchResultCell.m in Sources */,
-				22EF616E1684F22700C35C88 /* RTMGeocodingSearchHistory.m in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -496,11 +660,30 @@
 			files = (
 				22201F65167BEF610059BE4F /* RouteTheMusicTests.m in Sources */,
 				2203FE9D16810084000B82EE /* RTMMapMarker.m in Sources */,
-				2203FEA116810F78000B82EE /* RTMCurrentLocation.m in Sources */,
 				22EF6144168235ED00C35C88 /* RTMAutoHideController.m in Sources */,
 				22EF614916827E6800C35C88 /* RTMSearchResultsTableViewController.m in Sources */,
 				22EF615C1683D34C00C35C88 /* RTMSearchResultCell.m in Sources */,
-				22EF616F1684F22700C35C88 /* RTMGeocodingSearchHistory.m in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		22EF618716898C0000C35C88 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				22EF61B116898C7800C35C88 /* RTMGeocoder.m in Sources */,
+				22EF61B716898CF300C35C88 /* RTMCurrentLocation.m in Sources */,
+				22EF61B916898CF300C35C88 /* RTMGeocodingSearchHistory.m in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		22EF619416898C0100C35C88 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				22EF61A816898C0100C35C88 /* LibGeocodingTests.m in Sources */,
+				22EF61B216898C7800C35C88 /* RTMGeocoder.m in Sources */,
+				22EF61B816898CF300C35C88 /* RTMCurrentLocation.m in Sources */,
+				22EF61BA16898CF300C35C88 /* RTMGeocodingSearchHistory.m in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -511,6 +694,16 @@
 			isa = PBXTargetDependency;
 			target = 22201F20167BEF610059BE4F /* Route The Music */;
 			targetProxy = 22201F5B167BEF610059BE4F /* PBXContainerItemProxy */;
+		};
+		22EF619E16898C0100C35C88 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 22EF618A16898C0000C35C88 /* LibGeocoding */;
+			targetProxy = 22EF619D16898C0100C35C88 /* PBXContainerItemProxy */;
+		};
+		22EF61BC16898E0800C35C88 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 22EF618A16898C0000C35C88 /* LibGeocoding */;
+			targetProxy = 22EF61BB16898E0800C35C88 /* PBXContainerItemProxy */;
 		};
 /* End PBXTargetDependency section */
 
@@ -543,6 +736,14 @@
 			isa = PBXVariantGroup;
 			children = (
 				22201F61167BEF610059BE4F /* en */,
+			);
+			name = InfoPlist.strings;
+			sourceTree = "<group>";
+		};
+		22EF61A316898C0100C35C88 /* InfoPlist.strings */ = {
+			isa = PBXVariantGroup;
+			children = (
+				22EF61A416898C0100C35C88 /* en */,
 			);
 			name = InfoPlist.strings;
 			sourceTree = "<group>";
@@ -705,6 +906,74 @@
 			};
 			name = Release;
 		};
+		22EF61AA16898C0100C35C88 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				DSTROOT = /tmp/LibGeocoding.dst;
+				GCC_PRECOMPILE_PREFIX_HEADER = YES;
+				GCC_PREFIX_HEADER = "LibGeocoding/LibGeocoding-Prefix.pch";
+				HEADER_SEARCH_PATHS = (
+					"$(SRCROOT)/../CloudMade/inc/CloudMade",
+					"$(SRCROOT)/../CloudMade/inc/Proj4",
+					"$(SRCROOT)/../CloudMade/inc/route-me",
+				);
+				IPHONEOS_DEPLOYMENT_TARGET = 5.0;
+				OTHER_LDFLAGS = "-ObjC";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+			};
+			name = Debug;
+		};
+		22EF61AB16898C0100C35C88 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				DSTROOT = /tmp/LibGeocoding.dst;
+				GCC_PRECOMPILE_PREFIX_HEADER = YES;
+				GCC_PREFIX_HEADER = "LibGeocoding/LibGeocoding-Prefix.pch";
+				HEADER_SEARCH_PATHS = (
+					"$(SRCROOT)/../CloudMade/inc/CloudMade",
+					"$(SRCROOT)/../CloudMade/inc/Proj4",
+					"$(SRCROOT)/../CloudMade/inc/route-me",
+				);
+				IPHONEOS_DEPLOYMENT_TARGET = 5.0;
+				OTHER_LDFLAGS = "-ObjC";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+			};
+			name = Release;
+		};
+		22EF61AD16898C0100C35C88 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				FRAMEWORK_SEARCH_PATHS = (
+					"\"$(SDKROOT)/Developer/Library/Frameworks\"",
+					"\"$(DEVELOPER_LIBRARY_DIR)/Frameworks\"",
+				);
+				GCC_PRECOMPILE_PREFIX_HEADER = YES;
+				GCC_PREFIX_HEADER = "LibGeocoding/LibGeocoding-Prefix.pch";
+				INFOPLIST_FILE = "LibGeocodingTests/LibGeocodingTests-Info.plist";
+				IPHONEOS_DEPLOYMENT_TARGET = 5.0;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				WRAPPER_EXTENSION = octest;
+			};
+			name = Debug;
+		};
+		22EF61AE16898C0100C35C88 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				FRAMEWORK_SEARCH_PATHS = (
+					"\"$(SDKROOT)/Developer/Library/Frameworks\"",
+					"\"$(DEVELOPER_LIBRARY_DIR)/Frameworks\"",
+				);
+				GCC_PRECOMPILE_PREFIX_HEADER = YES;
+				GCC_PREFIX_HEADER = "LibGeocoding/LibGeocoding-Prefix.pch";
+				INFOPLIST_FILE = "LibGeocodingTests/LibGeocodingTests-Info.plist";
+				IPHONEOS_DEPLOYMENT_TARGET = 5.0;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				WRAPPER_EXTENSION = octest;
+			};
+			name = Release;
+		};
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
@@ -734,6 +1003,22 @@
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
+		};
+		22EF61A916898C0100C35C88 /* Build configuration list for PBXNativeTarget "LibGeocoding" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				22EF61AA16898C0100C35C88 /* Debug */,
+				22EF61AB16898C0100C35C88 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+		};
+		22EF61AC16898C0100C35C88 /* Build configuration list for PBXNativeTarget "LibGeocodingTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				22EF61AD16898C0100C35C88 /* Debug */,
+				22EF61AE16898C0100C35C88 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
 		};
 /* End XCConfigurationList section */
 	};

@@ -12,6 +12,7 @@
 
 @interface RTMGeocodingSearchHistory : NSObject<UITableViewDataSource>
 
+-(NSString*) objectAtIndex:(NSInteger) index;
 -(void) addEntryToHistory:(NSString*) historyEntry;
 -(void) filterHistoryByMask:(NSString*) mask;
 

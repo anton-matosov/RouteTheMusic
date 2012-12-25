@@ -14,7 +14,8 @@
 @protocol RTMCurrentLocationNotifications <NSObject>
 
 @optional
--(void) locationChanged:(RTMCurrentLocation*)currentLocation;
+-(void) locationChanged:(RTMCurrentLocation*)currentLocation fromLocation:(CLLocation *)oldLocation;
+-(void) geopositionChanged:(RTMCurrentLocation*)currentLocation;
 
 @end
 
