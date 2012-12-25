@@ -100,6 +100,7 @@ didSelectViewController:(UIViewController *)viewController
 {
   if (viewController == self)
   {
+    [self.currentLocation geodecodeCurrentLocation];
     [self.currentLocationMarker showOnMap];
   }
 }
@@ -111,7 +112,28 @@ didSelectViewController:(UIViewController *)viewController
 }
 
 -(void)locationChanged:(RTMCurrentLocation *)currentLocation
+          fromLocation:(CLLocation *)oldLocation
 {
-  self.coordinatesLabel.text = [NSString stringWithFormat:@"%.5f %.5f", currentLocation.location.coordinate.latitude, currentLocation.location.coordinate.longitude];
+  if (currentLocation.location.coordinate.latitude != oldLocation.coordinate.latitude
+      || currentLocation.location.coordinate.longitude != oldLocation.coordinate.longitude) {
+    [currentLocation geodecodeCurrentLocation];
+  }
+  
+  [self updateLocationLabel:currentLocation];
+}
+
+
+-(void) geopositionChanged:(RTMCurrentLocation*)currentLocation
+{
+  [self updateLocationLabel:currentLocation];
+}
+
+-(void) updateLocationLabel:(RTMCurrentLocation*)currentLocation
+{
+  CMSearchParameters* geoposition = currentLocation.geoposition;
+  self.coordinatesLabel.text = [NSString stringWithFormat:@"%.5f %.5f\n%@ %@ %@ %@ %@", currentLocation.location.coordinate.latitude, currentLocation.location.coordinate.longitude,
+                                STR(geoposition.house), STR(geoposition.street), STR(geoposition.postcode),
+                                STR(geoposition.city), STR(geoposition.county)];
+}
 }
 @end
