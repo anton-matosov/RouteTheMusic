@@ -12,7 +12,6 @@
 #import "RTMMapViewController.h"
 
 @interface RTMSearchResultsTableViewController : UITableViewController<UISearchDisplayDelegate, UISearchBarDelegate>
-//NSObject<UITableViewDataSource, UITableViewDelegate, UISearchBarDelegate, UISearchDisplayDelegate>
 
 @property (weak, nonatomic) UISearchBar* searchBar;
 @property (weak, nonatomic) RTMCurrentLocation* currentLocation;
