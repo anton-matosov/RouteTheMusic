@@ -12,6 +12,7 @@
 
 @interface RTMGeocodingSearchHistory ()
 
+@property (strong, nonatomic) NSArray* displayItems;
 @property (strong, nonatomic) NSMutableArray* historyItems;
 @property (strong, nonatomic) NSMutableArray* filteredHistoryItems;
 @property (strong, nonatomic) NSString* filterMask;
@@ -19,6 +20,16 @@
 @end
 
 @implementation RTMGeocodingSearchHistory
+
+-(NSArray*) displayItems
+{
+  if (!_displayItems)
+  {
+    _displayItems = self.historyItems;
+  }
+  
+  return _displayItems;
+}
 
 -(NSMutableArray*) historyItems
 {
@@ -42,7 +53,7 @@
 
 -(NSString*) objectAtIndex:(NSInteger) index
 {
-  return [self.filteredHistoryItems objectAtIndex:index];
+  return [self.displayItems objectAtIndex:index];
 }
 
 -(void) addEntryToHistory:(NSString*) historyEntry
@@ -57,7 +68,7 @@
   
   if (filterMask.length == 0)
   {
-    self.filteredHistoryItems = self.historyItems.mutableCopy;
+    self.displayItems = self.historyItems.mutableCopy;
     return;
   }
   
@@ -71,6 +82,8 @@
       [self.filteredHistoryItems addObject:historyEntry];
     }
   }
+  
+  self.displayItems = self.filteredHistoryItems;
 }
 
 - (NSInteger)numberOfSectionsInTableView:(UITableView *)tableView
@@ -80,7 +93,7 @@
 
 - (NSInteger)tableView:(UITableView *)tableView numberOfRowsInSection:(NSInteger)section
 {
-  return self.filteredHistoryItems.count;
+  return self.displayItems.count;
 }
 
 - (UITableViewCell *)tableView:(UITableView *)tableView cellForRowAtIndexPath:(NSIndexPath *)indexPath
@@ -92,7 +105,7 @@
     cell = [[UITableViewCell alloc]  initWithStyle:UITableViewCellStyleDefault reuseIdentifier:searchResultCellId];
   }
   
-  cell.textLabel.text = [self.filteredHistoryItems objectAtIndex:indexPath.row];
+  cell.textLabel.text = [self.displayItems objectAtIndex:indexPath.row];
   
   return cell;
 }
