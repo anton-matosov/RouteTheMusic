@@ -93,7 +93,7 @@
   self.currentLocationMarker =
   [[RTMMapMarker alloc] initWithMapView:self.mapView
                            withLocation:self.currentLocation
-                              withImage:[UIImage imageNamed:@"current-location-blue.png"]
+                              withImage:[UIImage imageNamed:@"Current_Location.png"]
                         withAnchorPoint:CGPointMake(.5, .5)];
 }
 
@@ -143,7 +143,7 @@ didSelectViewController:(UIViewController *)viewController
   RTMMapMarker* foundLocation =
   [[RTMMapMarker alloc] initWithMapView:self.mapView
                              atPosition:location
-                              withImage:[UIImage imageNamed:@"marker-bubble-azure-32"]
+                              withImage:[UIImage imageNamed:@"Bubble"]
                         withAnchorPoint:CGPointMake(.5, 1.)];
   
   [foundLocation showOnMap];
