@@ -46,12 +46,12 @@
 		22201F62167BEF610059BE4F /* InfoPlist.strings in Resources */ = {isa = PBXBuildFile; fileRef = 22201F60167BEF610059BE4F /* InfoPlist.strings */; };
 		22201F65167BEF610059BE4F /* RouteTheMusicTests.m in Sources */ = {isa = PBXBuildFile; fileRef = 22201F64167BEF610059BE4F /* RouteTheMusicTests.m */; };
 		22512771169D740A006497FE /* Ball.png in Resources */ = {isa = PBXBuildFile; fileRef = 2251276A169D740A006497FE /* Ball.png */; };
-		22512772169D740A006497FE /* Ball@2.png in Resources */ = {isa = PBXBuildFile; fileRef = 2251276B169D740A006497FE /* Ball@2.png */; };
 		22512773169D740A006497FE /* Bubble.png in Resources */ = {isa = PBXBuildFile; fileRef = 2251276C169D740A006497FE /* Bubble.png */; };
-		22512774169D740A006497FE /* Bubble@2.png in Resources */ = {isa = PBXBuildFile; fileRef = 2251276D169D740A006497FE /* Bubble@2.png */; };
 		22512775169D740A006497FE /* Current_Location.png in Resources */ = {isa = PBXBuildFile; fileRef = 2251276E169D740A006497FE /* Current_Location.png */; };
 		22512776169D740A006497FE /* Flag.png in Resources */ = {isa = PBXBuildFile; fileRef = 2251276F169D740A006497FE /* Flag.png */; };
-		22512777169D740A006497FE /* Flag@2.png in Resources */ = {isa = PBXBuildFile; fileRef = 22512770169D740A006497FE /* Flag@2.png */; };
+		2251277C169D770A006497FE /* Ball@2x.png in Resources */ = {isa = PBXBuildFile; fileRef = 22512779169D770A006497FE /* Ball@2x.png */; };
+		2251277D169D770A006497FE /* Bubble@2x.png in Resources */ = {isa = PBXBuildFile; fileRef = 2251277A169D770A006497FE /* Bubble@2x.png */; };
+		2251277E169D770A006497FE /* Flag@2x.png in Resources */ = {isa = PBXBuildFile; fileRef = 2251277B169D770A006497FE /* Flag@2x.png */; };
 		22759874167BF21300748EC1 /* QuartzCore.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 22759873167BF21300748EC1 /* QuartzCore.framework */; };
 		22759877167BF21800748EC1 /* CoreLocation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 22759876167BF21800748EC1 /* CoreLocation.framework */; };
 		2275987E167BF49600748EC1 /* libCloudMadeApi.a in Frameworks */ = {isa = PBXBuildFile; fileRef = 2275987D167BF49600748EC1 /* libCloudMadeApi.a */; };
@@ -197,12 +197,12 @@
 		22201F63167BEF610059BE4F /* RouteTheMusicTests.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; name = RouteTheMusicTests.h; path = RouteTheMusicTests/RouteTheMusicTests.h; sourceTree = SOURCE_ROOT; };
 		22201F64167BEF610059BE4F /* RouteTheMusicTests.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = RouteTheMusicTests.m; sourceTree = "<group>"; };
 		2251276A169D740A006497FE /* Ball.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = Ball.png; sourceTree = "<group>"; };
-		2251276B169D740A006497FE /* Ball@2.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "Ball@2.png"; sourceTree = "<group>"; };
 		2251276C169D740A006497FE /* Bubble.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = Bubble.png; sourceTree = "<group>"; };
-		2251276D169D740A006497FE /* Bubble@2.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "Bubble@2.png"; sourceTree = "<group>"; };
 		2251276E169D740A006497FE /* Current_Location.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = Current_Location.png; sourceTree = "<group>"; };
 		2251276F169D740A006497FE /* Flag.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = Flag.png; sourceTree = "<group>"; };
-		22512770169D740A006497FE /* Flag@2.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "Flag@2.png"; sourceTree = "<group>"; };
+		22512779169D770A006497FE /* Ball@2x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "Ball@2x.png"; sourceTree = "<group>"; };
+		2251277A169D770A006497FE /* Bubble@2x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "Bubble@2x.png"; sourceTree = "<group>"; };
+		2251277B169D770A006497FE /* Flag@2x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "Flag@2x.png"; sourceTree = "<group>"; };
 		22759873167BF21300748EC1 /* QuartzCore.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = QuartzCore.framework; path = System/Library/Frameworks/QuartzCore.framework; sourceTree = SDKROOT; };
 		22759876167BF21800748EC1 /* CoreLocation.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = CoreLocation.framework; path = System/Library/Frameworks/CoreLocation.framework; sourceTree = SDKROOT; };
 		2275987D167BF49600748EC1 /* libCloudMadeApi.a */ = {isa = PBXFileReference; lastKnownFileType = archive.ar; name = libCloudMadeApi.a; path = ../CloudMade/lib/CloudMade/libCloudMadeApi.a; sourceTree = "<group>"; };
@@ -449,12 +449,12 @@
 			isa = PBXGroup;
 			children = (
 				2251276A169D740A006497FE /* Ball.png */,
-				2251276B169D740A006497FE /* Ball@2.png */,
+				22512779169D770A006497FE /* Ball@2x.png */,
+				2251277A169D770A006497FE /* Bubble@2x.png */,
+				2251277B169D770A006497FE /* Flag@2x.png */,
 				2251276C169D740A006497FE /* Bubble.png */,
-				2251276D169D740A006497FE /* Bubble@2.png */,
 				2251276E169D740A006497FE /* Current_Location.png */,
 				2251276F169D740A006497FE /* Flag.png */,
-				22512770169D740A006497FE /* Flag@2.png */,
 			);
 			name = Azure;
 			path = RouteTheMusic/Pins/Azure;
@@ -729,12 +729,12 @@
 				2203FEB91681395F000B82EE /* Icon.png in Resources */,
 				2203FEBB1681395F000B82EE /* Icon@2x.png in Resources */,
 				22512771169D740A006497FE /* Ball.png in Resources */,
-				22512772169D740A006497FE /* Ball@2.png in Resources */,
 				22512773169D740A006497FE /* Bubble.png in Resources */,
-				22512774169D740A006497FE /* Bubble@2.png in Resources */,
 				22512775169D740A006497FE /* Current_Location.png in Resources */,
 				22512776169D740A006497FE /* Flag.png in Resources */,
-				22512777169D740A006497FE /* Flag@2.png in Resources */,
+				2251277C169D770A006497FE /* Ball@2x.png in Resources */,
+				2251277D169D770A006497FE /* Bubble@2x.png in Resources */,
+				2251277E169D770A006497FE /* Flag@2x.png in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
