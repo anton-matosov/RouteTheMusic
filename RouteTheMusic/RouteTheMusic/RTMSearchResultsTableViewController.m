@@ -89,7 +89,7 @@ static NSString *searchResultCellId = @"SearchResultCell";
     CMGeosearchRequestParams * searchParams = [[CMGeosearchRequestParams alloc] init];
     searchParams.returnResults = 20;
     searchParams.skip = 0;
-    searchParams.returnGeometry = YES;
+    searchParams.returnGeometry = NO;
     searchParams.returnLocation =YES;
     searchParams.bbox = BoundingBoxZero;
     searchParams.distance = 6000;
@@ -151,9 +151,9 @@ static NSString *searchResultCellId = @"SearchResultCell";
   //http://developers.cloudmade.com/projects/show/geocoding-http-api
   //Allows you to find any address present in CloudMade’s databases. Address coverage varies by region and all address search services are rated “Alpha” services.
   
-  [self.geocoder findObjectsWithName:searchBar.text type:@"address" aroundPoint:self.currentLocation.location.coordinate];
+  //[self.geocoder findObjectsWithName:searchBar.text type:@"address" aroundPoint:self.currentLocation.location.coordinate];
   
-  //[self.geocoder findWithQuery:searchBar.text];
+  [self.geocoder findWithQuery:searchBar.text];
   //[self.geocoder findWithGeosearchParamaters:[self decodeAddress:searchBar.text] ];
   
   [self.searchHistory addEntryToHistory:searchBar.text];
