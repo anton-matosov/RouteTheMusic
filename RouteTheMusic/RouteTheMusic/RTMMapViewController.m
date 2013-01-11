@@ -151,4 +151,21 @@ didSelectViewController:(UIViewController *)viewController
   [self.searchDisplayController setActive:NO animated:YES];
 }
 
+-(id) showRouteMarkerAtLocation:(CLLocationCoordinate2D) coordinate
+{
+  RTMMapMarker* marker =
+  [[RTMMapMarker alloc] initWithMapView:self.mapView
+                             atPosition:coordinate
+                              withImage:[UIImage imageNamed:@"Ball"]
+                        withAnchorPoint:CGPointMake(.5, 1.)];
+  
+  [marker showOnMap];
+  
+  return marker;
+}
+
+-(void) hideRouteMarkerAtLocation:(RTMMapMarker*) marker
+{
+  [marker hideFromMap];
+}
 @end

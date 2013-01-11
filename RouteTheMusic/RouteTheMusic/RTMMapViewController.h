@@ -10,13 +10,7 @@
 #import "RMMapView.h"
 #import "RTMMapMarker.h"
 #import "RTMCurrentLocation.h"
-
-@protocol RTMMapDelegate <NSObject>
-
-@required
--(void) showLocationOnMap:(CLLocationCoordinate2D)location withName:(NSString*)name;
-
-@end
+#import "RTMMapDelegate.h"
 
 @interface RTMMapViewController : UIViewController<UITabBarControllerDelegate, RTMMapDelegate>
 

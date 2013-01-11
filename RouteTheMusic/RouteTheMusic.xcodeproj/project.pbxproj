@@ -203,6 +203,7 @@
 		22512779169D770A006497FE /* Ball@2x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "Ball@2x.png"; sourceTree = "<group>"; };
 		2251277A169D770A006497FE /* Bubble@2x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "Bubble@2x.png"; sourceTree = "<group>"; };
 		2251277B169D770A006497FE /* Flag@2x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "Flag@2x.png"; sourceTree = "<group>"; };
+		22512787169E3187006497FE /* RTMMapDelegate.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = RTMMapDelegate.h; sourceTree = "<group>"; };
 		22759873167BF21300748EC1 /* QuartzCore.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = QuartzCore.framework; path = System/Library/Frameworks/QuartzCore.framework; sourceTree = SDKROOT; };
 		22759876167BF21800748EC1 /* CoreLocation.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = CoreLocation.framework; path = System/Library/Frameworks/CoreLocation.framework; sourceTree = SDKROOT; };
 		2275987D167BF49600748EC1 /* libCloudMadeApi.a */ = {isa = PBXFileReference; lastKnownFileType = archive.ar; name = libCloudMadeApi.a; path = ../CloudMade/lib/CloudMade/libCloudMadeApi.a; sourceTree = "<group>"; };
@@ -485,6 +486,7 @@
 		22EF618D16898C0000C35C88 /* LibGeocoding */ = {
 			isa = PBXGroup;
 			children = (
+				22512787169E3187006497FE /* RTMMapDelegate.h */,
 				22EF61B316898CF300C35C88 /* RTMCurrentLocation.h */,
 				22EF61B416898CF300C35C88 /* RTMCurrentLocation.m */,
 				22EF61B516898CF300C35C88 /* RTMGeocodingSearchHistory.h */,
