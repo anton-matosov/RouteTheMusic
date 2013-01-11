@@ -82,5 +82,9 @@
   [self.mapView moveToLatLong:self.position];
 }
 
+-(void) hideFromMap
+{
+  [self.mapView.contents.markerManager removeMarker:self.marker];
+}
 
 @end

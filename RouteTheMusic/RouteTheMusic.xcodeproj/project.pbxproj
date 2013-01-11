@@ -52,6 +52,12 @@
 		2251277C169D770A006497FE /* Ball@2x.png in Resources */ = {isa = PBXBuildFile; fileRef = 22512779169D770A006497FE /* Ball@2x.png */; };
 		2251277D169D770A006497FE /* Bubble@2x.png in Resources */ = {isa = PBXBuildFile; fileRef = 2251277A169D770A006497FE /* Bubble@2x.png */; };
 		2251277E169D770A006497FE /* Flag@2x.png in Resources */ = {isa = PBXBuildFile; fileRef = 2251277B169D770A006497FE /* Flag@2x.png */; };
+		22512781169E2C06006497FE /* RTMRouteTracer.m in Sources */ = {isa = PBXBuildFile; fileRef = 22512780169E2C06006497FE /* RTMRouteTracer.m */; };
+		22512782169E2C06006497FE /* RTMRouteTracer.m in Sources */ = {isa = PBXBuildFile; fileRef = 22512780169E2C06006497FE /* RTMRouteTracer.m */; };
+		22512785169E2C10006497FE /* RTMRoute.m in Sources */ = {isa = PBXBuildFile; fileRef = 22512784169E2C10006497FE /* RTMRoute.m */; };
+		22512786169E2C10006497FE /* RTMRoute.m in Sources */ = {isa = PBXBuildFile; fileRef = 22512784169E2C10006497FE /* RTMRoute.m */; };
+		2251278A169E34E7006497FE /* RTMRoutePoint.m in Sources */ = {isa = PBXBuildFile; fileRef = 22512789169E34E7006497FE /* RTMRoutePoint.m */; };
+		2251278B169E34E7006497FE /* RTMRoutePoint.m in Sources */ = {isa = PBXBuildFile; fileRef = 22512789169E34E7006497FE /* RTMRoutePoint.m */; };
 		22759874167BF21300748EC1 /* QuartzCore.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 22759873167BF21300748EC1 /* QuartzCore.framework */; };
 		22759877167BF21800748EC1 /* CoreLocation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 22759876167BF21800748EC1 /* CoreLocation.framework */; };
 		2275987E167BF49600748EC1 /* libCloudMadeApi.a in Frameworks */ = {isa = PBXBuildFile; fileRef = 2275987D167BF49600748EC1 /* libCloudMadeApi.a */; };
@@ -203,7 +209,13 @@
 		22512779169D770A006497FE /* Ball@2x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "Ball@2x.png"; sourceTree = "<group>"; };
 		2251277A169D770A006497FE /* Bubble@2x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "Bubble@2x.png"; sourceTree = "<group>"; };
 		2251277B169D770A006497FE /* Flag@2x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "Flag@2x.png"; sourceTree = "<group>"; };
+		2251277F169E2C06006497FE /* RTMRouteTracer.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = RTMRouteTracer.h; sourceTree = "<group>"; };
+		22512780169E2C06006497FE /* RTMRouteTracer.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = RTMRouteTracer.m; sourceTree = "<group>"; };
+		22512783169E2C10006497FE /* RTMRoute.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = RTMRoute.h; sourceTree = "<group>"; };
+		22512784169E2C10006497FE /* RTMRoute.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = RTMRoute.m; sourceTree = "<group>"; };
 		22512787169E3187006497FE /* RTMMapDelegate.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = RTMMapDelegate.h; sourceTree = "<group>"; };
+		22512788169E34E7006497FE /* RTMRoutePoint.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = RTMRoutePoint.h; sourceTree = "<group>"; };
+		22512789169E34E7006497FE /* RTMRoutePoint.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = RTMRoutePoint.m; sourceTree = "<group>"; };
 		22759873167BF21300748EC1 /* QuartzCore.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = QuartzCore.framework; path = System/Library/Frameworks/QuartzCore.framework; sourceTree = SDKROOT; };
 		22759876167BF21800748EC1 /* CoreLocation.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = CoreLocation.framework; path = System/Library/Frameworks/CoreLocation.framework; sourceTree = SDKROOT; };
 		2275987D167BF49600748EC1 /* libCloudMadeApi.a */ = {isa = PBXFileReference; lastKnownFileType = archive.ar; name = libCloudMadeApi.a; path = ../CloudMade/lib/CloudMade/libCloudMadeApi.a; sourceTree = "<group>"; };
@@ -489,6 +501,12 @@
 				22512787169E3187006497FE /* RTMMapDelegate.h */,
 				22EF61B316898CF300C35C88 /* RTMCurrentLocation.h */,
 				22EF61B416898CF300C35C88 /* RTMCurrentLocation.m */,
+				2251277F169E2C06006497FE /* RTMRouteTracer.h */,
+				22512780169E2C06006497FE /* RTMRouteTracer.m */,
+				22512783169E2C10006497FE /* RTMRoute.h */,
+				22512784169E2C10006497FE /* RTMRoute.m */,
+				22512788169E34E7006497FE /* RTMRoutePoint.h */,
+				22512789169E34E7006497FE /* RTMRoutePoint.m */,
 				22EF61B516898CF300C35C88 /* RTMGeocodingSearchHistory.h */,
 				22EF61B616898CF300C35C88 /* RTMGeocodingSearchHistory.m */,
 				22EF61AF16898C7800C35C88 /* RTMGeocoder.h */,
@@ -856,6 +874,9 @@
 				22EF61B116898C7800C35C88 /* RTMGeocoder.m in Sources */,
 				22EF61B716898CF300C35C88 /* RTMCurrentLocation.m in Sources */,
 				22EF61B916898CF300C35C88 /* RTMGeocodingSearchHistory.m in Sources */,
+				22512781169E2C06006497FE /* RTMRouteTracer.m in Sources */,
+				22512785169E2C10006497FE /* RTMRoute.m in Sources */,
+				2251278A169E34E7006497FE /* RTMRoutePoint.m in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -867,6 +888,9 @@
 				22EF61B216898C7800C35C88 /* RTMGeocoder.m in Sources */,
 				22EF61B816898CF300C35C88 /* RTMCurrentLocation.m in Sources */,
 				22EF61BA16898CF300C35C88 /* RTMGeocodingSearchHistory.m in Sources */,
+				22512782169E2C06006497FE /* RTMRouteTracer.m in Sources */,
+				22512786169E2C10006497FE /* RTMRoute.m in Sources */,
+				2251278B169E34E7006497FE /* RTMRoutePoint.m in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};

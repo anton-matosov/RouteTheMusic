@@ -30,5 +30,6 @@
 @property (nonatomic) BOOL autoMove;
 
 -(void) showOnMap;
+-(void) hideFromMap;
 
 @end
