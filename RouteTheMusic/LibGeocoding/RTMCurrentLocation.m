@@ -165,6 +165,9 @@ NSString* locationKey = @"currentLocation";
 
 - (void)geodecodeCurrentLocation
 {
+  if ( ! autoGeodecodeCurrentLocation) {
+    return;
+  }
   if (!_geoposition) {
     _geoposition = [CMSearchParameters new];
   }

@@ -159,8 +159,6 @@ didSelectViewController:(UIViewController *)viewController
                               withImage:[UIImage imageNamed:@"Ball"]
                         withAnchorPoint:CGPointMake(.5, 1.)];
   
-  [marker showOnMap];
-  
   return marker;
 }
 

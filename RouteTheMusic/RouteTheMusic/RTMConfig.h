@@ -22,3 +22,4 @@ static const double uiAutohideAnimationDuration = 0.2;
 
 #define STR(aString) aString ? aString : @""
 
+static BOOL autoGeodecodeCurrentLocation = NO;
