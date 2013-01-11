@@ -95,6 +95,7 @@
                            withLocation:self.currentLocation
                               withImage:[UIImage imageNamed:@"Current_Location.png"]
                         withAnchorPoint:CGPointMake(.5, .5)];
+  self.currentLocationMarker.autoFollowOnMap = NO;
 }
 
 -(void)tabBarController:(UITabBarController *)tabBarController
@@ -118,6 +119,7 @@ didSelectViewController:(UIViewController *)viewController
 {
   if (currentLocation.location.coordinate.latitude != oldLocation.coordinate.latitude
       || currentLocation.location.coordinate.longitude != oldLocation.coordinate.longitude) {
+    
     [currentLocation geodecodeCurrentLocation];
   }
   
@@ -133,7 +135,7 @@ didSelectViewController:(UIViewController *)viewController
 -(void) updateLocationLabel:(RTMCurrentLocation*)currentLocation
 {
   CMSearchParameters* geoposition = currentLocation.geoposition;
-  self.coordinatesLabel.text = [NSString stringWithFormat:@"%.5f %.5f\n%@ %@ %@ %@ %@", currentLocation.location.coordinate.latitude, currentLocation.location.coordinate.longitude,
+  self.coordinatesLabel.text = [NSString stringWithFormat:@"Lat: %.5f\nLong: %.5f\n%@ %@ %@ %@ %@", currentLocation.location.coordinate.latitude, currentLocation.location.coordinate.longitude,
                                 STR(geoposition.house), STR(geoposition.street), STR(geoposition.postcode),
                                 STR(geoposition.city), STR(geoposition.county)];
 }

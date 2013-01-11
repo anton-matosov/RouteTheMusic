@@ -27,7 +27,7 @@
 
 @property (nonatomic) CLLocationCoordinate2D position;
 @property (strong, nonatomic) RMMarker* marker;
-@property (nonatomic) BOOL autoMove;
+@property (nonatomic) BOOL autoFollowOnMap;
 
 -(void) showOnMap;
 -(void) hideFromMap;

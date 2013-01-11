@@ -70,7 +70,7 @@
     [self.mapView.contents.markerManager moveMarker:self.marker AtLatLon:position];
   }
   
-  if (self.autoMove || self.singleShotUpdate)
+  if (self.autoFollowOnMap || self.singleShotUpdate)
   {
     [self showOnMap];
     self.singleShotUpdate = NO;
