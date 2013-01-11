@@ -11,17 +11,19 @@
 #import "RTMAutoHideController.h"
 #import "RTMConfig.h"
 #import "RTMSearchResultsTableViewController.h"
+#import "RTMRouteTracer.h"
 
 @interface RTMMapViewController ()<RTMCurrentLocationNotifications>
 
 @property (strong, nonatomic) RTMAutoHideController* autoHideController;
 @property (strong, nonatomic) RTMSearchResultsTableViewController* searchResults;
+@property (strong, nonatomic) RTMRouteTracer* routeTracer;
 
 @end
 
 @implementation RTMMapViewController
 
-#pragma mark Properties setters/getters
+#pragma mark - Properties setters/getters
 
 -(RTMCurrentLocation*) currentLocation
 {
@@ -57,7 +59,16 @@
   return _searchResults;
 }
 
-#pragma mark Other callbacks
+-(RTMRouteTracer*) routeTracer
+{
+  if (!_routeTracer) {
+    _routeTracer = [RTMRouteTracer new];
+  }
+  
+  return _routeTracer;
+}
+
+#pragma mark - Other callbacks
 
 - (void)didReceiveMemoryWarning
 {
@@ -67,7 +78,7 @@
   [super didReceiveMemoryWarning];
 }
 
-#pragma mark View Load/Unload
+#pragma mark - View Load/Unload
 
 -(void)viewDidLoad
 {
@@ -96,6 +107,10 @@
                               withImage:[UIImage imageNamed:@"Current_Location.png"]
                         withAnchorPoint:CGPointMake(.5, .5)];
   self.currentLocationMarker.autoFollowOnMap = NO;
+  
+  self.routeTracer.route.delegate = self;
+  self.currentLocation.delegate = self.routeTracer;
+  [self.routeTracer.route showOnMap];
 }
 
 -(void)tabBarController:(UITabBarController *)tabBarController
@@ -168,4 +183,10 @@ didSelectViewController:(UIViewController *)viewController
 {
   [marker hideFromMap];
 }
+
+- (IBAction)clearTheTracedRoute:(UITapGestureRecognizer *)sender
+{
+  [self.routeTracer.route clear];
+}
+
 @end
