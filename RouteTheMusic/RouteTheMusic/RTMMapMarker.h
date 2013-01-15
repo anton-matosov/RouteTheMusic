@@ -29,7 +29,7 @@
 @property (strong, nonatomic) RMMarker* marker;
 @property (nonatomic) BOOL autoFollowOnMap;
 
--(void) showOnMap;
+-(void) centerMapOnThisMarker;
 -(void) hideFromMap;
 
 @end

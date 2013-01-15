@@ -53,6 +53,7 @@
   self.mapView = mapView;
   self.marker = [[RMMarker alloc] initWithUIImage:image anchorPoint:anchorPoint];
   [mapView.contents.markerManager addMarker:self.marker AtLatLong:position];
+  self.marker.data = self;
   
   return self;
 }
@@ -72,12 +73,12 @@
   
   if (self.autoFollowOnMap || self.singleShotUpdate)
   {
-    [self showOnMap];
+    [self centerMapOnThisMarker];
     self.singleShotUpdate = NO;
   }
 }
 
--(void) showOnMap
+-(void) centerMapOnThisMarker
 {
   [self.mapView moveToLatLong:self.position];
 }

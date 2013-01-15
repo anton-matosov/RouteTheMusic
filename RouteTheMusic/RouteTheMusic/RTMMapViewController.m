@@ -119,7 +119,7 @@ didSelectViewController:(UIViewController *)viewController
   if (viewController == self)
   {
     [self.currentLocation geodecodeCurrentLocation];
-    [self.currentLocationMarker showOnMap];
+    [self.currentLocationMarker centerMapOnThisMarker];
   }
 }
 
@@ -163,7 +163,7 @@ didSelectViewController:(UIViewController *)viewController
                               withImage:[UIImage imageNamed:@"Bubble"]
                         withAnchorPoint:CGPointMake(.5, 1.)];
   
-  [foundLocation showOnMap];
+  [foundLocation centerMapOnThisMarker];
   
   [self.searchDisplayController setActive:NO animated:YES];
 }
