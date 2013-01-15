@@ -31,6 +31,7 @@
 		2203FEBC1681395F000B82EE /* Icon@2x.png in Resources */ = {isa = PBXBuildFile; fileRef = 2203FEAA1681395F000B82EE /* Icon@2x.png */; };
 		2203FEBE1681395F000B82EE /* iTunesArtwork.png in Resources */ = {isa = PBXBuildFile; fileRef = 2203FEAB1681395F000B82EE /* iTunesArtwork.png */; };
 		2203FEC01681395F000B82EE /* iTunesArtwork@2x.png in Resources */ = {isa = PBXBuildFile; fileRef = 2203FEAC1681395F000B82EE /* iTunesArtwork@2x.png */; };
+		2217331916A3644A000C816E /* MapKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 2217331816A3644A000C816E /* MapKit.framework */; };
 		22201F26167BEF610059BE4F /* UIKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 22201F25167BEF610059BE4F /* UIKit.framework */; };
 		22201F28167BEF610059BE4F /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 22201F27167BEF610059BE4F /* Foundation.framework */; };
 		22201F2A167BEF610059BE4F /* CoreGraphics.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 22201F29167BEF610059BE4F /* CoreGraphics.framework */; };
@@ -76,6 +77,13 @@
 		2275989A167BFC9100748EC1 /* Default@2x.png in Resources */ = {isa = PBXBuildFile; fileRef = 2275988F167BFC9100748EC1 /* Default@2x.png */; };
 		227598AC167C045A00748EC1 /* libstdc++.6.0.9.dylib in Frameworks */ = {isa = PBXBuildFile; fileRef = 227598AB167C045900748EC1 /* libstdc++.6.0.9.dylib */; };
 		227598AD167C045A00748EC1 /* libstdc++.6.0.9.dylib in Frameworks */ = {isa = PBXBuildFile; fileRef = 227598AB167C045900748EC1 /* libstdc++.6.0.9.dylib */; };
+		22948D6F16A5401D00AD8229 /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 22201F27167BEF610059BE4F /* Foundation.framework */; };
+		22948D7D16A5401D00AD8229 /* SenTestingKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 22201F57167BEF610059BE4F /* SenTestingKit.framework */; };
+		22948D7E16A5401D00AD8229 /* UIKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 22201F25167BEF610059BE4F /* UIKit.framework */; };
+		22948D7F16A5401D00AD8229 /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 22201F27167BEF610059BE4F /* Foundation.framework */; };
+		22948D8216A5401D00AD8229 /* libNavigationKit.a in Frameworks */ = {isa = PBXBuildFile; fileRef = 22948D6E16A5401D00AD8229 /* libNavigationKit.a */; };
+		22948D8816A5401D00AD8229 /* InfoPlist.strings in Resources */ = {isa = PBXBuildFile; fileRef = 22948D8616A5401D00AD8229 /* InfoPlist.strings */; };
+		22948D8B16A5401D00AD8229 /* NavigationKitTests.m in Sources */ = {isa = PBXBuildFile; fileRef = 22948D8A16A5401D00AD8229 /* NavigationKitTests.m */; };
 		22EF6143168235ED00C35C88 /* RTMAutoHideController.m in Sources */ = {isa = PBXBuildFile; fileRef = 22EF6142168235ED00C35C88 /* RTMAutoHideController.m */; };
 		22EF6144168235ED00C35C88 /* RTMAutoHideController.m in Sources */ = {isa = PBXBuildFile; fileRef = 22EF6142168235ED00C35C88 /* RTMAutoHideController.m */; };
 		22EF614816827E6800C35C88 /* RTMSearchResultsTableViewController.m in Sources */ = {isa = PBXBuildFile; fileRef = 22EF614716827E6800C35C88 /* RTMSearchResultsTableViewController.m */; };
@@ -118,6 +126,13 @@
 			remoteGlobalIDString = 22201F20167BEF610059BE4F;
 			remoteInfo = RouteTheMusic;
 		};
+		22948D8016A5401D00AD8229 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 22201F18167BEF610059BE4F /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 22948D6D16A5401D00AD8229;
+			remoteInfo = NavigationKit;
+		};
 		22EF619D16898C0100C35C88 /* PBXContainerItemProxy */ = {
 			isa = PBXContainerItemProxy;
 			containerPortal = 22201F18167BEF610059BE4F /* Project object */;
@@ -142,6 +157,15 @@
 /* End PBXContainerItemProxy section */
 
 /* Begin PBXCopyFilesBuildPhase section */
+		22948D6C16A5401D00AD8229 /* CopyFiles */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "include/${PRODUCT_NAME}";
+			dstSubfolderSpec = 16;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 		22EF618916898C0000C35C88 /* CopyFiles */ = {
 			isa = PBXCopyFilesBuildPhase;
 			buildActionMask = 2147483647;
@@ -182,6 +206,7 @@
 		2203FEAA1681395F000B82EE /* Icon@2x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "Icon@2x.png"; sourceTree = "<group>"; };
 		2203FEAB1681395F000B82EE /* iTunesArtwork.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = iTunesArtwork.png; sourceTree = "<group>"; };
 		2203FEAC1681395F000B82EE /* iTunesArtwork@2x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "iTunesArtwork@2x.png"; sourceTree = "<group>"; };
+		2217331816A3644A000C816E /* MapKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = MapKit.framework; path = System/Library/Frameworks/MapKit.framework; sourceTree = SDKROOT; };
 		22201F21167BEF610059BE4F /* Route The Music.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "Route The Music.app"; sourceTree = BUILT_PRODUCTS_DIR; };
 		22201F25167BEF610059BE4F /* UIKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = UIKit.framework; path = System/Library/Frameworks/UIKit.framework; sourceTree = SDKROOT; };
 		22201F27167BEF610059BE4F /* Foundation.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Foundation.framework; path = System/Library/Frameworks/Foundation.framework; sourceTree = SDKROOT; };
@@ -226,6 +251,14 @@
 		2275988E167BFC9100748EC1 /* Default.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; name = Default.png; path = RouteTheMusic/Images/Default.png; sourceTree = "<group>"; };
 		2275988F167BFC9100748EC1 /* Default@2x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; name = "Default@2x.png"; path = "RouteTheMusic/Images/Default@2x.png"; sourceTree = "<group>"; };
 		227598AB167C045900748EC1 /* libstdc++.6.0.9.dylib */ = {isa = PBXFileReference; lastKnownFileType = "compiled.mach-o.dylib"; name = "libstdc++.6.0.9.dylib"; path = "/usr/lib/libstdc++.6.0.9.dylib"; sourceTree = "<absolute>"; };
+		22948D6E16A5401D00AD8229 /* libNavigationKit.a */ = {isa = PBXFileReference; explicitFileType = archive.ar; includeInIndex = 0; path = libNavigationKit.a; sourceTree = BUILT_PRODUCTS_DIR; };
+		22948D7216A5401D00AD8229 /* NavigationKit-Prefix.pch */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = "NavigationKit-Prefix.pch"; sourceTree = "<group>"; };
+		22948D7C16A5401D00AD8229 /* NavigationKitTests.octest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = NavigationKitTests.octest; sourceTree = BUILT_PRODUCTS_DIR; };
+		22948D8516A5401D00AD8229 /* NavigationKitTests-Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = "NavigationKitTests-Info.plist"; sourceTree = "<group>"; };
+		22948D8716A5401D00AD8229 /* en */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = en; path = en.lproj/InfoPlist.strings; sourceTree = "<group>"; };
+		22948D8916A5401D00AD8229 /* NavigationKitTests.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = NavigationKitTests.h; sourceTree = "<group>"; };
+		22948D8A16A5401D00AD8229 /* NavigationKitTests.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = NavigationKitTests.m; sourceTree = "<group>"; };
+		22948D9616A5405700AD8229 /* NKMapView.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = NKMapView.h; sourceTree = "<group>"; };
 		22EF6141168235ED00C35C88 /* RTMAutoHideController.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = RTMAutoHideController.h; sourceTree = "<group>"; };
 		22EF6142168235ED00C35C88 /* RTMAutoHideController.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = RTMAutoHideController.m; sourceTree = "<group>"; };
 		22EF614616827E6800C35C88 /* RTMSearchResultsTableViewController.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = RTMSearchResultsTableViewController.h; sourceTree = "<group>"; };
@@ -265,6 +298,7 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				2217331916A3644A000C816E /* MapKit.framework in Frameworks */,
 				22EF61BD16898E6A00C35C88 /* libLibGeocoding.a in Frameworks */,
 				22EF616B1683EDAB00C35C88 /* AddressBookUI.framework in Frameworks */,
 				22759877167BF21800748EC1 /* CoreLocation.framework in Frameworks */,
@@ -292,6 +326,25 @@
 				22759885167BF4F700748EC1 /* libMapView.a in Frameworks */,
 				22759888167BF55600748EC1 /* libsqlite3.dylib in Frameworks */,
 				227598AD167C045A00748EC1 /* libstdc++.6.0.9.dylib in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		22948D6B16A5401D00AD8229 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				22948D6F16A5401D00AD8229 /* Foundation.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		22948D7816A5401D00AD8229 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				22948D7D16A5401D00AD8229 /* SenTestingKit.framework in Frameworks */,
+				22948D7E16A5401D00AD8229 /* UIKit.framework in Frameworks */,
+				22948D7F16A5401D00AD8229 /* Foundation.framework in Frameworks */,
+				22948D8216A5401D00AD8229 /* libNavigationKit.a in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -357,12 +410,15 @@
 		22201F16167BEF610059BE4F = {
 			isa = PBXGroup;
 			children = (
+				2217331816A3644A000C816E /* MapKit.framework */,
 				22201F2B167BEF610059BE4F /* RouteTheMusic */,
 				22201F5D167BEF610059BE4F /* RouteTheMusicTests */,
 				22EF618D16898C0000C35C88 /* LibGeocoding */,
 				22EF61A016898C0100C35C88 /* LibGeocodingTests */,
 				22F8848D169D62D80062431E /* CoreExtensions */,
 				22F884A0169D62D80062431E /* CoreExtensionsTests */,
+				22948D7016A5401D00AD8229 /* NavigationKit */,
+				22948D8316A5401D00AD8229 /* NavigationKitTests */,
 				22201F24167BEF610059BE4F /* Frameworks */,
 				22201F22167BEF610059BE4F /* Products */,
 				22512778169D741A006497FE /* Pins */,
@@ -379,6 +435,8 @@
 				22EF619916898C0100C35C88 /* LibGeocodingTests.octest */,
 				22F8848B169D62D80062431E /* libCoreExtensions.a */,
 				22F88499169D62D80062431E /* CoreExtensionsTests.octest */,
+				22948D6E16A5401D00AD8229 /* libNavigationKit.a */,
+				22948D7C16A5401D00AD8229 /* NavigationKitTests.octest */,
 			);
 			name = Products;
 			sourceTree = "<group>";
@@ -493,6 +551,42 @@
 				2275988F167BFC9100748EC1 /* Default@2x.png */,
 			);
 			name = Images;
+			sourceTree = "<group>";
+		};
+		22948D7016A5401D00AD8229 /* NavigationKit */ = {
+			isa = PBXGroup;
+			children = (
+				22948D9616A5405700AD8229 /* NKMapView.h */,
+				22948D7116A5401D00AD8229 /* Supporting Files */,
+			);
+			path = NavigationKit;
+			sourceTree = "<group>";
+		};
+		22948D7116A5401D00AD8229 /* Supporting Files */ = {
+			isa = PBXGroup;
+			children = (
+				22948D7216A5401D00AD8229 /* NavigationKit-Prefix.pch */,
+			);
+			name = "Supporting Files";
+			sourceTree = "<group>";
+		};
+		22948D8316A5401D00AD8229 /* NavigationKitTests */ = {
+			isa = PBXGroup;
+			children = (
+				22948D8916A5401D00AD8229 /* NavigationKitTests.h */,
+				22948D8A16A5401D00AD8229 /* NavigationKitTests.m */,
+				22948D8416A5401D00AD8229 /* Supporting Files */,
+			);
+			path = NavigationKitTests;
+			sourceTree = "<group>";
+		};
+		22948D8416A5401D00AD8229 /* Supporting Files */ = {
+			isa = PBXGroup;
+			children = (
+				22948D8516A5401D00AD8229 /* NavigationKitTests-Info.plist */,
+				22948D8616A5401D00AD8229 /* InfoPlist.strings */,
+			);
+			name = "Supporting Files";
 			sourceTree = "<group>";
 		};
 		22EF618D16898C0000C35C88 /* LibGeocoding */ = {
@@ -622,6 +716,42 @@
 			productReference = 22201F56167BEF610059BE4F /* RouteTheMusicTests.octest */;
 			productType = "com.apple.product-type.bundle";
 		};
+		22948D6D16A5401D00AD8229 /* NavigationKit */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 22948D9416A5401D00AD8229 /* Build configuration list for PBXNativeTarget "NavigationKit" */;
+			buildPhases = (
+				22948D6A16A5401D00AD8229 /* Sources */,
+				22948D6B16A5401D00AD8229 /* Frameworks */,
+				22948D6C16A5401D00AD8229 /* CopyFiles */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = NavigationKit;
+			productName = NavigationKit;
+			productReference = 22948D6E16A5401D00AD8229 /* libNavigationKit.a */;
+			productType = "com.apple.product-type.library.static";
+		};
+		22948D7B16A5401D00AD8229 /* NavigationKitTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 22948D9516A5401D00AD8229 /* Build configuration list for PBXNativeTarget "NavigationKitTests" */;
+			buildPhases = (
+				22948D7716A5401D00AD8229 /* Sources */,
+				22948D7816A5401D00AD8229 /* Frameworks */,
+				22948D7916A5401D00AD8229 /* Resources */,
+				22948D7A16A5401D00AD8229 /* ShellScript */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				22948D8116A5401D00AD8229 /* PBXTargetDependency */,
+			);
+			name = NavigationKitTests;
+			productName = NavigationKitTests;
+			productReference = 22948D7C16A5401D00AD8229 /* NavigationKitTests.octest */;
+			productType = "com.apple.product-type.bundle";
+		};
 		22EF618A16898C0000C35C88 /* LibGeocoding */ = {
 			isa = PBXNativeTarget;
 			buildConfigurationList = 22EF61A916898C0100C35C88 /* Build configuration list for PBXNativeTarget "LibGeocoding" */;
@@ -722,6 +852,8 @@
 				22EF619816898C0100C35C88 /* LibGeocodingTests */,
 				22F8848A169D62D70062431E /* CoreExtensions */,
 				22F88498169D62D80062431E /* CoreExtensionsTests */,
+				22948D6D16A5401D00AD8229 /* NavigationKit */,
+				22948D7B16A5401D00AD8229 /* NavigationKitTests */,
 			);
 		};
 /* End PBXProject section */
@@ -779,6 +911,14 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
+		22948D7916A5401D00AD8229 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				22948D8816A5401D00AD8229 /* InfoPlist.strings in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 		22EF619616898C0100C35C88 /* Resources */ = {
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
@@ -799,6 +939,19 @@
 
 /* Begin PBXShellScriptBuildPhase section */
 		22201F54167BEF610059BE4F /* ShellScript */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputPaths = (
+			);
+			outputPaths = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "# Run the unit tests in this test bundle.\n\"${SYSTEM_DEVELOPER_DIR}/Tools/RunUnitTests\"\n";
+		};
+		22948D7A16A5401D00AD8229 /* ShellScript */ = {
 			isa = PBXShellScriptBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
@@ -867,6 +1020,21 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
+		22948D6A16A5401D00AD8229 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		22948D7716A5401D00AD8229 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				22948D8B16A5401D00AD8229 /* NavigationKitTests.m in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 		22EF618716898C0000C35C88 /* Sources */ = {
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
@@ -920,6 +1088,11 @@
 			target = 22201F20167BEF610059BE4F /* Route The Music */;
 			targetProxy = 22201F5B167BEF610059BE4F /* PBXContainerItemProxy */;
 		};
+		22948D8116A5401D00AD8229 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 22948D6D16A5401D00AD8229 /* NavigationKit */;
+			targetProxy = 22948D8016A5401D00AD8229 /* PBXContainerItemProxy */;
+		};
 		22EF619E16898C0100C35C88 /* PBXTargetDependency */ = {
 			isa = PBXTargetDependency;
 			target = 22EF618A16898C0000C35C88 /* LibGeocoding */;
@@ -966,6 +1139,14 @@
 			isa = PBXVariantGroup;
 			children = (
 				22201F61167BEF610059BE4F /* en */,
+			);
+			name = InfoPlist.strings;
+			sourceTree = "<group>";
+		};
+		22948D8616A5401D00AD8229 /* InfoPlist.strings */ = {
+			isa = PBXVariantGroup;
+			children = (
+				22948D8716A5401D00AD8229 /* en */,
 			);
 			name = InfoPlist.strings;
 			sourceTree = "<group>";
@@ -1143,6 +1324,146 @@
 				WRAPPER_EXTENSION = octest;
 			};
 			name = Release;
+		};
+		22948D8C16A5401D00AD8229 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				DSTROOT = /tmp/NavigationKit.dst;
+				GCC_PRECOMPILE_PREFIX_HEADER = YES;
+				GCC_PREFIX_HEADER = "NavigationKit/NavigationKit-Prefix.pch";
+				IPHONEOS_DEPLOYMENT_TARGET = 6.1;
+				OTHER_LDFLAGS = "-ObjC";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+			};
+			name = Debug;
+		};
+		22948D8D16A5401D00AD8229 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				DSTROOT = /tmp/NavigationKit.dst;
+				GCC_PRECOMPILE_PREFIX_HEADER = YES;
+				GCC_PREFIX_HEADER = "NavigationKit/NavigationKit-Prefix.pch";
+				IPHONEOS_DEPLOYMENT_TARGET = 6.1;
+				OTHER_LDFLAGS = "-ObjC";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+			};
+			name = Release;
+		};
+		22948D8E16A5401D00AD8229 /* Distribution AppStore */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				DSTROOT = /tmp/NavigationKit.dst;
+				GCC_PRECOMPILE_PREFIX_HEADER = YES;
+				GCC_PREFIX_HEADER = "NavigationKit/NavigationKit-Prefix.pch";
+				IPHONEOS_DEPLOYMENT_TARGET = 6.1;
+				OTHER_LDFLAGS = "-ObjC";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+			};
+			name = "Distribution AppStore";
+		};
+		22948D8F16A5401D00AD8229 /* Distribution AdHoc */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				DSTROOT = /tmp/NavigationKit.dst;
+				GCC_PRECOMPILE_PREFIX_HEADER = YES;
+				GCC_PREFIX_HEADER = "NavigationKit/NavigationKit-Prefix.pch";
+				IPHONEOS_DEPLOYMENT_TARGET = 6.1;
+				OTHER_LDFLAGS = "-ObjC";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+			};
+			name = "Distribution AdHoc";
+		};
+		22948D9016A5401D00AD8229 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				FRAMEWORK_SEARCH_PATHS = (
+					"\"$(SDKROOT)/Developer/Library/Frameworks\"",
+					"\"$(DEVELOPER_LIBRARY_DIR)/Frameworks\"",
+				);
+				GCC_PRECOMPILE_PREFIX_HEADER = YES;
+				GCC_PREFIX_HEADER = "NavigationKit/NavigationKit-Prefix.pch";
+				INFOPLIST_FILE = "NavigationKitTests/NavigationKitTests-Info.plist";
+				IPHONEOS_DEPLOYMENT_TARGET = 6.1;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				WRAPPER_EXTENSION = octest;
+			};
+			name = Debug;
+		};
+		22948D9116A5401D00AD8229 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				FRAMEWORK_SEARCH_PATHS = (
+					"\"$(SDKROOT)/Developer/Library/Frameworks\"",
+					"\"$(DEVELOPER_LIBRARY_DIR)/Frameworks\"",
+				);
+				GCC_PRECOMPILE_PREFIX_HEADER = YES;
+				GCC_PREFIX_HEADER = "NavigationKit/NavigationKit-Prefix.pch";
+				INFOPLIST_FILE = "NavigationKitTests/NavigationKitTests-Info.plist";
+				IPHONEOS_DEPLOYMENT_TARGET = 6.1;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				WRAPPER_EXTENSION = octest;
+			};
+			name = Release;
+		};
+		22948D9216A5401D00AD8229 /* Distribution AppStore */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				FRAMEWORK_SEARCH_PATHS = (
+					"\"$(SDKROOT)/Developer/Library/Frameworks\"",
+					"\"$(DEVELOPER_LIBRARY_DIR)/Frameworks\"",
+				);
+				GCC_PRECOMPILE_PREFIX_HEADER = YES;
+				GCC_PREFIX_HEADER = "NavigationKit/NavigationKit-Prefix.pch";
+				INFOPLIST_FILE = "NavigationKitTests/NavigationKitTests-Info.plist";
+				IPHONEOS_DEPLOYMENT_TARGET = 6.1;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				WRAPPER_EXTENSION = octest;
+			};
+			name = "Distribution AppStore";
+		};
+		22948D9316A5401D00AD8229 /* Distribution AdHoc */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				FRAMEWORK_SEARCH_PATHS = (
+					"\"$(SDKROOT)/Developer/Library/Frameworks\"",
+					"\"$(DEVELOPER_LIBRARY_DIR)/Frameworks\"",
+				);
+				GCC_PRECOMPILE_PREFIX_HEADER = YES;
+				GCC_PREFIX_HEADER = "NavigationKit/NavigationKit-Prefix.pch";
+				INFOPLIST_FILE = "NavigationKitTests/NavigationKitTests-Info.plist";
+				IPHONEOS_DEPLOYMENT_TARGET = 6.1;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				WRAPPER_EXTENSION = octest;
+			};
+			name = "Distribution AdHoc";
 		};
 		22BD7602168CB741004FF2EF /* Distribution AppStore */ = {
 			isa = XCBuildConfiguration;
@@ -1585,6 +1906,26 @@
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
+		};
+		22948D9416A5401D00AD8229 /* Build configuration list for PBXNativeTarget "NavigationKit" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				22948D8C16A5401D00AD8229 /* Debug */,
+				22948D8D16A5401D00AD8229 /* Release */,
+				22948D8E16A5401D00AD8229 /* Distribution AppStore */,
+				22948D8F16A5401D00AD8229 /* Distribution AdHoc */,
+			);
+			defaultConfigurationIsVisible = 0;
+		};
+		22948D9516A5401D00AD8229 /* Build configuration list for PBXNativeTarget "NavigationKitTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				22948D9016A5401D00AD8229 /* Debug */,
+				22948D9116A5401D00AD8229 /* Release */,
+				22948D9216A5401D00AD8229 /* Distribution AppStore */,
+				22948D9316A5401D00AD8229 /* Distribution AdHoc */,
+			);
+			defaultConfigurationIsVisible = 0;
 		};
 		22EF61A916898C0100C35C88 /* Build configuration list for PBXNativeTarget "LibGeocoding" */ = {
 			isa = XCConfigurationList;
