@@ -84,6 +84,10 @@
 		22948D8216A5401D00AD8229 /* libNavigationKit.a in Frameworks */ = {isa = PBXBuildFile; fileRef = 22948D6E16A5401D00AD8229 /* libNavigationKit.a */; };
 		22948D8816A5401D00AD8229 /* InfoPlist.strings in Resources */ = {isa = PBXBuildFile; fileRef = 22948D8616A5401D00AD8229 /* InfoPlist.strings */; };
 		22948D8B16A5401D00AD8229 /* NavigationKitTests.m in Sources */ = {isa = PBXBuildFile; fileRef = 22948D8A16A5401D00AD8229 /* NavigationKitTests.m */; };
+		22948D9A16A628CF00AD8229 /* NKMapViewMapKit.m in Sources */ = {isa = PBXBuildFile; fileRef = 22948D9916A628CF00AD8229 /* NKMapViewMapKit.m */; };
+		22948D9B16A628CF00AD8229 /* NKMapViewMapKit.m in Sources */ = {isa = PBXBuildFile; fileRef = 22948D9916A628CF00AD8229 /* NKMapViewMapKit.m */; };
+		22948D9C16A8D5C800AD8229 /* libNavigationKit.a in Frameworks */ = {isa = PBXBuildFile; fileRef = 22948D6E16A5401D00AD8229 /* libNavigationKit.a */; };
+		22948D9D16A8D5CD00AD8229 /* libCoreExtensions.a in Frameworks */ = {isa = PBXBuildFile; fileRef = 22F8848B169D62D80062431E /* libCoreExtensions.a */; };
 		22EF6143168235ED00C35C88 /* RTMAutoHideController.m in Sources */ = {isa = PBXBuildFile; fileRef = 22EF6142168235ED00C35C88 /* RTMAutoHideController.m */; };
 		22EF6144168235ED00C35C88 /* RTMAutoHideController.m in Sources */ = {isa = PBXBuildFile; fileRef = 22EF6142168235ED00C35C88 /* RTMAutoHideController.m */; };
 		22EF614816827E6800C35C88 /* RTMSearchResultsTableViewController.m in Sources */ = {isa = PBXBuildFile; fileRef = 22EF614716827E6800C35C88 /* RTMSearchResultsTableViewController.m */; };
@@ -259,6 +263,9 @@
 		22948D8916A5401D00AD8229 /* NavigationKitTests.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = NavigationKitTests.h; sourceTree = "<group>"; };
 		22948D8A16A5401D00AD8229 /* NavigationKitTests.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = NavigationKitTests.m; sourceTree = "<group>"; };
 		22948D9616A5405700AD8229 /* NKMapView.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = NKMapView.h; sourceTree = "<group>"; };
+		22948D9716A6261C00AD8229 /* NKAnnotationProtocol.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = NKAnnotationProtocol.h; sourceTree = "<group>"; };
+		22948D9816A628CF00AD8229 /* NKMapViewMapKit.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = NKMapViewMapKit.h; sourceTree = "<group>"; };
+		22948D9916A628CF00AD8229 /* NKMapViewMapKit.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = NKMapViewMapKit.m; sourceTree = "<group>"; };
 		22EF6141168235ED00C35C88 /* RTMAutoHideController.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = RTMAutoHideController.h; sourceTree = "<group>"; };
 		22EF6142168235ED00C35C88 /* RTMAutoHideController.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = RTMAutoHideController.m; sourceTree = "<group>"; };
 		22EF614616827E6800C35C88 /* RTMSearchResultsTableViewController.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = RTMSearchResultsTableViewController.h; sourceTree = "<group>"; };
@@ -298,6 +305,8 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				22948D9D16A8D5CD00AD8229 /* libCoreExtensions.a in Frameworks */,
+				22948D9C16A8D5C800AD8229 /* libNavigationKit.a in Frameworks */,
 				2217331916A3644A000C816E /* MapKit.framework in Frameworks */,
 				22EF61BD16898E6A00C35C88 /* libLibGeocoding.a in Frameworks */,
 				22EF616B1683EDAB00C35C88 /* AddressBookUI.framework in Frameworks */,
@@ -557,6 +566,9 @@
 			isa = PBXGroup;
 			children = (
 				22948D9616A5405700AD8229 /* NKMapView.h */,
+				22948D9716A6261C00AD8229 /* NKAnnotationProtocol.h */,
+				22948D9816A628CF00AD8229 /* NKMapViewMapKit.h */,
+				22948D9916A628CF00AD8229 /* NKMapViewMapKit.m */,
 				22948D7116A5401D00AD8229 /* Supporting Files */,
 			);
 			path = NavigationKit;
@@ -1024,6 +1036,7 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				22948D9A16A628CF00AD8229 /* NKMapViewMapKit.m in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -1032,6 +1045,7 @@
 			buildActionMask = 2147483647;
 			files = (
 				22948D8B16A5401D00AD8229 /* NavigationKitTests.m in Sources */,
+				22948D9B16A628CF00AD8229 /* NKMapViewMapKit.m in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -1916,6 +1930,7 @@
 				22948D8F16A5401D00AD8229 /* Distribution AdHoc */,
 			);
 			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
 		};
 		22948D9516A5401D00AD8229 /* Build configuration list for PBXNativeTarget "NavigationKitTests" */ = {
 			isa = XCConfigurationList;
@@ -1926,6 +1941,7 @@
 				22948D9316A5401D00AD8229 /* Distribution AdHoc */,
 			);
 			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
 		};
 		22EF61A916898C0100C35C88 /* Build configuration list for PBXNativeTarget "LibGeocoding" */ = {
 			isa = XCConfigurationList;
