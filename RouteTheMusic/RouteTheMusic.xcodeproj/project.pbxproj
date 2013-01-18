@@ -120,6 +120,8 @@
 		22F884A8169D62D80062431E /* CoreExtensionsTests.m in Sources */ = {isa = PBXBuildFile; fileRef = 22F884A7169D62D80062431E /* CoreExtensionsTests.m */; };
 		22F884B6169D632A0062431E /* UIImage+AllDevices.m in Sources */ = {isa = PBXBuildFile; fileRef = 22F884B5169D632A0062431E /* UIImage+AllDevices.m */; };
 		22F884B7169D632A0062431E /* UIImage+AllDevices.m in Sources */ = {isa = PBXBuildFile; fileRef = 22F884B5169D632A0062431E /* UIImage+AllDevices.m */; };
+		22FF7C5216A9DEAF00780033 /* CoreExtensionsOperators.mm in Sources */ = {isa = PBXBuildFile; fileRef = 22FF7C5016A9DEAF00780033 /* CoreExtensionsOperators.mm */; };
+		22FF7C5316A9DEAF00780033 /* CoreExtensionsOperators.mm in Sources */ = {isa = PBXBuildFile; fileRef = 22FF7C5016A9DEAF00780033 /* CoreExtensionsOperators.mm */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
@@ -299,6 +301,8 @@
 		22F884A7169D62D80062431E /* CoreExtensionsTests.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = CoreExtensionsTests.m; sourceTree = "<group>"; };
 		22F884B4169D632A0062431E /* UIImage+AllDevices.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = "UIImage+AllDevices.h"; sourceTree = "<group>"; };
 		22F884B5169D632A0062431E /* UIImage+AllDevices.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = "UIImage+AllDevices.m"; sourceTree = "<group>"; };
+		22FF7C5016A9DEAF00780033 /* CoreExtensionsOperators.mm */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.objcpp; name = CoreExtensionsOperators.mm; path = ../RouteTheMusic/CoreExtensionsOperators.mm; sourceTree = "<group>"; };
+		22FF7C5116A9DEAF00780033 /* CoreExtensionsOperators.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; name = CoreExtensionsOperators.h; path = ../RouteTheMusic/CoreExtensionsOperators.h; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -654,6 +658,8 @@
 		22F8848D169D62D80062431E /* CoreExtensions */ = {
 			isa = PBXGroup;
 			children = (
+				22FF7C5116A9DEAF00780033 /* CoreExtensionsOperators.h */,
+				22FF7C5016A9DEAF00780033 /* CoreExtensionsOperators.mm */,
 				22F884B4169D632A0062431E /* UIImage+AllDevices.h */,
 				22F884B5169D632A0062431E /* UIImage+AllDevices.m */,
 				22F88490169D62D80062431E /* CoreExtensions.h */,
@@ -1084,6 +1090,7 @@
 			files = (
 				22F88493169D62D80062431E /* CoreExtensions.m in Sources */,
 				22F884B6169D632A0062431E /* UIImage+AllDevices.m in Sources */,
+				22FF7C5216A9DEAF00780033 /* CoreExtensionsOperators.mm in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -1093,6 +1100,7 @@
 			files = (
 				22F884A8169D62D80062431E /* CoreExtensionsTests.m in Sources */,
 				22F884B7169D632A0062431E /* UIImage+AllDevices.m in Sources */,
+				22FF7C5316A9DEAF00780033 /* CoreExtensionsOperators.mm in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
