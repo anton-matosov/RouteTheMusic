@@ -14,6 +14,11 @@
 #import "CMGeocoder.h"
 #import "CMLocation.h"
 #import "RTMConfig.h"
+#import "RTMCloudMadeConfig.h"
+
+
+static BOOL autoGeodecodeCurrentLocation = NO;
+
 
 @interface RTMCurrentLocation ()<CLLocationManagerDelegate, CMGeocoderDelegate>
 {

@@ -266,6 +266,7 @@
 		22948D9716A6261C00AD8229 /* NKAnnotationProtocol.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = NKAnnotationProtocol.h; sourceTree = "<group>"; };
 		22948D9816A628CF00AD8229 /* NKMapViewMapKit.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = NKMapViewMapKit.h; sourceTree = "<group>"; };
 		22948D9916A628CF00AD8229 /* NKMapViewMapKit.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = NKMapViewMapKit.m; sourceTree = "<group>"; };
+		22948D9E16A8D60B00AD8229 /* RTMCloudMadeConfig.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = RTMCloudMadeConfig.h; sourceTree = "<group>"; };
 		22EF6141168235ED00C35C88 /* RTMAutoHideController.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = RTMAutoHideController.h; sourceTree = "<group>"; };
 		22EF6142168235ED00C35C88 /* RTMAutoHideController.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = RTMAutoHideController.m; sourceTree = "<group>"; };
 		22EF614616827E6800C35C88 /* RTMSearchResultsTableViewController.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = RTMSearchResultsTableViewController.h; sourceTree = "<group>"; };
@@ -474,6 +475,7 @@
 			isa = PBXGroup;
 			children = (
 				2203FE991680FEBC000B82EE /* RTMConfig.h */,
+				22948D9E16A8D60B00AD8229 /* RTMCloudMadeConfig.h */,
 				22201F34167BEF610059BE4F /* RTMAppDelegate.h */,
 				22201F35167BEF610059BE4F /* RTMAppDelegate.m */,
 				22201F3D167BEF610059BE4F /* MainStoryboard_iPhone.storyboard */,

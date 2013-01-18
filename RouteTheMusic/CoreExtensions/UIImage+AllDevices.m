@@ -53,6 +53,8 @@
     //strange Bug in iOS, the image name have a "@2x" but the scale isn't 2.0f
     return [UIImage imageWithCGImage: image.CGImage scale:2.0f orientation:image.imageOrientation];
   }
+  
+  return image;
 }
 
 @end

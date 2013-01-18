@@ -13,6 +13,7 @@
 #import <CoreLocation/CLPlacemark.h>
 #import <AddressBookUI/AddressBookUI.h>
 #import "CMGeocoder.h"
+#import "RTMCloudMadeConfig.h"
 
 @interface RTMSearchResultsTableViewController () <CMGeocoderDelegate>
 
