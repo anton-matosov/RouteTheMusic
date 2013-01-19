@@ -1279,7 +1279,7 @@
 					"$(SRCROOT)/../CloudMade/inc/route-me",
 				);
 				INFOPLIST_FILE = "RouteTheMusic/RouteTheMusic-Info.plist";
-				IPHONEOS_DEPLOYMENT_TARGET = 5.0;
+				IPHONEOS_DEPLOYMENT_TARGET = 5.1;
 				LIBRARY_SEARCH_PATHS = (
 					"$(SRCROOT)/../CloudMade/lib/CloudMade",
 					"$(SRCROOT)/../CloudMade/lib/Proj4",
@@ -1307,7 +1307,7 @@
 					"$(SRCROOT)/../CloudMade/inc/route-me",
 				);
 				INFOPLIST_FILE = "RouteTheMusic/RouteTheMusic-Info.plist";
-				IPHONEOS_DEPLOYMENT_TARGET = 5.0;
+				IPHONEOS_DEPLOYMENT_TARGET = 5.1;
 				LIBRARY_SEARCH_PATHS = (
 					"$(SRCROOT)/../CloudMade/lib/CloudMade",
 					"$(SRCROOT)/../CloudMade/lib/Proj4",
@@ -1338,6 +1338,7 @@
 					"$(SRCROOT)/../CloudMade/inc/route-me",
 				);
 				INFOPLIST_FILE = "RouteTheMusicTests/RouteTheMusicTests-Info.plist";
+				IPHONEOS_DEPLOYMENT_TARGET = 5.1;
 				LIBRARY_SEARCH_PATHS = (
 					"$(inherited)",
 					"\"$(SRCROOT)/../CloudMade/lib/CloudMade\"",
@@ -1366,6 +1367,7 @@
 					"$(SRCROOT)/../CloudMade/inc/route-me",
 				);
 				INFOPLIST_FILE = "RouteTheMusicTests/RouteTheMusicTests-Info.plist";
+				IPHONEOS_DEPLOYMENT_TARGET = 5.1;
 				LIBRARY_SEARCH_PATHS = (
 					"$(inherited)",
 					"\"$(SRCROOT)/../CloudMade/lib/CloudMade\"",
@@ -1388,7 +1390,7 @@
 				DSTROOT = /tmp/NavigationKit.dst;
 				GCC_PRECOMPILE_PREFIX_HEADER = YES;
 				GCC_PREFIX_HEADER = "NavigationKit/NavigationKit-Prefix.pch";
-				IPHONEOS_DEPLOYMENT_TARGET = 6.1;
+				IPHONEOS_DEPLOYMENT_TARGET = 5.1;
 				OTHER_LDFLAGS = "-ObjC";
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SKIP_INSTALL = YES;
@@ -1404,7 +1406,7 @@
 				DSTROOT = /tmp/NavigationKit.dst;
 				GCC_PRECOMPILE_PREFIX_HEADER = YES;
 				GCC_PREFIX_HEADER = "NavigationKit/NavigationKit-Prefix.pch";
-				IPHONEOS_DEPLOYMENT_TARGET = 6.1;
+				IPHONEOS_DEPLOYMENT_TARGET = 5.1;
 				OTHER_LDFLAGS = "-ObjC";
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SKIP_INSTALL = YES;
@@ -1420,7 +1422,7 @@
 				DSTROOT = /tmp/NavigationKit.dst;
 				GCC_PRECOMPILE_PREFIX_HEADER = YES;
 				GCC_PREFIX_HEADER = "NavigationKit/NavigationKit-Prefix.pch";
-				IPHONEOS_DEPLOYMENT_TARGET = 6.1;
+				IPHONEOS_DEPLOYMENT_TARGET = 5.1;
 				OTHER_LDFLAGS = "-ObjC";
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SKIP_INSTALL = YES;
@@ -1436,7 +1438,7 @@
 				DSTROOT = /tmp/NavigationKit.dst;
 				GCC_PRECOMPILE_PREFIX_HEADER = YES;
 				GCC_PREFIX_HEADER = "NavigationKit/NavigationKit-Prefix.pch";
-				IPHONEOS_DEPLOYMENT_TARGET = 6.1;
+				IPHONEOS_DEPLOYMENT_TARGET = 5.1;
 				OTHER_LDFLAGS = "-ObjC";
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SKIP_INSTALL = YES;
@@ -1456,7 +1458,7 @@
 				GCC_PRECOMPILE_PREFIX_HEADER = YES;
 				GCC_PREFIX_HEADER = "NavigationKit/NavigationKit-Prefix.pch";
 				INFOPLIST_FILE = "NavigationKitTests/NavigationKitTests-Info.plist";
-				IPHONEOS_DEPLOYMENT_TARGET = 6.1;
+				IPHONEOS_DEPLOYMENT_TARGET = 5.1;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				WRAPPER_EXTENSION = octest;
 			};
@@ -1475,7 +1477,7 @@
 				GCC_PRECOMPILE_PREFIX_HEADER = YES;
 				GCC_PREFIX_HEADER = "NavigationKit/NavigationKit-Prefix.pch";
 				INFOPLIST_FILE = "NavigationKitTests/NavigationKitTests-Info.plist";
-				IPHONEOS_DEPLOYMENT_TARGET = 6.1;
+				IPHONEOS_DEPLOYMENT_TARGET = 5.1;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				WRAPPER_EXTENSION = octest;
 			};
@@ -1494,7 +1496,7 @@
 				GCC_PRECOMPILE_PREFIX_HEADER = YES;
 				GCC_PREFIX_HEADER = "NavigationKit/NavigationKit-Prefix.pch";
 				INFOPLIST_FILE = "NavigationKitTests/NavigationKitTests-Info.plist";
-				IPHONEOS_DEPLOYMENT_TARGET = 6.1;
+				IPHONEOS_DEPLOYMENT_TARGET = 5.1;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				WRAPPER_EXTENSION = octest;
 			};
@@ -1513,7 +1515,7 @@
 				GCC_PRECOMPILE_PREFIX_HEADER = YES;
 				GCC_PREFIX_HEADER = "NavigationKit/NavigationKit-Prefix.pch";
 				INFOPLIST_FILE = "NavigationKitTests/NavigationKitTests-Info.plist";
-				IPHONEOS_DEPLOYMENT_TARGET = 6.1;
+				IPHONEOS_DEPLOYMENT_TARGET = 5.1;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				WRAPPER_EXTENSION = octest;
 			};
@@ -1556,7 +1558,7 @@
 					"$(SRCROOT)/../CloudMade/inc/route-me",
 				);
 				INFOPLIST_FILE = "RouteTheMusic/RouteTheMusic-Info.plist";
-				IPHONEOS_DEPLOYMENT_TARGET = 5.0;
+				IPHONEOS_DEPLOYMENT_TARGET = 5.1;
 				LIBRARY_SEARCH_PATHS = (
 					"$(SRCROOT)/../CloudMade/lib/CloudMade",
 					"$(SRCROOT)/../CloudMade/lib/Proj4",
@@ -1587,6 +1589,7 @@
 					"$(SRCROOT)/../CloudMade/inc/route-me",
 				);
 				INFOPLIST_FILE = "RouteTheMusicTests/RouteTheMusicTests-Info.plist";
+				IPHONEOS_DEPLOYMENT_TARGET = 5.1;
 				LIBRARY_SEARCH_PATHS = (
 					"$(inherited)",
 					"\"$(SRCROOT)/../CloudMade/lib/CloudMade\"",
@@ -1611,7 +1614,7 @@
 					"$(SRCROOT)/../CloudMade/inc/Proj4",
 					"$(SRCROOT)/../CloudMade/inc/route-me",
 				);
-				IPHONEOS_DEPLOYMENT_TARGET = 5.0;
+				IPHONEOS_DEPLOYMENT_TARGET = 5.1;
 				LIBRARY_SEARCH_PATHS = (
 					"$(inherited)",
 					"\"$(SRCROOT)/../CloudMade/lib/CloudMade\"",
@@ -1639,7 +1642,7 @@
 					"$(SRCROOT)/../CloudMade/inc/route-me",
 				);
 				INFOPLIST_FILE = "LibGeocodingTests/LibGeocodingTests-Info.plist";
-				IPHONEOS_DEPLOYMENT_TARGET = 5.0;
+				IPHONEOS_DEPLOYMENT_TARGET = 5.1;
 				LIBRARY_SEARCH_PATHS = (
 					"$(inherited)",
 					"\"$(SRCROOT)/../CloudMade/lib/CloudMade\"",
@@ -1688,7 +1691,7 @@
 					"$(SRCROOT)/../CloudMade/inc/route-me",
 				);
 				INFOPLIST_FILE = "RouteTheMusic/RouteTheMusic-Info.plist";
-				IPHONEOS_DEPLOYMENT_TARGET = 5.0;
+				IPHONEOS_DEPLOYMENT_TARGET = 5.1;
 				LIBRARY_SEARCH_PATHS = (
 					"$(SRCROOT)/../CloudMade/lib/CloudMade",
 					"$(SRCROOT)/../CloudMade/lib/Proj4",
@@ -1719,6 +1722,7 @@
 					"$(SRCROOT)/../CloudMade/inc/route-me",
 				);
 				INFOPLIST_FILE = "RouteTheMusicTests/RouteTheMusicTests-Info.plist";
+				IPHONEOS_DEPLOYMENT_TARGET = 5.1;
 				LIBRARY_SEARCH_PATHS = (
 					"$(inherited)",
 					"\"$(SRCROOT)/../CloudMade/lib/CloudMade\"",
@@ -1743,7 +1747,7 @@
 					"$(SRCROOT)/../CloudMade/inc/Proj4",
 					"$(SRCROOT)/../CloudMade/inc/route-me",
 				);
-				IPHONEOS_DEPLOYMENT_TARGET = 5.0;
+				IPHONEOS_DEPLOYMENT_TARGET = 5.1;
 				LIBRARY_SEARCH_PATHS = (
 					"$(inherited)",
 					"\"$(SRCROOT)/../CloudMade/lib/CloudMade\"",
@@ -1771,7 +1775,7 @@
 					"$(SRCROOT)/../CloudMade/inc/route-me",
 				);
 				INFOPLIST_FILE = "LibGeocodingTests/LibGeocodingTests-Info.plist";
-				IPHONEOS_DEPLOYMENT_TARGET = 5.0;
+				IPHONEOS_DEPLOYMENT_TARGET = 5.1;
 				LIBRARY_SEARCH_PATHS = (
 					"$(inherited)",
 					"\"$(SRCROOT)/../CloudMade/lib/CloudMade\"",
@@ -1794,7 +1798,7 @@
 					"$(SRCROOT)/../CloudMade/inc/Proj4",
 					"$(SRCROOT)/../CloudMade/inc/route-me",
 				);
-				IPHONEOS_DEPLOYMENT_TARGET = 5.0;
+				IPHONEOS_DEPLOYMENT_TARGET = 5.1;
 				LIBRARY_SEARCH_PATHS = (
 					"$(inherited)",
 					"\"$(SRCROOT)/../CloudMade/lib/CloudMade\"",
@@ -1818,7 +1822,7 @@
 					"$(SRCROOT)/../CloudMade/inc/Proj4",
 					"$(SRCROOT)/../CloudMade/inc/route-me",
 				);
-				IPHONEOS_DEPLOYMENT_TARGET = 5.0;
+				IPHONEOS_DEPLOYMENT_TARGET = 5.1;
 				LIBRARY_SEARCH_PATHS = (
 					"$(inherited)",
 					"\"$(SRCROOT)/../CloudMade/lib/CloudMade\"",
@@ -1846,7 +1850,7 @@
 					"$(SRCROOT)/../CloudMade/inc/route-me",
 				);
 				INFOPLIST_FILE = "LibGeocodingTests/LibGeocodingTests-Info.plist";
-				IPHONEOS_DEPLOYMENT_TARGET = 5.0;
+				IPHONEOS_DEPLOYMENT_TARGET = 5.1;
 				LIBRARY_SEARCH_PATHS = (
 					"$(inherited)",
 					"\"$(SRCROOT)/../CloudMade/lib/CloudMade\"",
@@ -1873,7 +1877,7 @@
 					"$(SRCROOT)/../CloudMade/inc/route-me",
 				);
 				INFOPLIST_FILE = "LibGeocodingTests/LibGeocodingTests-Info.plist";
-				IPHONEOS_DEPLOYMENT_TARGET = 5.0;
+				IPHONEOS_DEPLOYMENT_TARGET = 5.1;
 				LIBRARY_SEARCH_PATHS = (
 					"$(inherited)",
 					"\"$(SRCROOT)/../CloudMade/lib/CloudMade\"",
@@ -1891,7 +1895,7 @@
 				DSTROOT = /tmp/CoreExtensions.dst;
 				GCC_PRECOMPILE_PREFIX_HEADER = YES;
 				GCC_PREFIX_HEADER = "CoreExtensions/CoreExtensions-Prefix.pch";
-				IPHONEOS_DEPLOYMENT_TARGET = 6.0;
+				IPHONEOS_DEPLOYMENT_TARGET = 5.1;
 				OTHER_LDFLAGS = "-ObjC";
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SKIP_INSTALL = YES;
@@ -1904,7 +1908,7 @@
 				DSTROOT = /tmp/CoreExtensions.dst;
 				GCC_PRECOMPILE_PREFIX_HEADER = YES;
 				GCC_PREFIX_HEADER = "CoreExtensions/CoreExtensions-Prefix.pch";
-				IPHONEOS_DEPLOYMENT_TARGET = 6.0;
+				IPHONEOS_DEPLOYMENT_TARGET = 5.1;
 				OTHER_LDFLAGS = "-ObjC";
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SKIP_INSTALL = YES;
@@ -1917,7 +1921,7 @@
 				DSTROOT = /tmp/CoreExtensions.dst;
 				GCC_PRECOMPILE_PREFIX_HEADER = YES;
 				GCC_PREFIX_HEADER = "CoreExtensions/CoreExtensions-Prefix.pch";
-				IPHONEOS_DEPLOYMENT_TARGET = 6.0;
+				IPHONEOS_DEPLOYMENT_TARGET = 5.1;
 				OTHER_LDFLAGS = "-ObjC";
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SKIP_INSTALL = YES;
@@ -1930,7 +1934,7 @@
 				DSTROOT = /tmp/CoreExtensions.dst;
 				GCC_PRECOMPILE_PREFIX_HEADER = YES;
 				GCC_PREFIX_HEADER = "CoreExtensions/CoreExtensions-Prefix.pch";
-				IPHONEOS_DEPLOYMENT_TARGET = 6.0;
+				IPHONEOS_DEPLOYMENT_TARGET = 5.1;
 				OTHER_LDFLAGS = "-ObjC";
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SKIP_INSTALL = YES;
@@ -1947,7 +1951,7 @@
 				GCC_PRECOMPILE_PREFIX_HEADER = YES;
 				GCC_PREFIX_HEADER = "CoreExtensions/CoreExtensions-Prefix.pch";
 				INFOPLIST_FILE = "CoreExtensionsTests/CoreExtensionsTests-Info.plist";
-				IPHONEOS_DEPLOYMENT_TARGET = 6.0;
+				IPHONEOS_DEPLOYMENT_TARGET = 5.1;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				WRAPPER_EXTENSION = octest;
 			};
@@ -1963,7 +1967,7 @@
 				GCC_PRECOMPILE_PREFIX_HEADER = YES;
 				GCC_PREFIX_HEADER = "CoreExtensions/CoreExtensions-Prefix.pch";
 				INFOPLIST_FILE = "CoreExtensionsTests/CoreExtensionsTests-Info.plist";
-				IPHONEOS_DEPLOYMENT_TARGET = 6.0;
+				IPHONEOS_DEPLOYMENT_TARGET = 5.1;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				WRAPPER_EXTENSION = octest;
 			};
@@ -1979,7 +1983,7 @@
 				GCC_PRECOMPILE_PREFIX_HEADER = YES;
 				GCC_PREFIX_HEADER = "CoreExtensions/CoreExtensions-Prefix.pch";
 				INFOPLIST_FILE = "CoreExtensionsTests/CoreExtensionsTests-Info.plist";
-				IPHONEOS_DEPLOYMENT_TARGET = 6.0;
+				IPHONEOS_DEPLOYMENT_TARGET = 5.1;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				WRAPPER_EXTENSION = octest;
 			};
@@ -1995,7 +1999,7 @@
 				GCC_PRECOMPILE_PREFIX_HEADER = YES;
 				GCC_PREFIX_HEADER = "CoreExtensions/CoreExtensions-Prefix.pch";
 				INFOPLIST_FILE = "CoreExtensionsTests/CoreExtensionsTests-Info.plist";
-				IPHONEOS_DEPLOYMENT_TARGET = 6.0;
+				IPHONEOS_DEPLOYMENT_TARGET = 5.1;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				WRAPPER_EXTENSION = octest;
 			};
