@@ -23,17 +23,23 @@
 
 + (BOOL) is5thGenPhone
 {
-  return (UI_USER_INTERFACE_IDIOM() == UIUserInterfaceIdiomPhone)
-  && (([UIScreen mainScreen].bounds.size.height * [UIScreen mainScreen].scale) >= 1136.0f);
+  static BOOL result;
+  
+  static dispatch_once_t onceToken;
+  dispatch_once(&onceToken, ^{
+    result = (UI_USER_INTERFACE_IDIOM() == UIUserInterfaceIdiomPhone) && (([UIScreen mainScreen].bounds.size.height * [UIScreen mainScreen].scale) >= 1136.0f);
+  });
+  
+  return result;
 }
 
 + (NSString*) fixupNameToDeviceSpecific:(NSString*)name
 {
   //Check if is there a path extension or not
-  if ((name).pathExtension.length)
+  if (name.pathExtension.length)
   {
-    name = [name stringByReplacingOccurrencesOfString: [NSString stringWithFormat:@".%@", (name).pathExtension]
-                                           withString: [NSString stringWithFormat:@"-568h@2x.%@", (name).pathExtension ] ];
+    name = [name stringByReplacingOccurrencesOfString: [NSString stringWithFormat:@".%@", name.pathExtension]
+                                           withString: [NSString stringWithFormat:@"-568h@2x.%@", name.pathExtension ] ];
     
   }
   else
