@@ -7,26 +7,35 @@
 //
 
 #import "CoreExtensionsTests.h"
+#import "CoreExtensionsOperators.h"
 
 @implementation CoreExtensionsTests
+{
+  CLLocationCoordinate2D coordinates;
+  CLLocationCoordinate2D anotherCoordinate;
+}
 
 - (void)setUp
 {
-    [super setUp];
-    
-    // Set-up code here.
+  [super setUp];
+  coordinates.latitude = rand();
+  coordinates.longitude = rand();
+  anotherCoordinate.latitude = rand();
+  anotherCoordinate.longitude = rand();
 }
 
 - (void)tearDown
 {
-    // Tear-down code here.
-    
-    [super tearDown];
+  // Tear-down code here.
+  
+  [super tearDown];
 }
 
-- (void)testExample
+- (void)testEqualCoordinatesOperator
 {
-    STFail(@"Unit tests are not implemented yet in CoreExtensionsTests");
+  STAssertTrue(coordinates == coordinates, @"Test equal coordinates");
+  STAssertFalse(coordinates == anotherCoordinate, @"Test non equal coordinates");
+  STAssertFalse(anotherCoordinate == coordinates, @"Test non equal coordinates (swapped)");
 }
 
 @end
