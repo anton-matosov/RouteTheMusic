@@ -20,7 +20,10 @@
 
 -(void) locationChanged:(RTMCurrentLocation*)currentLocation fromLocation:(CLLocation *)oldLocation
 {
-  [self.route addPoint:currentLocation.location.coordinate];
+  if (self.enabled)
+  {
+    [self.route addPoint:currentLocation.location.coordinate];
+  }
 }
 
 @end

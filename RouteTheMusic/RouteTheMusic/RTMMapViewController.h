@@ -7,18 +7,18 @@
 //
 
 #import <UIKit/UIKit.h>
-#import "RMMapView.h"
+#import <MapKit/MKMapView.h>
+#import "NKMapViewMapKit.h"
 #import "RTMMapMarker.h"
 #import "RTMCurrentLocation.h"
 #import "RTMMapDelegate.h"
 
 @interface RTMMapViewController : UIViewController<UITabBarControllerDelegate, RTMMapDelegate>
 
-@property (weak, nonatomic) IBOutlet RMMapView* mapView;
+@property (weak, nonatomic) IBOutlet NKMapViewMapKit* mapView;
 @property (weak, nonatomic) IBOutlet UISearchBar *searchBar;
 
 @property (strong, nonatomic) IBOutlet RTMCurrentLocation* currentLocation;
-@property (strong, nonatomic) IBOutlet RTMMapMarker* currentLocationMarker;
 @property (weak, nonatomic) IBOutlet UILabel *coordinatesLabel;
 
 @end

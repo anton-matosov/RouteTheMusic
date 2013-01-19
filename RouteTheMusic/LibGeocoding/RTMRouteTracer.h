@@ -15,5 +15,6 @@
 -(void) locationChanged:(RTMCurrentLocation*)currentLocation fromLocation:(CLLocation *)oldLocation;
 
 @property (strong, nonatomic) RTMRoute* route;
+@property (nonatomic) BOOL enabled;
 
 @end

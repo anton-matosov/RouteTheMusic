@@ -13,9 +13,6 @@
 -(void) awakeFromNib
 {
   [super awakeFromNib];
-  
-  self.showsUserLocation = YES;
-  self.userTrackingMode = MKUserTrackingModeFollowWithHeading;
 }
 
 -(void) addAnnotation:(NKAnnotation*)annotation
@@ -25,17 +22,25 @@
 
 -(void) moveAnnotation:(NKAnnotation*)annotation toPosition:(CLLocationCoordinate2D)position
 {
-  
+  //MapKit uses KVO notifications to update the positions
+  //So simple assignment to the annotation should be enough
+  //WARNING - NKAnnotation implementer should have KVO enabled setter implementation.
+  annotation.coordinate = position;
 }
 
 -(void) removeAnnotation:(NKAnnotation*)annotation
 {
-  
+  [super removeAnnotation:annotation];
 }
 
 -(void) setCenterCoordinate:(CLLocationCoordinate2D)coordinate
 {
   [super setCenterCoordinate:coordinate animated:YES];
+}
+
+- (void) setUserTrackingMode:(MKUserTrackingMode)userTrackingMode
+{
+  [super setUserTrackingMode:userTrackingMode animated:YES];
 }
 
 @end

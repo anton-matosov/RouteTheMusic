@@ -7,26 +7,25 @@
 //
 
 #import <Foundation/Foundation.h>
+#import "NKMapView.h"
 #import <CoreLocation/CLLocation.h>
 #import <RMMarker.h>
-#import <RMMapView.h>
 #import "RTMCurrentLocation.h"
 
-@interface RTMMapMarker : NSObject<RTMCurrentLocationNotifications>
+@interface RTMMapMarker : NSObject<RTMCurrentLocationNotifications, NKAnnotationProtocol>
 
 
--(id) initWithMapView:(RMMapView*) mapView
+-(id) initWithMapView:(id<NKMapView>) mapView
          withLocation:(RTMCurrentLocation*) currentLocation
             withImage:(UIImage*) image
       withAnchorPoint:(CGPoint) anchorPoint;
 
--(id) initWithMapView:(RMMapView*) mapView
+-(id) initWithMapView:(id<NKMapView>) mapView
            atPosition:(CLLocationCoordinate2D) position
             withImage:(UIImage*) image
       withAnchorPoint:(CGPoint) anchorPoint;
 
-@property (nonatomic) CLLocationCoordinate2D position;
-@property (strong, nonatomic) RMMarker* marker;
+@property (nonatomic) CLLocationCoordinate2D coordinate;
 @property (nonatomic) BOOL autoFollowOnMap;
 
 -(void) centerMapOnThisMarker;

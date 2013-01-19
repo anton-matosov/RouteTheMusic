@@ -7,7 +7,6 @@
 //
 
 #import "RTMMapViewController.h"
-#import "RMCloudMadeMapSource.h"
 #import "RTMAutoHideController.h"
 #import "RTMConfig.h"
 #import "RTMSearchResultsTableViewController.h"
@@ -71,9 +70,7 @@
 #pragma mark - Other callbacks
 
 - (void)didReceiveMemoryWarning
-{
-  [self.mapView didReceiveMemoryWarning];
-  
+{  
 	// Releases the view if it doesn't have a superview.
   [super didReceiveMemoryWarning];
 }
@@ -93,24 +90,13 @@
   self.searchDisplayController.searchResultsDelegate = self.searchResults;
   self.searchDisplayController.delegate = self.searchResults;
   
-	// init CloudMade tilesourse
-	id cmTilesource = [[RMCloudMadeMapSource alloc] initWithAccessKey:apiKey styleNumber:1];
-	
-	// have to initialize the RMMapContents object explicitly if we want it to use a particular tilesource
-	(void)[[RMMapContents alloc] initWithView:self.mapView tilesource: cmTilesource];
-	
-	[self.mapView.contents setZoom: defaultZoomLevel];
-  
-  self.currentLocationMarker =
-  [[RTMMapMarker alloc] initWithMapView:self.mapView
-                           withLocation:self.currentLocation
-                              withImage:[UIImage imageNamed:@"Current_Location.png"]
-                        withAnchorPoint:CGPointMake(.5, .5)];
-  self.currentLocationMarker.autoFollowOnMap = NO;
-  
   self.routeTracer.route.delegate = self;
   self.currentLocation.delegate = self.routeTracer;
   [self.routeTracer.route showOnMap];
+  self.routeTracer.enabled = YES;
+  
+  self.mapView.showsUserLocation = YES;
+  self.mapView.userTrackingMode = MKUserTrackingModeFollowWithHeading;
 }
 
 -(void)tabBarController:(UITabBarController *)tabBarController
@@ -118,11 +104,11 @@ didSelectViewController:(UIViewController *)viewController
 {
   if (viewController == self)
   {
+    self.mapView.userTrackingMode = MKUserTrackingModeFollowWithHeading;
+    
     [self.currentLocation geodecodeCurrentLocation];
-    [self.currentLocationMarker centerMapOnThisMarker];
   }
 }
-
 
 - (void)viewDidUnload {
   [self setCoordinatesLabel:nil];
@@ -184,9 +170,15 @@ didSelectViewController:(UIViewController *)viewController
   [marker hideFromMap];
 }
 
+- (IBAction)toggleRouteTracing:(UISwitch *)sender
+{
+  self.routeTracer.enabled = sender.isOn;
+}
+
 - (IBAction)clearTheTracedRoute:(UITapGestureRecognizer *)sender
 {
   [self.routeTracer.route clear];
 }
+
 
 @end

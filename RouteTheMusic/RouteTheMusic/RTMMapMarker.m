@@ -11,7 +11,7 @@
 
 @interface RTMMapMarker ()
 
-@property (weak, nonatomic) RMMapView* mapView;
+@property (weak, nonatomic) id<NKMapView> mapView;
 @property (nonatomic) BOOL singleShotUpdate;
 
 @end
@@ -19,7 +19,7 @@
 @implementation RTMMapMarker
 
 
--(id) initWithMapView:(RMMapView*) mapView
+-(id) initWithMapView:(id<NKMapView>) mapView
          withLocation:(RTMCurrentLocation*) currentLocation
             withImage:(UIImage*) image
       withAnchorPoint:(CGPoint) anchorPoint
@@ -33,13 +33,13 @@
   {
     self.singleShotUpdate = YES;
     currentLocation.delegate = self;
-    self.position = currentLocation.location.coordinate;
+    self.coordinate = currentLocation.location.coordinate;
   }
   
   return self;
 }
 
--(id) initWithMapView:(RMMapView*) mapView
+-(id) initWithMapView:(id<NKMapView>) mapView
            atPosition:(CLLocationCoordinate2D) position
             withImage:(UIImage*) image
       withAnchorPoint:(CGPoint) anchorPoint;
@@ -49,27 +49,23 @@
     return self;
   }
   
-  self.position = position;
+  self.coordinate = position;
   self.mapView = mapView;
-  self.marker = [[RMMarker alloc] initWithUIImage:image anchorPoint:anchorPoint];
-  [mapView.contents.markerManager addMarker:self.marker AtLatLong:position];
-  self.marker.data = self;
+  
+  [mapView addAnnotation:self];
   
   return self;
 }
 
 -(void)locationChanged:(RTMCurrentLocation *)currentLocation fromLocation:(CLLocation *)oldLocation
 {
-  self.position = currentLocation.location.coordinate;
+  self.coordinate = currentLocation.location.coordinate;
 }
 
--(void)setPosition:(CLLocationCoordinate2D)position
+-(void)setCoordinate:(CLLocationCoordinate2D)coordinate
 {
-  _position = position;
-  if (self.marker)
-  {
-    [self.mapView.contents.markerManager moveMarker:self.marker AtLatLon:position];
-  }
+  _coordinate = coordinate;
+  [self.mapView moveAnnotation:self toPosition:coordinate];
   
   if (self.autoFollowOnMap || self.singleShotUpdate)
   {
@@ -80,12 +76,12 @@
 
 -(void) centerMapOnThisMarker
 {
-  [self.mapView moveToLatLong:self.position];
+  self.mapView.centerCoordinate =  self.coordinate;
 }
 
 -(void) hideFromMap
 {
-  [self.mapView.contents.markerManager removeMarker:self.marker];
+  [self.mapView removeAnnotation:self];
 }
 
 @end
