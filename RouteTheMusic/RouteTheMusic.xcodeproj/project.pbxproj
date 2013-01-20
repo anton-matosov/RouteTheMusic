@@ -48,6 +48,12 @@
 		22201F65167BEF610059BE4F /* RouteTheMusicTests.m in Sources */ = {isa = PBXBuildFile; fileRef = 22201F64167BEF610059BE4F /* RouteTheMusicTests.m */; };
 		223A156D16AB69E900768794 /* NKUserLocation.m in Sources */ = {isa = PBXBuildFile; fileRef = 223A156C16AB69E900768794 /* NKUserLocation.m */; };
 		223A156E16AB69E900768794 /* NKUserLocation.m in Sources */ = {isa = PBXBuildFile; fileRef = 223A156C16AB69E900768794 /* NKUserLocation.m */; };
+		223A157316AB6C7800768794 /* NKMapKitFactory.m in Sources */ = {isa = PBXBuildFile; fileRef = 223A157216AB6C7800768794 /* NKMapKitFactory.m */; };
+		223A157416AB6C7800768794 /* NKMapKitFactory.m in Sources */ = {isa = PBXBuildFile; fileRef = 223A157216AB6C7800768794 /* NKMapKitFactory.m */; };
+		223A157E16AB6EA700768794 /* NKMapView.m in Sources */ = {isa = PBXBuildFile; fileRef = 223A157D16AB6EA700768794 /* NKMapView.m */; };
+		223A157F16AB6EA700768794 /* NKMapView.m in Sources */ = {isa = PBXBuildFile; fileRef = 223A157D16AB6EA700768794 /* NKMapView.m */; };
+		223A158216AB70B800768794 /* NKFactory.m in Sources */ = {isa = PBXBuildFile; fileRef = 223A158116AB70B800768794 /* NKFactory.m */; };
+		223A158316AB70B800768794 /* NKFactory.m in Sources */ = {isa = PBXBuildFile; fileRef = 223A158116AB70B800768794 /* NKFactory.m */; };
 		22512771169D740A006497FE /* Ball.png in Resources */ = {isa = PBXBuildFile; fileRef = 2251276A169D740A006497FE /* Ball.png */; };
 		22512773169D740A006497FE /* Bubble.png in Resources */ = {isa = PBXBuildFile; fileRef = 2251276C169D740A006497FE /* Bubble.png */; };
 		22512775169D740A006497FE /* Current_Location.png in Resources */ = {isa = PBXBuildFile; fileRef = 2251276E169D740A006497FE /* Current_Location.png */; };
@@ -247,6 +253,12 @@
 		223A156B16AB69E900768794 /* NKUserLocation.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = NKUserLocation.h; sourceTree = "<group>"; };
 		223A156C16AB69E900768794 /* NKUserLocation.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = NKUserLocation.m; sourceTree = "<group>"; };
 		223A156F16AB6AA700768794 /* NKUserLocationProtocol.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = NKUserLocationProtocol.h; sourceTree = "<group>"; };
+		223A157016AB6C6800768794 /* NKFactory.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = NKFactory.h; sourceTree = "<group>"; };
+		223A157116AB6C7800768794 /* NKMapKitFactory.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = NKMapKitFactory.h; sourceTree = "<group>"; };
+		223A157216AB6C7800768794 /* NKMapKitFactory.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = NKMapKitFactory.m; sourceTree = "<group>"; };
+		223A157C16AB6EA700768794 /* NKMapView.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = NKMapView.h; sourceTree = "<group>"; };
+		223A157D16AB6EA700768794 /* NKMapView.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = NKMapView.m; sourceTree = "<group>"; };
+		223A158116AB70B800768794 /* NKFactory.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = NKFactory.m; sourceTree = "<group>"; };
 		2251276A169D740A006497FE /* Ball.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = Ball.png; sourceTree = "<group>"; };
 		2251276C169D740A006497FE /* Bubble.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = Bubble.png; sourceTree = "<group>"; };
 		2251276E169D740A006497FE /* Current_Location.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = Current_Location.png; sourceTree = "<group>"; };
@@ -558,6 +570,17 @@
 			name = "Supporting Files";
 			sourceTree = "<group>";
 		};
+		223A158016AB6EC000768794 /* MapKit */ = {
+			isa = PBXGroup;
+			children = (
+				22948D9816A628CF00AD8229 /* NKMapViewMapKit.h */,
+				22948D9916A628CF00AD8229 /* NKMapViewMapKit.m */,
+				223A157116AB6C7800768794 /* NKMapKitFactory.h */,
+				223A157216AB6C7800768794 /* NKMapKitFactory.m */,
+			);
+			name = MapKit;
+			sourceTree = "<group>";
+		};
 		22512769169D740A006497FE /* Azure */ = {
 			isa = PBXGroup;
 			children = (
@@ -598,10 +621,13 @@
 		22948D7016A5401D00AD8229 /* NavigationKit */ = {
 			isa = PBXGroup;
 			children = (
+				223A158016AB6EC000768794 /* MapKit */,
+				223A157016AB6C6800768794 /* NKFactory.h */,
+				223A158116AB70B800768794 /* NKFactory.m */,
+				223A157C16AB6EA700768794 /* NKMapView.h */,
+				223A157D16AB6EA700768794 /* NKMapView.m */,
 				22948D9616A5405700AD8229 /* NKMapViewProtocol.h */,
 				22948D9716A6261C00AD8229 /* NKAnnotationProtocol.h */,
-				22948D9816A628CF00AD8229 /* NKMapViewMapKit.h */,
-				22948D9916A628CF00AD8229 /* NKMapViewMapKit.m */,
 				223A156F16AB6AA700768794 /* NKUserLocationProtocol.h */,
 				223A156B16AB69E900768794 /* NKUserLocation.h */,
 				223A156C16AB69E900768794 /* NKUserLocation.m */,
@@ -1076,6 +1102,9 @@
 			files = (
 				22948D9A16A628CF00AD8229 /* NKMapViewMapKit.m in Sources */,
 				223A156D16AB69E900768794 /* NKUserLocation.m in Sources */,
+				223A157316AB6C7800768794 /* NKMapKitFactory.m in Sources */,
+				223A157E16AB6EA700768794 /* NKMapView.m in Sources */,
+				223A158216AB70B800768794 /* NKFactory.m in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -1086,6 +1115,9 @@
 				22948D8B16A5401D00AD8229 /* NavigationKitTests.m in Sources */,
 				22948D9B16A628CF00AD8229 /* NKMapViewMapKit.m in Sources */,
 				223A156E16AB69E900768794 /* NKUserLocation.m in Sources */,
+				223A157416AB6C7800768794 /* NKMapKitFactory.m in Sources */,
+				223A157F16AB6EA700768794 /* NKMapView.m in Sources */,
+				223A158316AB70B800768794 /* NKFactory.m in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
