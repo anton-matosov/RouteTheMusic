@@ -10,18 +10,16 @@
 #import "NKMapViewProtocol.h"
 
 typedef enum _NKFactoryType {
-  NKFactoryUnknownType = 0,
-  NKFactoryMapKitType = 1,
-  NKFactoryGoogleMaps = 2
+  NKFactoryMapKitType = 0,
+  NKFactoryGoogleMapsType = 1,
+  
+  NKFactoryTypeMax
 } NKFactoryType;
 
 @protocol NKFactoryProtocol <NSObject>
 
 @required
 - (UIView<NKMapViewProtocol>*) createMapView;
-
-@optional
-
 - (NKFactoryType) type;
 
 @end

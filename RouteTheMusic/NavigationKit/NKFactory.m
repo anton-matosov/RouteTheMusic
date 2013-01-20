@@ -8,6 +8,7 @@
 
 #import "NKFactory.h"
 #import "NKMapKitFactory.h"
+#import "NKGoogleMapsFactory.h"
 
 static id<NKFactoryProtocol> _instance = nil;
 NSString* factoryInstanceKeyName = @"NKFactoryInstanceType";
@@ -17,9 +18,16 @@ NSString* factoryInstanceKeyName = @"NKFactoryInstanceType";
 + (id<NKFactoryProtocol>) instance
 {
   if ( ! _instance) {
-    id instanceClass;// = [[NSUserDefaults standardUserDefaults] valueForKey:factoryInstanceKeyName];
-    if (instanceClass) {
-      _instance = [instanceClass new];
+    NSArray* instanceClasses = [[NSArray alloc] initWithObjects:
+      NKMapKitFactory.class,
+      NKGoogleMapsFactory.class,
+      nil];
+    
+    NSNumber* instanceClassId = [[NSUserDefaults standardUserDefaults] valueForKey:factoryInstanceKeyName];
+    int classId = [instanceClassId integerValue];
+    if (classId < NKFactoryTypeMax)
+    {
+      _instance = [[instanceClasses objectAtIndex:classId] new];
     }
     else
     {
@@ -33,7 +41,7 @@ NSString* factoryInstanceKeyName = @"NKFactoryInstanceType";
 {
   if (_instance != instance)
   {
-    //[[NSUserDefaults standardUserDefaults] setValue:instance.class forKey:factoryInstanceKeyName];
+    [[NSUserDefaults standardUserDefaults] setValue:[NSNumber numberWithInt:[instance type]] forKey:factoryInstanceKeyName];
     _instance = instance;
   }
 }

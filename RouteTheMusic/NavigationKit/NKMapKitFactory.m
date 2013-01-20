@@ -16,4 +16,9 @@
   return [NKMapViewMapKit new];
 }
 
+- (NKFactoryType) type
+{
+  return NKFactoryMapKitType;
+}
+
 @end
