@@ -46,6 +46,8 @@
 		22201F5A167BEF610059BE4F /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 22201F27167BEF610059BE4F /* Foundation.framework */; };
 		22201F62167BEF610059BE4F /* InfoPlist.strings in Resources */ = {isa = PBXBuildFile; fileRef = 22201F60167BEF610059BE4F /* InfoPlist.strings */; };
 		22201F65167BEF610059BE4F /* RouteTheMusicTests.m in Sources */ = {isa = PBXBuildFile; fileRef = 22201F64167BEF610059BE4F /* RouteTheMusicTests.m */; };
+		223A156D16AB69E900768794 /* NKUserLocation.m in Sources */ = {isa = PBXBuildFile; fileRef = 223A156C16AB69E900768794 /* NKUserLocation.m */; };
+		223A156E16AB69E900768794 /* NKUserLocation.m in Sources */ = {isa = PBXBuildFile; fileRef = 223A156C16AB69E900768794 /* NKUserLocation.m */; };
 		22512771169D740A006497FE /* Ball.png in Resources */ = {isa = PBXBuildFile; fileRef = 2251276A169D740A006497FE /* Ball.png */; };
 		22512773169D740A006497FE /* Bubble.png in Resources */ = {isa = PBXBuildFile; fileRef = 2251276C169D740A006497FE /* Bubble.png */; };
 		22512775169D740A006497FE /* Current_Location.png in Resources */ = {isa = PBXBuildFile; fileRef = 2251276E169D740A006497FE /* Current_Location.png */; };
@@ -242,6 +244,9 @@
 		22201F61167BEF610059BE4F /* en */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = en; path = en.lproj/InfoPlist.strings; sourceTree = "<group>"; };
 		22201F63167BEF610059BE4F /* RouteTheMusicTests.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; name = RouteTheMusicTests.h; path = RouteTheMusicTests/RouteTheMusicTests.h; sourceTree = SOURCE_ROOT; };
 		22201F64167BEF610059BE4F /* RouteTheMusicTests.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = RouteTheMusicTests.m; sourceTree = "<group>"; };
+		223A156B16AB69E900768794 /* NKUserLocation.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = NKUserLocation.h; sourceTree = "<group>"; };
+		223A156C16AB69E900768794 /* NKUserLocation.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = NKUserLocation.m; sourceTree = "<group>"; };
+		223A156F16AB6AA700768794 /* NKUserLocationProtocol.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = NKUserLocationProtocol.h; sourceTree = "<group>"; };
 		2251276A169D740A006497FE /* Ball.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = Ball.png; sourceTree = "<group>"; };
 		2251276C169D740A006497FE /* Bubble.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = Bubble.png; sourceTree = "<group>"; };
 		2251276E169D740A006497FE /* Current_Location.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = Current_Location.png; sourceTree = "<group>"; };
@@ -597,6 +602,9 @@
 				22948D9716A6261C00AD8229 /* NKAnnotationProtocol.h */,
 				22948D9816A628CF00AD8229 /* NKMapViewMapKit.h */,
 				22948D9916A628CF00AD8229 /* NKMapViewMapKit.m */,
+				223A156F16AB6AA700768794 /* NKUserLocationProtocol.h */,
+				223A156B16AB69E900768794 /* NKUserLocation.h */,
+				223A156C16AB69E900768794 /* NKUserLocation.m */,
 				22948D7116A5401D00AD8229 /* Supporting Files */,
 			);
 			path = NavigationKit;
@@ -1067,6 +1075,7 @@
 			buildActionMask = 2147483647;
 			files = (
 				22948D9A16A628CF00AD8229 /* NKMapViewMapKit.m in Sources */,
+				223A156D16AB69E900768794 /* NKUserLocation.m in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -1076,6 +1085,7 @@
 			files = (
 				22948D8B16A5401D00AD8229 /* NavigationKitTests.m in Sources */,
 				22948D9B16A628CF00AD8229 /* NKMapViewMapKit.m in Sources */,
+				223A156E16AB69E900768794 /* NKUserLocation.m in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
