@@ -7,7 +7,7 @@
 //
 
 #import <MapKit/MapKit.h>
-#import "NKMapView.h"
+#import "NKMapViewProtocol.h"
 
 @interface NKMapViewMapKit : MKMapView<NKMapViewProtocol>
 

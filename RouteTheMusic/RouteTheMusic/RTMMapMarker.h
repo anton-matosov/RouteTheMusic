@@ -7,7 +7,7 @@
 //
 
 #import <Foundation/Foundation.h>
-#import "NKMapView.h"
+#import "NKMapViewProtocol.h"
 #import <CoreLocation/CLLocation.h>
 #import <RMMarker.h>
 #import "RTMCurrentLocation.h"
