@@ -99,14 +99,16 @@
   self.mapView.userTrackingMode = MKUserTrackingModeFollow;
 }
 
--(void)tabBarController:(UITabBarController *)tabBarController
-didSelectViewController:(UIViewController *)viewController
+-(void)tabBarController:(UITabBarController *)tabBarController didSelectViewController:(UIViewController *)viewController
 {
-  if (viewController == self)
+  static id lastViewController;
+  if (viewController == self
+      && lastViewController == self)
   {
     self.mapView.userTrackingMode = MKUserTrackingModeFollow;
     [self.currentLocation geodecodeCurrentLocation];
   }
+  lastViewController = viewController;
 }
 
 - (void)viewDidUnload {
