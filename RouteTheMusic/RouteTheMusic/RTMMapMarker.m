@@ -11,7 +11,7 @@
 
 @interface RTMMapMarker ()
 
-@property (weak, nonatomic) id<NKMapView> mapView;
+@property (weak, nonatomic) id<NKMapViewProtocol> mapView;
 @property (nonatomic) BOOL singleShotUpdate;
 
 @end
@@ -19,7 +19,7 @@
 @implementation RTMMapMarker
 
 
--(id) initWithMapView:(id<NKMapView>) mapView
+-(id) initWithMapView:(id<NKMapViewProtocol>) mapView
          withLocation:(RTMCurrentLocation*) currentLocation
             withImage:(UIImage*) image
       withAnchorPoint:(CGPoint) anchorPoint
@@ -39,7 +39,7 @@
   return self;
 }
 
--(id) initWithMapView:(id<NKMapView>) mapView
+-(id) initWithMapView:(id<NKMapViewProtocol>) mapView
            atPosition:(CLLocationCoordinate2D) position
             withImage:(UIImage*) image
       withAnchorPoint:(CGPoint) anchorPoint;

@@ -12,7 +12,7 @@
 #import <MapKit/MKUserLocation.h>
 #import <MapKit/MKMapView.h> //for MKUserTrackingMode
 
-@protocol NKMapView <NSObject>
+@protocol NKMapViewProtocol <NSObject>
 
 @required
 // Annotations are models used to annotate coordinates on the map.

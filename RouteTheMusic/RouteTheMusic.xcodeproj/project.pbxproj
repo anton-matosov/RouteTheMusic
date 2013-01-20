@@ -273,7 +273,7 @@
 		22948D8716A5401D00AD8229 /* en */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = en; path = en.lproj/InfoPlist.strings; sourceTree = "<group>"; };
 		22948D8916A5401D00AD8229 /* NavigationKitTests.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = NavigationKitTests.h; sourceTree = "<group>"; };
 		22948D8A16A5401D00AD8229 /* NavigationKitTests.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = NavigationKitTests.m; sourceTree = "<group>"; };
-		22948D9616A5405700AD8229 /* NKMapView.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = NKMapView.h; sourceTree = "<group>"; };
+		22948D9616A5405700AD8229 /* NKMapViewProtocol.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = NKMapViewProtocol.h; sourceTree = "<group>"; };
 		22948D9716A6261C00AD8229 /* NKAnnotationProtocol.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = NKAnnotationProtocol.h; sourceTree = "<group>"; };
 		22948D9816A628CF00AD8229 /* NKMapViewMapKit.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = NKMapViewMapKit.h; sourceTree = "<group>"; };
 		22948D9916A628CF00AD8229 /* NKMapViewMapKit.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = NKMapViewMapKit.m; sourceTree = "<group>"; };
@@ -593,7 +593,7 @@
 		22948D7016A5401D00AD8229 /* NavigationKit */ = {
 			isa = PBXGroup;
 			children = (
-				22948D9616A5405700AD8229 /* NKMapView.h */,
+				22948D9616A5405700AD8229 /* NKMapViewProtocol.h */,
 				22948D9716A6261C00AD8229 /* NKAnnotationProtocol.h */,
 				22948D9816A628CF00AD8229 /* NKMapViewMapKit.h */,
 				22948D9916A628CF00AD8229 /* NKMapViewMapKit.m */,

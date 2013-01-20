@@ -15,12 +15,12 @@
 @interface RTMMapMarker : NSObject<RTMCurrentLocationNotifications, NKAnnotationProtocol>
 
 
--(id) initWithMapView:(id<NKMapView>) mapView
+-(id) initWithMapView:(id<NKMapViewProtocol>) mapView
          withLocation:(RTMCurrentLocation*) currentLocation
             withImage:(UIImage*) image
       withAnchorPoint:(CGPoint) anchorPoint;
 
--(id) initWithMapView:(id<NKMapView>) mapView
+-(id) initWithMapView:(id<NKMapViewProtocol>) mapView
            atPosition:(CLLocationCoordinate2D) position
             withImage:(UIImage*) image
       withAnchorPoint:(CGPoint) anchorPoint;
