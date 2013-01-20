@@ -54,6 +54,8 @@
 		223A157F16AB6EA700768794 /* NKMapView.m in Sources */ = {isa = PBXBuildFile; fileRef = 223A157D16AB6EA700768794 /* NKMapView.m */; };
 		223A158216AB70B800768794 /* NKFactory.m in Sources */ = {isa = PBXBuildFile; fileRef = 223A158116AB70B800768794 /* NKFactory.m */; };
 		223A158316AB70B800768794 /* NKFactory.m in Sources */ = {isa = PBXBuildFile; fileRef = 223A158116AB70B800768794 /* NKFactory.m */; };
+		223A158616AB953C00768794 /* NKGoogleMapsFactory.m in Sources */ = {isa = PBXBuildFile; fileRef = 223A158516AB953B00768794 /* NKGoogleMapsFactory.m */; };
+		223A158716AB953C00768794 /* NKGoogleMapsFactory.m in Sources */ = {isa = PBXBuildFile; fileRef = 223A158516AB953B00768794 /* NKGoogleMapsFactory.m */; };
 		22512771169D740A006497FE /* Ball.png in Resources */ = {isa = PBXBuildFile; fileRef = 2251276A169D740A006497FE /* Ball.png */; };
 		22512773169D740A006497FE /* Bubble.png in Resources */ = {isa = PBXBuildFile; fileRef = 2251276C169D740A006497FE /* Bubble.png */; };
 		22512775169D740A006497FE /* Current_Location.png in Resources */ = {isa = PBXBuildFile; fileRef = 2251276E169D740A006497FE /* Current_Location.png */; };
@@ -259,6 +261,8 @@
 		223A157C16AB6EA700768794 /* NKMapView.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = NKMapView.h; sourceTree = "<group>"; };
 		223A157D16AB6EA700768794 /* NKMapView.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = NKMapView.m; sourceTree = "<group>"; };
 		223A158116AB70B800768794 /* NKFactory.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = NKFactory.m; sourceTree = "<group>"; };
+		223A158416AB953B00768794 /* NKGoogleMapsFactory.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = NKGoogleMapsFactory.h; sourceTree = "<group>"; };
+		223A158516AB953B00768794 /* NKGoogleMapsFactory.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = NKGoogleMapsFactory.m; sourceTree = "<group>"; };
 		2251276A169D740A006497FE /* Ball.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = Ball.png; sourceTree = "<group>"; };
 		2251276C169D740A006497FE /* Bubble.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = Bubble.png; sourceTree = "<group>"; };
 		2251276E169D740A006497FE /* Current_Location.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = Current_Location.png; sourceTree = "<group>"; };
@@ -577,6 +581,8 @@
 				22948D9916A628CF00AD8229 /* NKMapViewMapKit.m */,
 				223A157116AB6C7800768794 /* NKMapKitFactory.h */,
 				223A157216AB6C7800768794 /* NKMapKitFactory.m */,
+				223A158416AB953B00768794 /* NKGoogleMapsFactory.h */,
+				223A158516AB953B00768794 /* NKGoogleMapsFactory.m */,
 			);
 			name = MapKit;
 			sourceTree = "<group>";
@@ -1105,6 +1111,7 @@
 				223A157316AB6C7800768794 /* NKMapKitFactory.m in Sources */,
 				223A157E16AB6EA700768794 /* NKMapView.m in Sources */,
 				223A158216AB70B800768794 /* NKFactory.m in Sources */,
+				223A158616AB953C00768794 /* NKGoogleMapsFactory.m in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -1118,6 +1125,7 @@
 				223A157416AB6C7800768794 /* NKMapKitFactory.m in Sources */,
 				223A157F16AB6EA700768794 /* NKMapView.m in Sources */,
 				223A158316AB70B800768794 /* NKFactory.m in Sources */,
+				223A158716AB953C00768794 /* NKGoogleMapsFactory.m in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
