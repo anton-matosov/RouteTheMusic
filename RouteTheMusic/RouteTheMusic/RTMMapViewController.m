@@ -96,7 +96,7 @@
   self.routeTracer.enabled = YES;
   
   self.mapView.showsUserLocation = YES;
-  self.mapView.userTrackingMode = MKUserTrackingModeFollowWithHeading;
+  self.mapView.userTrackingMode = MKUserTrackingModeFollow;
 }
 
 -(void)tabBarController:(UITabBarController *)tabBarController
@@ -104,8 +104,7 @@ didSelectViewController:(UIViewController *)viewController
 {
   if (viewController == self)
   {
-    self.mapView.userTrackingMode = MKUserTrackingModeFollowWithHeading;
-    
+    self.mapView.userTrackingMode = MKUserTrackingModeFollow;
     [self.currentLocation geodecodeCurrentLocation];
   }
 }
