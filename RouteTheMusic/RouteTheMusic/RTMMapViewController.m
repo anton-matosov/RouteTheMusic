@@ -150,17 +150,17 @@
   self.debugPanelText.text = locationText;
 }
 
--(void) showLocationOnMap:(CLLocationCoordinate2D)location withName:(NSString*)name
+-(RTMMapMarker*) showLocationOnMap:(CLLocationCoordinate2D)location withName:(NSString*)name
 {
-  RTMMapMarker* foundLocation =
+  RTMMapMarker* annotation =
   [[RTMMapMarker alloc] initWithMapView:self.mapView
                              atPosition:location
                               withImage:[UIImage imageNamed:@"Bubble"]
                         withAnchorPoint:CGPointMake(.5, 1.)];
   
-  [foundLocation centerMapOnThisMarker];
+  annotation.title = name;
   
-  [self.searchDisplayController setActive:NO animated:YES];
+  return annotation;
 }
 
 -(id) showRouteMarkerAtLocation:(CLLocationCoordinate2D) coordinate

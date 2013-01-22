@@ -24,6 +24,11 @@
 - (void) removeAnnotations:(NSArray*)annotations;
 
 
+- (CGPoint)convertCoordinate:(CLLocationCoordinate2D)coordinate toPointToView:(UIView *)view;
+- (CLLocationCoordinate2D)convertPoint:(CGPoint)point toCoordinateFromView:(UIView *)view;
+- (CGRect)convertRegion:(MKCoordinateRegion)region toRectToView:(UIView *)view;
+- (MKCoordinateRegion)convertRect:(CGRect)rect toRegionFromView:(UIView *)view;
+
 // Set to YES to add the user location annotation to the map and start updating its location
 @property (nonatomic) BOOL showsUserLocation;
 

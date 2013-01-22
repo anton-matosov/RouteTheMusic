@@ -8,12 +8,14 @@
 
 #import <Foundation/Foundation.h>
 
+@class RTMMapMarker;
+
 @protocol RTMMapDelegate <NSObject>
 
 @required
 
 #pragma mark - Named Locations markers
--(void) showLocationOnMap:(CLLocationCoordinate2D)location withName:(NSString*)name;
+-(RTMMapMarker*) showLocationOnMap:(CLLocationCoordinate2D)location withName:(NSString*)name;
 
 #pragma mark - Route markers
 -(id) showRouteMarkerAtLocation:(CLLocationCoordinate2D) coordinate;
