@@ -111,11 +111,6 @@
   lastViewController = viewController;
 }
 
-- (void)viewDidUnload {
-  [self setCoordinatesLabel:nil];
-  [super viewDidUnload];
-}
-
 -(void)locationChanged:(RTMCurrentLocation *)currentLocation
           fromLocation:(CLLocation *)oldLocation
 {
@@ -137,9 +132,11 @@
 -(void) updateLocationLabel:(RTMCurrentLocation*)currentLocation
 {
   CMSearchParameters* geoposition = currentLocation.geoposition;
-  self.coordinatesLabel.text = [NSString stringWithFormat:@"Lat: %.5f\nLong: %.5f\n%@ %@ %@ %@ %@", currentLocation.location.coordinate.latitude, currentLocation.location.coordinate.longitude,
+  NSString* locationText = [NSString stringWithFormat:@" Latitude: %.5f\n Longitude: %.5f\n%@ %@ %@ %@ %@", currentLocation.location.coordinate.latitude, currentLocation.location.coordinate.longitude,
                                 STR(geoposition.house), STR(geoposition.street), STR(geoposition.postcode),
                                 STR(geoposition.city), STR(geoposition.county)];
+  
+  self.debugPanelText.text = locationText;
 }
 
 -(void) showLocationOnMap:(CLLocationCoordinate2D)location withName:(NSString*)name

@@ -19,6 +19,6 @@
 @property (weak, nonatomic) IBOutlet UISearchBar *searchBar;
 
 @property (strong, nonatomic) IBOutlet RTMCurrentLocation* currentLocation;
-@property (weak, nonatomic) IBOutlet UILabel *coordinatesLabel;
+@property (weak, nonatomic) IBOutlet UITextView *debugPanelText;
 
 @end
