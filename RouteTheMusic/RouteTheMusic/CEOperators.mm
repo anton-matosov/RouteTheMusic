@@ -5,7 +5,7 @@
 //  Copyright (c) 2013 Anton Matosov. All rights reserved.
 //
 
-#include "CoreExtensionsOperators.h"
+#include "CEOperators.h"
 #include <math.h>
 
 #define FLOAT_EQUAL(__lhs, __rhs, epsilon) (fabs((__lhs) - (__rhs)) < epsilon)
