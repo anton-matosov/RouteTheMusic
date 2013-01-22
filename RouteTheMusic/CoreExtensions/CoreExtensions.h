@@ -7,7 +7,11 @@
 //
 
 #import <Foundation/Foundation.h>
+#import "CEStandardPaths.h"
+
 
 @interface CoreExtensions : NSObject
+
++ (NSString*) date:(NSDate*)date withFormat:(NSString*)format;
 
 @end
