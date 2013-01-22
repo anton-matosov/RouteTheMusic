@@ -27,6 +27,7 @@
 
 @property (nonatomic) CLLocationCoordinate2D coordinate;
 @property (nonatomic) BOOL autoFollowOnMap;
+@property (copy, nonatomic) NSString* title;
 
 -(void) centerMapOnThisMarker;
 -(void) hideFromMap;

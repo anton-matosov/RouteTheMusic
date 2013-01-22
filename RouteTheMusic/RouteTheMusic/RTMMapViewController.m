@@ -189,5 +189,18 @@
   [self.routeTracer.route clear];
 }
 
+#pragma mark - Gestures
+
+- (IBAction)handleLongPress:(UIGestureRecognizer *)gestureRecognizer
+{
+  if (gestureRecognizer.state != UIGestureRecognizerStateBegan)
+    return;
+  
+  CGPoint touchPoint = [gestureRecognizer locationInView:self.mapView];
+  CLLocationCoordinate2D touchMapCoordinate =
+  [self.mapView convertPoint:touchPoint toCoordinateFromView:self.mapView];
+  
+  [self showLocationOnMap:touchMapCoordinate withName:@"Dropped Pin"];
+}
 
 @end
