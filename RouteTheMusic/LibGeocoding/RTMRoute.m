@@ -41,7 +41,10 @@
 
 -(void) clear
 {
-  [self saveToFile];
+  if ([self.routePoints count])
+  {
+    [self saveToFile];
+  }
   [self hideFromMap];
   [self.routePoints removeAllObjects];
 }
