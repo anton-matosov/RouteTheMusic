@@ -267,6 +267,8 @@
 		223A158516AB953B00768794 /* NKGoogleMapsFactory.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = NKGoogleMapsFactory.m; sourceTree = "<group>"; };
 		223A158F16AE075D00768794 /* CEStandardPaths.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = CEStandardPaths.h; sourceTree = "<group>"; };
 		223A159016AE075D00768794 /* CEStandardPaths.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = CEStandardPaths.m; sourceTree = "<group>"; };
+		223A159D16AE20E600768794 /* search@2x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; name = "search@2x.png"; path = "RouteTheMusic/Images/search@2x.png"; sourceTree = "<group>"; };
+		223A159E16AE20E600768794 /* search.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; name = search.png; path = RouteTheMusic/Images/search.png; sourceTree = "<group>"; };
 		2251276A169D740A006497FE /* Ball.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = Ball.png; sourceTree = "<group>"; };
 		2251276C169D740A006497FE /* Bubble.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = Bubble.png; sourceTree = "<group>"; };
 		2251276E169D740A006497FE /* Current_Location.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = Current_Location.png; sourceTree = "<group>"; };
@@ -617,6 +619,8 @@
 		2275988C167BFBB100748EC1 /* Images */ = {
 			isa = PBXGroup;
 			children = (
+				223A159D16AE20E600768794 /* search@2x.png */,
+				223A159E16AE20E600768794 /* search.png */,
 				2203FEA21681395F000B82EE /* AppIcon */,
 				2203FE86167FCD04000B82EE /* maps.png */,
 				2203FE8C167FCD5B000B82EE /* maps2.png */,
@@ -975,6 +979,8 @@
 				2251277C169D770A006497FE /* Ball@2x.png in Resources */,
 				2251277D169D770A006497FE /* Bubble@2x.png in Resources */,
 				2251277E169D770A006497FE /* Flag@2x.png in Resources */,
+				223A159F16AE20E600768794 /* search@2x.png in Resources */,
+				223A15A016AE20E600768794 /* search.png in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
