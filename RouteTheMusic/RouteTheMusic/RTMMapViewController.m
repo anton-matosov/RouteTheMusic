@@ -75,6 +75,11 @@
   [super didReceiveMemoryWarning];
 }
 
+- (void)applicationDidEnterBackground:(UIApplication *)application
+{
+  [self.routeTracer.route saveToFile];
+}
+
 #pragma mark - View Load/Unload
 
 -(void)viewDidLoad
@@ -97,6 +102,12 @@
   
   self.mapView.showsUserLocation = YES;
   self.mapView.userTrackingMode = MKUserTrackingModeFollow;
+  
+  [[NSNotificationCenter defaultCenter]
+   addObserver:self
+   selector:@selector(applicationDidEnterBackground:)
+   name:UIApplicationDidEnterBackgroundNotification
+   object:nil];
 }
 
 -(void)tabBarController:(UITabBarController *)tabBarController didSelectViewController:(UIViewController *)viewController
