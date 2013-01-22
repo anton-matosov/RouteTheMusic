@@ -83,7 +83,14 @@
   NSURL* routeFileUrl = [[CEStandardPaths documents] URLByAppendingPathComponent:currentRoute];
 
   BOOL result = [NSKeyedArchiver archiveRootObject:self.routePoints toFile:routeFileUrl.path];
-  NSLog(@"Saving to file: %@. result: %i", routeFileUrl, result);
+  if (result)
+  {
+    NSLog(@"Route saved as: \"%@\"", currentRoute);
+  }
+  else
+  {
+    NSLog(@"Route saving failed.");
+  }
 }
 
 
