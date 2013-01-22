@@ -22,5 +22,6 @@
 -(void) showOnMap;
 -(void) hideFromMap;
 
+- (void)saveToFile;
 
 @end

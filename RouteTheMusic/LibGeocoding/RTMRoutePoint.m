@@ -10,12 +10,35 @@
 
 @implementation RTMRoutePoint
 
+NSString* coordinateLatitudeKey = @"latitude";
+NSString* coordinateLongitudeKey = @"longitude";
+
 +(RTMRoutePoint*) withCoordinate:(CLLocationCoordinate2D) coordinate
 {
   RTMRoutePoint* point = [RTMRoutePoint new];
   point.coordinate = coordinate;
   
   return point;
+}
+
+#pragma mark - NSCoding Protocol
+
+- (void)encodeWithCoder:(NSCoder *)encoder;
+{
+  [encoder encodeDouble:self.coordinate.latitude forKey:coordinateLatitudeKey];
+  [encoder encodeDouble:self.coordinate.longitude forKey:coordinateLongitudeKey];
+}
+
+- (id)initWithCoder:(NSCoder *)decoder
+{
+  if ( ![super init] )
+  {
+    return nil;
+  }
+  
+  self.coordinate = CLLocationCoordinate2DMake([decoder decodeDoubleForKey:coordinateLatitudeKey], [decoder decodeDoubleForKey:coordinateLongitudeKey]);
+  
+  return self;
 }
 
 @end

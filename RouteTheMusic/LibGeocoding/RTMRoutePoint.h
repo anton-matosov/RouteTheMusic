@@ -10,6 +10,7 @@
 #import <CoreLocation/CLLocation.h>
 
 @interface RTMRoutePoint : NSObject
+
 @property (nonatomic) CLLocationCoordinate2D coordinate;
 @property (strong, nonatomic) id marker;
 

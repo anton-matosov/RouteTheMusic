@@ -7,6 +7,7 @@
 //
 
 #import "RTMRoute.h"
+#import "CoreExtensions.h"
 #import "RTMRoutePoint.h"
 
 @interface RTMRoute()
@@ -40,6 +41,7 @@
 
 -(void) clear
 {
+  [self saveToFile];
   [self hideFromMap];
   [self.routePoints removeAllObjects];
 }
@@ -70,5 +72,19 @@
   
   self.isVisible = NO;
 }
+
+#pragma mark - Serialization
+
+- (void)saveToFile
+{
+  NSString* date = [CoreExtensions date:[NSDate date] withFormat:@"dd_MM_yyyy hh_mm_ss"];
+  NSString* currentRoute = [NSString stringWithFormat:@"route [%@].xml", date];
+  
+  NSURL* routeFileUrl = [[CEStandardPaths documents] URLByAppendingPathComponent:currentRoute];
+
+  BOOL result = [NSKeyedArchiver archiveRootObject:self.routePoints toFile:routeFileUrl.path];
+  NSLog(@"Saving to file: %@. result: %i", routeFileUrl, result);
+}
+
 
 @end
