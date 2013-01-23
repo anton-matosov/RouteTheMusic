@@ -18,6 +18,8 @@
 @property (strong, nonatomic) RTMSearchResultsTableViewController* searchResults;
 @property (strong, nonatomic) RTMRouteTracer* routeTracer;
 
+@property (strong, nonatomic) NSMutableArray* droppedPins;
+
 @end
 
 @implementation RTMMapViewController
@@ -65,6 +67,15 @@
   }
   
   return _routeTracer;
+}
+
+-(NSMutableArray*) droppedPins
+{
+  if (!_droppedPins) {
+    _droppedPins = [NSMutableArray new];
+  }
+  
+  return _droppedPins;
 }
 
 #pragma mark - Other callbacks
@@ -187,6 +198,9 @@
 - (IBAction)clearTheTracedRoute:(UITapGestureRecognizer *)sender
 {
   [self.routeTracer clear];
+
+  [self.mapView removeAnnotations:self.droppedPins];
+  [self.droppedPins removeAllObjects];
 }
 
 #pragma mark - Gestures
@@ -200,7 +214,8 @@
   CLLocationCoordinate2D touchMapCoordinate =
   [self.mapView convertPoint:touchPoint toCoordinateFromView:self.mapView];
   
-  [self showLocationOnMap:touchMapCoordinate withName:@"Dropped Pin"];
+  id pin = [self showLocationOnMap:touchMapCoordinate withName:@"Dropped Pin"];
+  [self.droppedPins addObject:pin];
 }
 
 @end
