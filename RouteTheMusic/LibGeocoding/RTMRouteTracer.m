@@ -26,4 +26,9 @@
   }
 }
 
+- (void)clear
+{
+  [self.route clear];
+}
+
 @end

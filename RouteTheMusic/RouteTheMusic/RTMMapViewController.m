@@ -186,7 +186,7 @@
 
 - (IBAction)clearTheTracedRoute:(UITapGestureRecognizer *)sender
 {
-  [self.routeTracer.route clear];
+  [self.routeTracer clear];
 }
 
 #pragma mark - Gestures

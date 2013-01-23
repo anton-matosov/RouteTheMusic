@@ -17,4 +17,6 @@
 @property (strong, nonatomic) RTMRoute* route;
 @property (nonatomic) BOOL enabled;
 
+- (void)clear;
+
 @end
