@@ -24,8 +24,6 @@ enum DisplayMode {displayHistory, displaySearchResults};
 @property (strong, nonatomic) NSArray* searchResult;
 @property (strong, nonatomic) CMGeocoder* geocoder;
 
-@property (weak, nonatomic) UITableView* resultsTableView;
-
 @end
 
 @implementation RTMSearchResultsTableViewController
@@ -79,6 +77,15 @@ static NSString *searchResultCellId = @"SearchResultCell";
   return _searchResult;
 }
 
+-(RTMCurrentLocation*) currentLocation
+{
+  if ( ! _currentLocation)
+  {
+    _currentLocation = [RTMCurrentLocation new];
+  }
+  
+  return _currentLocation;
+}
 
 -(CMGeocoder*) geocoder
 {
@@ -108,14 +115,6 @@ static NSString *searchResultCellId = @"SearchResultCell";
   }
   
   return _searchHistory;
-}
-
--(void) setResultsTableView:(UITableView*)newValue
-{
-  if (!_resultsTableView)
-  {
-    _resultsTableView = newValue;
-  }
 }
 
 #pragma mark - Display controller delegate (filtering)
@@ -152,12 +151,19 @@ static NSString *searchResultCellId = @"SearchResultCell";
   //http://developers.cloudmade.com/projects/show/geocoding-http-api
   //Allows you to find any address present in CloudMade’s databases. Address coverage varies by region and all address search services are rated “Alpha” services.
   
-  //[self.geocoder findObjectsWithName:searchBar.text type:@"address" aroundPoint:self.currentLocation.location.coordinate];
+  //[self.geocoder findObjectsWithName:searchBar.text type:@"address" aroundPoint:self.currentLocation.location.coordinate];// - doen't work
   
   [self.geocoder findWithQuery:searchBar.text];
-  //[self.geocoder findWithGeosearchParamaters:[self decodeAddress:searchBar.text] ];
+  //[self.geocoder findObjects:searchBar.text aroundCoordinate:self.currentLocation.location.coordinate];// - doen't work
+  //[self.geocoder findWithGeosearchParamaters:[self decodeAddress:searchBar.text] ];// - doen't work
   
   [self.searchHistory addEntryToHistory:searchBar.text];
+}
+
+- (void)searchBarCancelButtonClicked:(UISearchBar *) searchBar
+{
+  self.displayMode = displayHistory;
+  [self.tableView reloadData];
 }
 
 -(CMSearchParameters*) decodeAddress:(NSString*)fullAddress
@@ -173,7 +179,7 @@ static NSString *searchResultCellId = @"SearchResultCell";
  
   self.searchResult = locations;
   self.displayMode = displaySearchResults;
-  [self.resultsTableView reloadData];
+  [self.searchDisplayController.searchResultsTableView reloadData];
   
   [UIApplication sharedApplication].networkActivityIndicatorVisible = NO;
 }
@@ -189,13 +195,11 @@ static NSString *searchResultCellId = @"SearchResultCell";
 
 - (NSInteger)numberOfSectionsInTableView:(UITableView *)tableView
 {
-  self.resultsTableView = tableView;
   return 1;
 }
 
 - (NSInteger)tableView:(UITableView *)tableView numberOfRowsInSection:(NSInteger)section
 {
-  self.resultsTableView = tableView;
   if (self.displayMode == displayHistory) {
     return [self.searchHistory tableView:tableView numberOfRowsInSection:section];
   }
@@ -204,8 +208,6 @@ static NSString *searchResultCellId = @"SearchResultCell";
 
 - (UITableViewCell *)tableView:(UITableView *)tableView cellForRowAtIndexPath:(NSIndexPath *)indexPath
 {
-  self.resultsTableView = tableView;
-  
   if (self.displayMode == displayHistory) {
     return [self.searchHistory tableView:tableView cellForRowAtIndexPath:indexPath];
   }

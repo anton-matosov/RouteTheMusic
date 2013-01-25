@@ -48,18 +48,6 @@
   return _autoHideController;
 }
 
--(RTMSearchResultsTableViewController*) searchResults
-{
-  if (!_searchResults)
-  {
-    _searchResults = [self.storyboard instantiateViewControllerWithIdentifier:@"SearchResultsViewController"];
-    _searchResults.currentLocation = self.currentLocation;
-    _searchResults.delegate = self;
-  }
-  
-  return _searchResults;
-}
-
 -(RTMRouteTracer*) routeTracer
 {
   if (!_routeTracer) {
@@ -99,12 +87,6 @@
   (void)self.currentLocation; //initialize ASAP to get current location
   self.autoHideController.animatedView = self.searchBar;
   self.tabBarController.delegate = self;
-
-  self.searchResults.searchBar = self.searchBar;
-  self.searchBar.delegate =  self.searchResults;
-  self.searchDisplayController.searchResultsDataSource = self.searchResults;
-  self.searchDisplayController.searchResultsDelegate = self.searchResults;
-  self.searchDisplayController.delegate = self.searchResults;
   
   self.routeTracer.route.delegate = self;
   self.currentLocation.delegate = self.routeTracer;

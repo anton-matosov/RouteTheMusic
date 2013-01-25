@@ -13,8 +13,8 @@
 
 @interface RTMSearchResultsTableViewController : UITableViewController<UISearchDisplayDelegate, UISearchBarDelegate>
 
-@property (weak, nonatomic) UISearchBar* searchBar;
-@property (weak, nonatomic) RTMCurrentLocation* currentLocation;
+@property (weak, nonatomic) IBOutlet UISearchBar* searchBar;
+@property (strong, nonatomic) RTMCurrentLocation* currentLocation;
 
 typedef NSObject<RTMMapDelegate> MapDelegate;
 @property (weak, nonatomic) MapDelegate* delegate;
