@@ -6,11 +6,11 @@
 //  Copyright (c) 2012 Anton Matosov. All rights reserved.
 //
 
-#import "RTMGeocodingSearchHistory.h"
+#import "CETableVIewSearchHistoryDataSource.h"
 #import <UIKit/UITableViewCell.h>
 #import <UIKit/UILabel.h>
 
-@interface RTMGeocodingSearchHistory ()
+@interface CETableVIewSearchHistoryDataSource ()
 
 @property (strong, nonatomic) NSArray* displayItems;
 @property (strong, nonatomic) NSMutableArray* historyItems;
@@ -19,7 +19,7 @@
 
 @end
 
-@implementation RTMGeocodingSearchHistory
+@implementation CETableVIewSearchHistoryDataSource
 
 -(NSArray*) displayItems
 {
@@ -51,7 +51,7 @@
   return _filteredHistoryItems;
 }
 
--(NSString*) objectAtIndex:(NSInteger) index
+-(NSString*) historyEntryAtIndex:(NSInteger) index
 {
   return [self.displayItems objectAtIndex:index];
 }

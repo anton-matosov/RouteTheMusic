@@ -9,7 +9,7 @@
 #import "RTMSearchResultsTableViewController.h"
 #import "RTMConfig.h"
 #import "CMLocation.h"
-#import "RTMGeocodingSearchHistory.h"
+#import "CETableVIewSearchHistoryDataSource.h"
 #import <CoreLocation/CLPlacemark.h>
 #import <AddressBookUI/AddressBookUI.h>
 #import "CMGeocoder.h"
@@ -20,7 +20,7 @@
 enum DisplayMode {displayHistory, displaySearchResults};
 
 @property (nonatomic) enum DisplayMode displayMode;
-@property (strong, nonatomic) RTMGeocodingSearchHistory* searchHistory;
+@property (strong, nonatomic) CETableVIewSearchHistoryDataSource* searchHistory;
 @property (strong, nonatomic) NSArray* searchResult;
 @property (strong, nonatomic) CMGeocoder* geocoder;
 
@@ -107,11 +107,11 @@ static NSString *searchResultCellId = @"SearchResultCell";
   return _geocoder;
 }
 
--(RTMGeocodingSearchHistory*) searchHistory
+-(CETableVIewSearchHistoryDataSource*) searchHistory
 {
   if (!_searchHistory)
   {
-    _searchHistory = [RTMGeocodingSearchHistory new];
+    _searchHistory = [CETableVIewSearchHistoryDataSource new];
   }
   
   return _searchHistory;
@@ -287,7 +287,7 @@ static NSString *searchResultCellId = @"SearchResultCell";
 - (void)tableView:(UITableView *)tableView didSelectRowAtIndexPath:(NSIndexPath *)indexPath
 {
   if (self.displayMode == displayHistory) {
-    self.searchBar.text = [self.searchHistory objectAtIndex:indexPath.row];
+    self.searchBar.text = [self.searchHistory historyEntryAtIndex:indexPath.row];
     return;
   }
   

@@ -10,9 +10,9 @@
 #import <UIKit/UITableView.h>
 
 
-@interface RTMGeocodingSearchHistory : NSObject<UITableViewDataSource>
+@interface CETableVIewSearchHistoryDataSource : NSObject<UITableViewDataSource>
 
--(NSString*) objectAtIndex:(NSInteger) index;
+-(NSString*) historyEntryAtIndex:(NSInteger) index;
 -(void) addEntryToHistory:(NSString*) historyEntry;
 -(void) filterHistoryByMask:(NSString*) mask;
 
