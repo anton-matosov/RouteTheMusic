@@ -8,12 +8,18 @@
 
 #import "NKMapKitFactory.h"
 #import "NKMapViewMapKit.h"
+#import "NKStdGeocoder.h"
 
 @implementation NKMapKitFactory
 
 - (UIView<NKMapViewProtocol>*) createMapView
 {
   return [NKMapViewMapKit new];
+}
+
+- (id<NKGeocoderProtocol>) createGeocoder
+{
+  return [NKStdGeocoder new];
 }
 
 - (NKFactoryType) type

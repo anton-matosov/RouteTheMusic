@@ -8,6 +8,7 @@
 
 #import <Foundation/Foundation.h>
 #import "NKMapViewProtocol.h"
+#import "NKGeocoderProtocol.h"
 
 typedef enum _NKFactoryType {
   NKFactoryMapKitType = 0,
@@ -20,6 +21,7 @@ typedef enum _NKFactoryType {
 
 @required
 - (UIView<NKMapViewProtocol>*) createMapView;
+- (id<NKGeocoderProtocol>) createGeocoder;
 - (NKFactoryType) type;
 
 @end
