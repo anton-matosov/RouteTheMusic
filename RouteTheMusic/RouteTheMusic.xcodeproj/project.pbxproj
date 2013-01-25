@@ -473,6 +473,15 @@
 			path = RouteTheMusic/AppIcon;
 			sourceTree = "<group>";
 		};
+		221B7EDE16B13E3200662D92 /* GoogleMaps */ = {
+			isa = PBXGroup;
+			children = (
+				223A158416AB953B00768794 /* NKGoogleMapsFactory.h */,
+				223A158516AB953B00768794 /* NKGoogleMapsFactory.m */,
+			);
+			name = GoogleMaps;
+			sourceTree = "<group>";
+		};
 		22201F16167BEF610059BE4F = {
 			isa = PBXGroup;
 			children = (
@@ -594,8 +603,6 @@
 				22948D9916A628CF00AD8229 /* NKMapViewMapKit.m */,
 				223A157116AB6C7800768794 /* NKMapKitFactory.h */,
 				223A157216AB6C7800768794 /* NKMapKitFactory.m */,
-				223A158416AB953B00768794 /* NKGoogleMapsFactory.h */,
-				223A158516AB953B00768794 /* NKGoogleMapsFactory.m */,
 			);
 			name = MapKit;
 			sourceTree = "<group>";
@@ -642,6 +649,7 @@
 		22948D7016A5401D00AD8229 /* NavigationKit */ = {
 			isa = PBXGroup;
 			children = (
+				221B7EDE16B13E3200662D92 /* GoogleMaps */,
 				223A158016AB6EC000768794 /* MapKit */,
 				223A157016AB6C6800768794 /* NKFactory.h */,
 				223A158116AB70B800768794 /* NKFactory.m */,
