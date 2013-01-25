@@ -31,7 +31,7 @@ NSString* coordinateLongitudeKey = @"longitude";
 
 - (id)initWithCoder:(NSCoder *)decoder
 {
-  if ( ![super init] )
+  if ( !(self = [super init]) )
   {
     return nil;
   }
