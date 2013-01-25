@@ -10,7 +10,7 @@
 #import <UIKit/UITableView.h>
 
 
-@interface CETableVIewSearchHistoryDataSource : NSObject<UITableViewDataSource>
+@interface CESearchHistoryDataSource : NSObject<UITableViewDataSource>
 
 -(NSString*) historyEntryAtIndex:(NSInteger) index;
 -(void) addEntryToHistory:(NSString*) historyEntry;

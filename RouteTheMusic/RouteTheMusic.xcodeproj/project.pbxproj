@@ -50,8 +50,8 @@
 		22201F65167BEF610059BE4F /* RouteTheMusicTests.m in Sources */ = {isa = PBXBuildFile; fileRef = 22201F64167BEF610059BE4F /* RouteTheMusicTests.m */; };
 		2232C05616B2080800746D4B /* search@2x.png in Resources */ = {isa = PBXBuildFile; fileRef = 223A159D16AE20E600768794 /* search@2x.png */; };
 		2232C05716B2080800746D4B /* search.png in Resources */ = {isa = PBXBuildFile; fileRef = 223A159E16AE20E600768794 /* search.png */; };
-		2232C05B16B2D80B00746D4B /* CETableVIewSearchHistoryDataSource.m in Sources */ = {isa = PBXBuildFile; fileRef = 2232C05916B2D80B00746D4B /* CETableVIewSearchHistoryDataSource.m */; };
-		2232C05C16B2D9E200746D4B /* CETableVIewSearchHistoryDataSource.m in Sources */ = {isa = PBXBuildFile; fileRef = 2232C05916B2D80B00746D4B /* CETableVIewSearchHistoryDataSource.m */; };
+		2232C05B16B2D80B00746D4B /* CESearchHistoryDataSource.m in Sources */ = {isa = PBXBuildFile; fileRef = 2232C05916B2D80B00746D4B /* CESearchHistoryDataSource.m */; };
+		2232C05C16B2D9E200746D4B /* CESearchHistoryDataSource.m in Sources */ = {isa = PBXBuildFile; fileRef = 2232C05916B2D80B00746D4B /* CESearchHistoryDataSource.m */; };
 		223A156D16AB69E900768794 /* NKUserLocation.m in Sources */ = {isa = PBXBuildFile; fileRef = 223A156C16AB69E900768794 /* NKUserLocation.m */; };
 		223A156E16AB69E900768794 /* NKUserLocation.m in Sources */ = {isa = PBXBuildFile; fileRef = 223A156C16AB69E900768794 /* NKUserLocation.m */; };
 		223A157316AB6C7800768794 /* NKMapKitFactory.m in Sources */ = {isa = PBXBuildFile; fileRef = 223A157216AB6C7800768794 /* NKMapKitFactory.m */; };
@@ -259,8 +259,8 @@
 		22201F61167BEF610059BE4F /* en */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = en; path = en.lproj/InfoPlist.strings; sourceTree = "<group>"; };
 		22201F63167BEF610059BE4F /* RouteTheMusicTests.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; name = RouteTheMusicTests.h; path = RouteTheMusicTests/RouteTheMusicTests.h; sourceTree = SOURCE_ROOT; };
 		22201F64167BEF610059BE4F /* RouteTheMusicTests.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = RouteTheMusicTests.m; sourceTree = "<group>"; };
-		2232C05816B2D80B00746D4B /* CETableVIewSearchHistoryDataSource.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = CETableVIewSearchHistoryDataSource.h; sourceTree = "<group>"; };
-		2232C05916B2D80B00746D4B /* CETableVIewSearchHistoryDataSource.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = CETableVIewSearchHistoryDataSource.m; sourceTree = "<group>"; };
+		2232C05816B2D80B00746D4B /* CESearchHistoryDataSource.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = CESearchHistoryDataSource.h; sourceTree = "<group>"; };
+		2232C05916B2D80B00746D4B /* CESearchHistoryDataSource.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = CESearchHistoryDataSource.m; sourceTree = "<group>"; };
 		223A156B16AB69E900768794 /* NKUserLocation.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = NKUserLocation.h; sourceTree = "<group>"; };
 		223A156C16AB69E900768794 /* NKUserLocation.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = NKUserLocation.m; sourceTree = "<group>"; };
 		223A156F16AB6AA700768794 /* NKUserLocationProtocol.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = NKUserLocationProtocol.h; sourceTree = "<group>"; };
@@ -750,8 +750,8 @@
 				22F88492169D62D80062431E /* CoreExtensions.m */,
 				223A158F16AE075D00768794 /* CEStandardPaths.h */,
 				223A159016AE075D00768794 /* CEStandardPaths.m */,
-				2232C05816B2D80B00746D4B /* CETableVIewSearchHistoryDataSource.h */,
-				2232C05916B2D80B00746D4B /* CETableVIewSearchHistoryDataSource.m */,
+				2232C05816B2D80B00746D4B /* CESearchHistoryDataSource.h */,
+				2232C05916B2D80B00746D4B /* CESearchHistoryDataSource.m */,
 				22F8848E169D62D80062431E /* Supporting Files */,
 			);
 			path = CoreExtensions;
@@ -1188,7 +1188,7 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				2232C05C16B2D9E200746D4B /* CETableVIewSearchHistoryDataSource.m in Sources */,
+				2232C05C16B2D9E200746D4B /* CESearchHistoryDataSource.m in Sources */,
 				22F88493169D62D80062431E /* CoreExtensions.m in Sources */,
 				22F884B6169D632A0062431E /* UIImage+AllDevices.m in Sources */,
 				22FF7C5216A9DEAF00780033 /* CEOperators.mm in Sources */,
@@ -1204,7 +1204,7 @@
 				22F884B7169D632A0062431E /* UIImage+AllDevices.m in Sources */,
 				22FF7C5316A9DEAF00780033 /* CEOperators.mm in Sources */,
 				223A159216AE075D00768794 /* CEStandardPaths.m in Sources */,
-				2232C05B16B2D80B00746D4B /* CETableVIewSearchHistoryDataSource.m in Sources */,
+				2232C05B16B2D80B00746D4B /* CESearchHistoryDataSource.m in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};

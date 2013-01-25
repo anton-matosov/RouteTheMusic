@@ -6,11 +6,11 @@
 //  Copyright (c) 2012 Anton Matosov. All rights reserved.
 //
 
-#import "CETableVIewSearchHistoryDataSource.h"
+#import "CESearchHistoryDataSource.h"
 #import <UIKit/UITableViewCell.h>
 #import <UIKit/UILabel.h>
 
-@interface CETableVIewSearchHistoryDataSource ()
+@interface CESearchHistoryDataSource ()
 
 @property (strong, nonatomic) NSArray* displayItems;
 @property (strong, nonatomic) NSMutableArray* historyItems;
@@ -19,7 +19,7 @@
 
 @end
 
-@implementation CETableVIewSearchHistoryDataSource
+@implementation CESearchHistoryDataSource
 
 -(NSArray*) displayItems
 {

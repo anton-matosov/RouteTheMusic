@@ -9,7 +9,7 @@
 #import "RTMSearchResultsTableViewController.h"
 #import "RTMConfig.h"
 #import "CMLocation.h"
-#import "CETableVIewSearchHistoryDataSource.h"
+#import "CESearchHistoryDataSource.h"
 #import <CoreLocation/CLPlacemark.h>
 #import <AddressBookUI/AddressBookUI.h>
 #import "CMGeocoder.h"
@@ -20,7 +20,7 @@
 enum DisplayMode {displayHistory, displaySearchResults};
 
 @property (nonatomic) enum DisplayMode displayMode;
-@property (strong, nonatomic) CETableVIewSearchHistoryDataSource* searchHistory;
+@property (strong, nonatomic) CESearchHistoryDataSource* searchHistory;
 @property (strong, nonatomic) NSArray* searchResult;
 @property (strong, nonatomic) CMGeocoder* geocoder;
 
@@ -107,11 +107,11 @@ static NSString *searchResultCellId = @"SearchResultCell";
   return _geocoder;
 }
 
--(CETableVIewSearchHistoryDataSource*) searchHistory
+-(CESearchHistoryDataSource*) searchHistory
 {
   if (!_searchHistory)
   {
-    _searchHistory = [CETableVIewSearchHistoryDataSource new];
+    _searchHistory = [CESearchHistoryDataSource new];
   }
   
   return _searchHistory;
