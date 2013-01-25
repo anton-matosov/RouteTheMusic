@@ -32,6 +32,8 @@
 		2203FEBE1681395F000B82EE /* iTunesArtwork.png in Resources */ = {isa = PBXBuildFile; fileRef = 2203FEAB1681395F000B82EE /* iTunesArtwork.png */; };
 		2203FEC01681395F000B82EE /* iTunesArtwork@2x.png in Resources */ = {isa = PBXBuildFile; fileRef = 2203FEAC1681395F000B82EE /* iTunesArtwork@2x.png */; };
 		2217331916A3644A000C816E /* MapKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 2217331816A3644A000C816E /* MapKit.framework */; };
+		221B7EDC16B13E2200662D92 /* NKStdGeocoder.m in Sources */ = {isa = PBXBuildFile; fileRef = 221B7EDB16B13E2200662D92 /* NKStdGeocoder.m */; };
+		221B7EDD16B13E2200662D92 /* NKStdGeocoder.m in Sources */ = {isa = PBXBuildFile; fileRef = 221B7EDB16B13E2200662D92 /* NKStdGeocoder.m */; };
 		22201F26167BEF610059BE4F /* UIKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 22201F25167BEF610059BE4F /* UIKit.framework */; };
 		22201F28167BEF610059BE4F /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 22201F27167BEF610059BE4F /* Foundation.framework */; };
 		22201F2A167BEF610059BE4F /* CoreGraphics.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 22201F29167BEF610059BE4F /* CoreGraphics.framework */; };
@@ -234,6 +236,9 @@
 		2203FEAB1681395F000B82EE /* iTunesArtwork.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = iTunesArtwork.png; sourceTree = "<group>"; };
 		2203FEAC1681395F000B82EE /* iTunesArtwork@2x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "iTunesArtwork@2x.png"; sourceTree = "<group>"; };
 		2217331816A3644A000C816E /* MapKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = MapKit.framework; path = System/Library/Frameworks/MapKit.framework; sourceTree = SDKROOT; };
+		221B7ED916B13B1300662D92 /* NKGeocoderProtocol.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = NKGeocoderProtocol.h; sourceTree = "<group>"; };
+		221B7EDA16B13E2200662D92 /* NKStdGeocoder.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = NKStdGeocoder.h; sourceTree = "<group>"; };
+		221B7EDB16B13E2200662D92 /* NKStdGeocoder.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = NKStdGeocoder.m; sourceTree = "<group>"; };
 		22201F21167BEF610059BE4F /* Route The Music.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "Route The Music.app"; sourceTree = BUILT_PRODUCTS_DIR; };
 		22201F25167BEF610059BE4F /* UIKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = UIKit.framework; path = System/Library/Frameworks/UIKit.framework; sourceTree = SDKROOT; };
 		22201F27167BEF610059BE4F /* Foundation.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Foundation.framework; path = System/Library/Frameworks/Foundation.framework; sourceTree = SDKROOT; };
@@ -584,6 +589,8 @@
 			isa = PBXGroup;
 			children = (
 				22948D9816A628CF00AD8229 /* NKMapViewMapKit.h */,
+				221B7EDA16B13E2200662D92 /* NKStdGeocoder.h */,
+				221B7EDB16B13E2200662D92 /* NKStdGeocoder.m */,
 				22948D9916A628CF00AD8229 /* NKMapViewMapKit.m */,
 				223A157116AB6C7800768794 /* NKMapKitFactory.h */,
 				223A157216AB6C7800768794 /* NKMapKitFactory.m */,
@@ -638,6 +645,7 @@
 				223A158016AB6EC000768794 /* MapKit */,
 				223A157016AB6C6800768794 /* NKFactory.h */,
 				223A158116AB70B800768794 /* NKFactory.m */,
+				221B7ED916B13B1300662D92 /* NKGeocoderProtocol.h */,
 				223A157C16AB6EA700768794 /* NKMapView.h */,
 				223A157D16AB6EA700768794 /* NKMapView.m */,
 				22948D9616A5405700AD8229 /* NKMapViewProtocol.h */,
@@ -1124,6 +1132,7 @@
 				223A157E16AB6EA700768794 /* NKMapView.m in Sources */,
 				223A158216AB70B800768794 /* NKFactory.m in Sources */,
 				223A158616AB953C00768794 /* NKGoogleMapsFactory.m in Sources */,
+				221B7EDC16B13E2200662D92 /* NKStdGeocoder.m in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -1138,6 +1147,7 @@
 				223A157F16AB6EA700768794 /* NKMapView.m in Sources */,
 				223A158316AB70B800768794 /* NKFactory.m in Sources */,
 				223A158716AB953C00768794 /* NKGoogleMapsFactory.m in Sources */,
+				221B7EDD16B13E2200662D92 /* NKStdGeocoder.m in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
