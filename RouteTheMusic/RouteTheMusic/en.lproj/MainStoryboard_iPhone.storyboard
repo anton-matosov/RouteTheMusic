@@ -204,43 +204,6 @@
         <image name="maps.png" width="32" height="32"/>
         <image name="search.png" width="30" height="30"/>
     </resources>
-    <classes>
-        <class className="NKMapView" superclassName="UIView">
-            <source key="sourceIdentifier" type="project" relativePath="./Classes/NKMapView.h"/>
-        </class>
-        <class className="RTMCurrentLocation" superclassName="NSObject">
-            <source key="sourceIdentifier" type="project" relativePath="./Classes/RTMCurrentLocation.h"/>
-        </class>
-        <class className="RTMMapViewController" superclassName="UIViewController">
-            <source key="sourceIdentifier" type="project" relativePath="./Classes/RTMMapViewController.h"/>
-            <relationships>
-                <relationship kind="action" name="clearTheTracedRoute:" candidateClass="UITapGestureRecognizer"/>
-                <relationship kind="action" name="handleLongPress:" candidateClass="UIGestureRecognizer"/>
-                <relationship kind="action" name="toggleRouteTracing:" candidateClass="UISwitch"/>
-                <relationship kind="outlet" name="currentLocation" candidateClass="RTMCurrentLocation"/>
-                <relationship kind="outlet" name="debugPanelText" candidateClass="UITextView"/>
-                <relationship kind="outlet" name="mapView" candidateClass="NKMapView"/>
-                <relationship kind="outlet" name="searchBar" candidateClass="UISearchBar"/>
-            </relationships>
-        </class>
-        <class className="RTMSearchResultCell" superclassName="UITableViewCell">
-            <source key="sourceIdentifier" type="project" relativePath="./Classes/RTMSearchResultCell.h"/>
-            <relationships>
-                <relationship kind="outlet" name="distance" candidateClass="UILabel"/>
-                <relationship kind="outlet" name="location" candidateClass="UILabel"/>
-                <relationship kind="outlet" name="name" candidateClass="UILabel"/>
-            </relationships>
-        </class>
-        <class className="RTMSearchResultsTableViewController" superclassName="UITableViewController">
-            <source key="sourceIdentifier" type="project" relativePath="./Classes/RTMSearchResultsTableViewController.h"/>
-            <relationships>
-                <relationship kind="outlet" name="searchBar" candidateClass="UISearchBar"/>
-            </relationships>
-        </class>
-        <class className="RTMSecondViewController" superclassName="UIViewController">
-            <source key="sourceIdentifier" type="project" relativePath="./Classes/RTMSecondViewController.h"/>
-        </class>
-    </classes>
     <simulatedMetricsContainer key="defaultSimulatedMetrics">
         <simulatedStatusBarMetrics key="statusBar"/>
         <simulatedOrientationMetrics key="orientation"/>
