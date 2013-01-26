@@ -14,11 +14,14 @@
 
 @required
 
+#pragma mark - Map controls
+- (void) centerMapOnLocation:(CLLocationCoordinate2D)location;
+
 #pragma mark - Named Locations markers
--(RTMMapMarker*) showLocationOnMap:(CLLocationCoordinate2D)location withName:(NSString*)name;
+- (RTMMapMarker*) addPinAtLocation:(CLLocationCoordinate2D)location withName:(NSString*)name;
 
 #pragma mark - Route markers
--(id) showRouteMarkerAtLocation:(CLLocationCoordinate2D) coordinate;
--(void) hideRouteMarkerAtLocation:(id) marker;
+- (id) addRouteMarkerAtLocation:(CLLocationCoordinate2D) coordinate;
+- (void) removeRouteMarkerAtLocation:(id) marker;
 
 @end

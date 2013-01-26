@@ -64,6 +64,7 @@
 -(void) setCenterCoordinate:(CLLocationCoordinate2D)coordinate
 {
   [super setCenterCoordinate:coordinate animated:YES];
+  self.userTrackingMode = MKUserTrackingModeNone;
 }
 
 - (void) setUserTrackingMode:(MKUserTrackingMode)userTrackingMode

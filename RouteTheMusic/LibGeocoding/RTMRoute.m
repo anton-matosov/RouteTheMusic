@@ -56,7 +56,7 @@
 {
   RTMRoutePoint* point = [RTMRoutePoint withCoordinate:coordinate];
   [self.routePoints addObject:point];
-  point.marker = [self.delegate showRouteMarkerAtLocation:point.coordinate];
+  point.marker = [self.delegate addRouteMarkerAtLocation:point.coordinate];
   
   self.isDirty = true;
 }
@@ -75,13 +75,13 @@
 
 -(void) showOnMap
 {
-  if (![self.delegate respondsToSelector:@selector(showRouteMarkerAtLocation:)])
+  if (![self.delegate respondsToSelector:@selector(addRouteMarkerAtLocation:)])
   {
     return;
   }
   for (RTMRoutePoint* point in self.points)
   {
-    point.marker = [self.delegate showRouteMarkerAtLocation:point.coordinate];
+    point.marker = [self.delegate addRouteMarkerAtLocation:point.coordinate];
   }
   
   self.isVisible = YES;
@@ -89,7 +89,7 @@
 
 -(void) hideFromMap
 {
-  if (![self.delegate respondsToSelector:@selector(hideRouteMarkerAtLocation:)])
+  if (![self.delegate respondsToSelector:@selector(removeRouteMarkerAtLocation:)])
   {
     return;
   }
@@ -97,7 +97,7 @@
   //TODO: Optimize to use the RMMarkerManager (void)removeMarkers:(NSArray *)markers method
   for (RTMRoutePoint* point in self.points)
   {
-    [self.delegate hideRouteMarkerAtLocation:point.marker];
+    [self.delegate removeRouteMarkerAtLocation:point.marker];
     point.marker = nil;
   }
   

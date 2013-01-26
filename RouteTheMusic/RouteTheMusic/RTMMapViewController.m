@@ -143,7 +143,12 @@
   self.debugPanelText.text = locationText;
 }
 
--(RTMMapMarker*) showLocationOnMap:(CLLocationCoordinate2D)location withName:(NSString*)name
+- (void) centerMapOnLocation:(CLLocationCoordinate2D)location
+{
+  self.mapView.centerCoordinate = location;
+}
+
+-(RTMMapMarker*) addPinAtLocation:(CLLocationCoordinate2D)location withName:(NSString*)name
 {
   RTMMapMarker* annotation =
   [[RTMMapMarker alloc] initWithMapView:self.mapView
@@ -156,7 +161,7 @@
   return annotation;
 }
 
--(id) showRouteMarkerAtLocation:(CLLocationCoordinate2D) coordinate
+-(id) addRouteMarkerAtLocation:(CLLocationCoordinate2D) coordinate
 {
   RTMMapMarker* marker =
   [[RTMMapMarker alloc] initWithMapView:self.mapView
@@ -167,7 +172,7 @@
   return marker;
 }
 
--(void) hideRouteMarkerAtLocation:(RTMMapMarker*) marker
+-(void) removeRouteMarkerAtLocation:(RTMMapMarker*) marker
 {
   [marker hideFromMap];
 }
@@ -196,7 +201,7 @@
   CLLocationCoordinate2D touchMapCoordinate =
   [self.mapView convertPoint:touchPoint toCoordinateFromView:self.mapView];
   
-  id pin = [self showLocationOnMap:touchMapCoordinate withName:@"Dropped Pin"];
+  id pin = [self addPinAtLocation:touchMapCoordinate withName:@"Dropped Pin"];
   [self.droppedPins addObject:pin];
 }
 
