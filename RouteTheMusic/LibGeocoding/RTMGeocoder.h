@@ -7,7 +7,8 @@
 //
 
 #import <Foundation/Foundation.h>
+#import "NKGeocoderProtocol.h"
 
-@interface RTMGeocoder : NSObject
+@interface RTMGeocoder : NSObject<NKGeocoderProtocol>
 
 @end
