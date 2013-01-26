@@ -6,11 +6,13 @@
 //  Copyright (c) 2012 Anton Matosov. All rights reserved.
 //
 
-#import "RTMMapViewController.h"
 #import "RTMAutoHideController.h"
 #import "RTMConfig.h"
 #import "RTMSearchResultsTableViewController.h"
 #import "RTMRouteTracer.h"
+#import <AddressBookUI/AddressBookUI.h>
+
+#import "RTMMapViewController.h"
 
 @interface RTMMapViewController ()<RTMCurrentLocationNotifications>
 
@@ -141,10 +143,12 @@
 
 -(void) updateLocationLabel:(RTMCurrentLocation*)currentLocation
 {
-  CMSearchParameters* geoposition = currentLocation.geoposition;
-  NSString* locationText = [NSString stringWithFormat:@" Latitude: %.5f\n Longitude: %.5f\n%@ %@ %@ %@ %@", currentLocation.location.coordinate.latitude, currentLocation.location.coordinate.longitude,
-                                STR(geoposition.house), STR(geoposition.street), STR(geoposition.postcode),
-                                STR(geoposition.city), STR(geoposition.county)];
+  NSString* addressString = @"";
+  if (currentLocation.geoposition) {
+    ABCreateStringWithAddressDictionary(currentLocation.geoposition.addressDictionary, YES);
+  }
+  
+  NSString* locationText = [NSString stringWithFormat:@" Latitude: %.5f\n Longitude: %.5f\n %@", currentLocation.location.coordinate.latitude, currentLocation.location.coordinate.longitude, addressString];
   
   self.debugPanelText.text = locationText;
 }

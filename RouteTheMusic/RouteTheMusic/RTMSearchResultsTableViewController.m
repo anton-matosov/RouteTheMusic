@@ -181,13 +181,6 @@ static NSString *cellReuseIdentifier = @"SearchResultsTableView_CellId";
   self.displayMode = displayHistory;
 }
 
--(CMSearchParameters*) decodeAddress:(NSString*)fullAddress
-{
-  //CMSearchParameters* address = [CMSearchParameters new];
-  
-  return self.currentLocation.geoposition;
-}
-
 #pragma mark - Table view data source
 
 - (NSInteger)numberOfSectionsInTableView:(UITableView *)tableView
