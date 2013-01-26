@@ -13,10 +13,15 @@
 @interface RTMRoute()
 @property (strong, nonatomic) NSMutableArray* routePoints;
 @property (nonatomic) BOOL isVisible;
+@property (nonatomic) BOOL isDirty;
+@property (strong, nonatomic) NSString* filePath;
+
 @end
 
 
 @implementation RTMRoute
+
+#pragma mark - Properties
 
 -(NSMutableArray*) routePoints
 {
@@ -31,11 +36,29 @@
   return self.routePoints;
 }
 
+-(NSString*) filePath
+{
+  if (!_filePath)
+  {
+    NSString* date = [CoreExtensions date:[NSDate date] withFormat:@"dd_MM_yyyy hh_mm_ss"];
+    NSString* currentRoute = [NSString stringWithFormat:@"route [%@].xml", date];
+    
+    NSURL* routeFileUrl = [[CEStandardPaths documents] URLByAppendingPathComponent:currentRoute];
+    _filePath = routeFileUrl.path;
+  }
+  
+  return _filePath;
+}
+
+#pragma mark - Methods
+
 -(void) addPoint:(CLLocationCoordinate2D) coordinate
 {
   RTMRoutePoint* point = [RTMRoutePoint withCoordinate:coordinate];
   [self.routePoints addObject:point];
   point.marker = [self.delegate showRouteMarkerAtLocation:point.coordinate];
+  
+  self.isDirty = true;
 }
 
 
@@ -47,14 +70,17 @@
   }
   [self hideFromMap];
   [self.routePoints removeAllObjects];
+  self.filePath = nil;
 }
 
 -(void) showOnMap
 {
-  if (![self.delegate respondsToSelector:@selector(showRouteMarkerAtLocation:)]) {
+  if (![self.delegate respondsToSelector:@selector(showRouteMarkerAtLocation:)])
+  {
     return;
   }
-  for (RTMRoutePoint* point in self.points) {
+  for (RTMRoutePoint* point in self.points)
+  {
     point.marker = [self.delegate showRouteMarkerAtLocation:point.coordinate];
   }
   
@@ -63,12 +89,14 @@
 
 -(void) hideFromMap
 {
-  if (![self.delegate respondsToSelector:@selector(hideRouteMarkerAtLocation:)]) {
+  if (![self.delegate respondsToSelector:@selector(hideRouteMarkerAtLocation:)])
+  {
     return;
   }
   
   //TODO: Optimize to use the RMMarkerManager (void)removeMarkers:(NSArray *)markers method
-  for (RTMRoutePoint* point in self.points) {
+  for (RTMRoutePoint* point in self.points)
+  {
     [self.delegate hideRouteMarkerAtLocation:point.marker];
     point.marker = nil;
   }
@@ -80,15 +108,17 @@
 
 - (void)saveToFile
 {
-  NSString* date = [CoreExtensions date:[NSDate date] withFormat:@"dd_MM_yyyy hh_mm_ss"];
-  NSString* currentRoute = [NSString stringWithFormat:@"route [%@].xml", date];
+  if ( ! self.isDirty
+      || [self.routePoints count] == 0)
+  {
+    return;
+  }
   
-  NSURL* routeFileUrl = [[CEStandardPaths documents] URLByAppendingPathComponent:currentRoute];
-
-  BOOL result = [NSKeyedArchiver archiveRootObject:self.routePoints toFile:routeFileUrl.path];
+  BOOL result = [NSKeyedArchiver archiveRootObject:self.routePoints toFile:self.filePath];
   if (result)
   {
-    NSLog(@"Route saved as: \"%@\"", currentRoute);
+    NSLog(@"Route saved as: \"%@\"", self.filePath);
+    self.isDirty = false;
   }
   else
   {
