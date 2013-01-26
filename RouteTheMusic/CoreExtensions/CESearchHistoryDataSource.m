@@ -21,6 +21,8 @@
 
 @implementation CESearchHistoryDataSource
 
+static NSString *cellReuseIdentifier = @"SearchHistoryDataSource_CellId";
+
 -(NSArray*) displayItems
 {
   if (!_displayItems)
@@ -98,11 +100,10 @@
 
 - (UITableViewCell *)tableView:(UITableView *)tableView cellForRowAtIndexPath:(NSIndexPath *)indexPath
 {
-  static NSString *searchResultCellId = @"SearchResultCell";
-  UITableViewCell *cell = [tableView dequeueReusableCellWithIdentifier:searchResultCellId];
+  UITableViewCell *cell = [tableView dequeueReusableCellWithIdentifier:cellReuseIdentifier];
   
   if (!cell) {
-    cell = [[UITableViewCell alloc]  initWithStyle:UITableViewCellStyleDefault reuseIdentifier:searchResultCellId];
+    cell = [[UITableViewCell alloc]  initWithStyle:UITableViewCellStyleDefault reuseIdentifier:cellReuseIdentifier];
   }
   
   cell.textLabel.text = [self.displayItems objectAtIndex:indexPath.row];

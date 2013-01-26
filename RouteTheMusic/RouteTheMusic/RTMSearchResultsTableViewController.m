@@ -28,7 +28,7 @@ enum DisplayMode {displayHistory, displaySearchResults};
 
 @implementation RTMSearchResultsTableViewController
 
-static NSString *searchResultCellId = @"SearchResultCell";
+static NSString *cellReuseIdentifier = @"SearchResultsTableView_CellId";
 
 #pragma mark - UIKit view related stuff
 
@@ -117,6 +117,33 @@ static NSString *searchResultCellId = @"SearchResultCell";
   return _searchHistory;
 }
 
+-(void) setDisplayMode:(enum DisplayMode)newValue
+{
+  if (_displayMode != newValue)
+  {
+    _displayMode = newValue;
+    
+    switch (newValue)
+    {
+      case displayHistory:
+        self.tableView.dataSource = self.searchHistory;
+        self.searchDisplayController.searchResultsDataSource = self.searchHistory;
+        break;
+        
+      case displaySearchResults:
+        self.tableView.dataSource = self;
+        self.searchDisplayController.searchResultsDataSource = self;
+        break;
+        
+      default:
+        [NSException raise:@"Ivalid DisplayMode" format:@"DisplayMode new value %i", newValue];
+        break;
+    }
+    [self.tableView reloadData];
+    [self.searchDisplayController.searchResultsTableView reloadData];
+  }
+}
+
 #pragma mark - Display controller delegate (filtering)
 
 - (BOOL)searchDisplayController:(UISearchDisplayController *)controller shouldReloadTableForSearchString:(NSString *)searchString
@@ -163,7 +190,6 @@ static NSString *searchResultCellId = @"SearchResultCell";
 - (void)searchBarCancelButtonClicked:(UISearchBar *) searchBar
 {
   self.displayMode = displayHistory;
-  [self.tableView reloadData];
 }
 
 -(CMSearchParameters*) decodeAddress:(NSString*)fullAddress
@@ -179,7 +205,6 @@ static NSString *searchResultCellId = @"SearchResultCell";
  
   self.searchResult = locations;
   self.displayMode = displaySearchResults;
-  [self.searchDisplayController.searchResultsTableView reloadData];
   
   [UIApplication sharedApplication].networkActivityIndicatorVisible = NO;
 }
@@ -200,22 +225,14 @@ static NSString *searchResultCellId = @"SearchResultCell";
 
 - (NSInteger)tableView:(UITableView *)tableView numberOfRowsInSection:(NSInteger)section
 {
-  if (self.displayMode == displayHistory) {
-    return [self.searchHistory tableView:tableView numberOfRowsInSection:section];
-  }
   return self.searchResult.count;
 }
 
 - (UITableViewCell *)tableView:(UITableView *)tableView cellForRowAtIndexPath:(NSIndexPath *)indexPath
 {
-  if (self.displayMode == displayHistory) {
-    return [self.searchHistory tableView:tableView cellForRowAtIndexPath:indexPath];
-  }
+  RTMSearchResultCell *cell = [self.tableView dequeueReusableCellWithIdentifier:cellReuseIdentifier];
   
-  RTMSearchResultCell *cell = [self.tableView dequeueReusableCellWithIdentifier:searchResultCellId];
-  
-  CMLocation* location  = [self.searchResult objectAtIndex:indexPath.row];
-  
+  CMLocation* location = [self.searchResult objectAtIndex:indexPath.row];
   [self formatLocationAddress:location forTableCell:cell];
   
   return cell;
@@ -292,7 +309,6 @@ static NSString *searchResultCellId = @"SearchResultCell";
   }
   
   CMLocation* location  = [self.searchResult objectAtIndex:indexPath.row];
-  
   [self.delegate showLocationOnMap:location.coordinate withName:location.name];
 }
 
