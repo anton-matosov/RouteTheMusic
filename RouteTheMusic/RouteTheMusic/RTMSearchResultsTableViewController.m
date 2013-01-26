@@ -189,6 +189,7 @@ static NSString *cellReuseIdentifier = @"SearchResultsTableView_CellId";
 
 - (void)searchBarCancelButtonClicked:(UISearchBar *) searchBar
 {
+  [self.searchHistory filterHistoryByMask:nil];
   self.displayMode = displayHistory;
 }
 
@@ -305,6 +306,7 @@ static NSString *cellReuseIdentifier = @"SearchResultsTableView_CellId";
 {
   if (self.displayMode == displayHistory) {
     self.searchBar.text = [self.searchHistory historyEntryAtIndex:indexPath.row];
+    [self.searchBar becomeFirstResponder];
     return;
   }
   
