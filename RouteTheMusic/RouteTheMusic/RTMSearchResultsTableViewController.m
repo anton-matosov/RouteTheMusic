@@ -8,21 +8,19 @@
 
 #import "RTMSearchResultsTableViewController.h"
 #import "RTMConfig.h"
-#import "CMLocation.h"
 #import "CESearchHistoryDataSource.h"
 #import <CoreLocation/CLPlacemark.h>
 #import <AddressBookUI/AddressBookUI.h>
-#import "CMGeocoder.h"
-#import "RTMCloudMadeConfig.h"
+#import "RTMGeocoder.h"
 
-@interface RTMSearchResultsTableViewController () <CMGeocoderDelegate>
+@interface RTMSearchResultsTableViewController ()
 
 enum DisplayMode {displayHistory, displaySearchResults};
 
 @property (nonatomic) enum DisplayMode displayMode;
 @property (strong, nonatomic) CESearchHistoryDataSource* searchHistory;
-@property (strong, nonatomic) NSArray* searchResult;
-@property (strong, nonatomic) CMGeocoder* geocoder;
+@property (strong, nonatomic) NSArray* foundPlacemarks;
+@property (strong, nonatomic) RTMGeocoder* geocoder;
 
 @end
 
@@ -67,16 +65,6 @@ static NSString *cellReuseIdentifier = @"SearchResultsTableView_CellId";
 
 #pragma mark - Properties
 
--(NSArray*) searchResult
-{
-  if (!_searchResult)
-  {
-    _searchResult = [NSMutableArray new];
-  }
-  
-  return _searchResult;
-}
-
 -(RTMCurrentLocation*) currentLocation
 {
   if ( ! _currentLocation)
@@ -87,22 +75,11 @@ static NSString *cellReuseIdentifier = @"SearchResultsTableView_CellId";
   return _currentLocation;
 }
 
--(CMGeocoder*) geocoder
+-(RTMGeocoder*) geocoder
 {
   if ( ! _geocoder)
   {
-    _geocoder = [CMGeocoder geocoderWithApikey:apiKey];
-    _geocoder.delegate = self;
-    
-    CMGeosearchRequestParams * searchParams = [[CMGeosearchRequestParams alloc] init];
-    searchParams.returnResults = 20;
-    searchParams.skip = 0;
-    searchParams.returnGeometry = NO;
-    searchParams.returnLocation =YES;
-    searchParams.bbox = BoundingBoxZero;
-    searchParams.distance = 6000;
-    searchParams.bboxOnly = NO;
-    _geocoder.requestParameters = searchParams;
+    _geocoder = [RTMGeocoder new];
   }
   return _geocoder;
 }
@@ -174,15 +151,20 @@ static NSString *cellReuseIdentifier = @"SearchResultsTableView_CellId";
   NSLog(@"Search was started");
   [UIApplication sharedApplication].networkActivityIndicatorVisible = YES;
   
-  //TODO: use "Free form address search"
-  //http://developers.cloudmade.com/projects/show/geocoding-http-api
-  //Allows you to find any address present in CloudMade’s databases. Address coverage varies by region and all address search services are rated “Alpha” services.
-  
-  //[self.geocoder findObjectsWithName:searchBar.text type:@"address" aroundPoint:self.currentLocation.location.coordinate];// - doen't work
-  
-  [self.geocoder findWithQuery:searchBar.text];
-  //[self.geocoder findObjects:searchBar.text aroundCoordinate:self.currentLocation.location.coordinate];// - doen't work
-  //[self.geocoder findWithGeosearchParamaters:[self decodeAddress:searchBar.text] ];// - doen't work
+  [self.geocoder geocodeAddressString:searchBar.text completionHandler:^(NSArray *placemarks, NSError *error) {
+    if (error)
+    {
+      NSLog(@"Geosearch failed with error: %@", error);
+    }
+    else
+    {
+      NSLog(@"Search is finished %@", placemarks);
+      
+      self.foundPlacemarks = placemarks;
+      self.displayMode = displaySearchResults;
+    }
+    [UIApplication sharedApplication].networkActivityIndicatorVisible = NO;
+  }];
   
   [self.searchHistory addEntryToHistory:searchBar.text];
 }
@@ -200,23 +182,6 @@ static NSString *cellReuseIdentifier = @"SearchResultsTableView_CellId";
   return self.currentLocation.geoposition;
 }
 
-- (void)geocoder:(CMGeocoder *) geocoder didFindLocations:(NSArray *) locations
-{
-  NSLog(@"Search is finished %@", locations);
- 
-  self.searchResult = locations;
-  self.displayMode = displaySearchResults;
-  
-  [UIApplication sharedApplication].networkActivityIndicatorVisible = NO;
-}
-
-
-- (void)geocoder:(CMGeocoder *) geocoder didFailWithError:(NSError *) error
-{
-  NSLog(@"Geosearch failed with error: %@", error);
-  [UIApplication sharedApplication].networkActivityIndicatorVisible = NO;
-}
-
 #pragma mark - Table view data source
 
 - (NSInteger)numberOfSectionsInTableView:(UITableView *)tableView
@@ -226,32 +191,40 @@ static NSString *cellReuseIdentifier = @"SearchResultsTableView_CellId";
 
 - (NSInteger)tableView:(UITableView *)tableView numberOfRowsInSection:(NSInteger)section
 {
-  return self.searchResult.count;
+  return self.foundPlacemarks.count;
 }
 
 - (UITableViewCell *)tableView:(UITableView *)tableView cellForRowAtIndexPath:(NSIndexPath *)indexPath
 {
   RTMSearchResultCell *cell = [self.tableView dequeueReusableCellWithIdentifier:cellReuseIdentifier];
   
-  CMLocation* location = [self.searchResult objectAtIndex:indexPath.row];
-  [self formatLocationAddress:location forTableCell:cell];
+  CLPlacemark* placemark = [self.foundPlacemarks objectAtIndex:indexPath.row];
+  [self formatLocationAddress2:placemark forTableCell:cell];
   
   return cell;
 }
 
--(void) formatLocationAddress:(CMLocation*)location forTableCell:(RTMSearchResultCell*) cell
+-(void) formatLocationAddress2:(CLPlacemark*)placemark forTableCell:(RTMSearchResultCell*) cell
 {
-  CLLocationCoordinate2D coordinate = location.coordinate;
-  CLLocation* clLocation = [[CLLocation alloc] initWithLatitude:coordinate.latitude longitude:coordinate.longitude];
-  CLLocationDistance distance = [self.currentLocation.location distanceFromLocation:clLocation];
-  
-  NSString* address = [NSString stringWithFormat:@"%@ %@ %@ %@ %@", STR(location.house), STR(location.street), STR(location.postcode), STR(location.city), STR(location.county)];
+  CLLocationDistance distance = [self.currentLocation.location distanceFromLocation:placemark.location];
   NSString* distanceString = [NSString stringWithFormat:@"%.1f km", distance / 1000];
-  if ([location.name compare:location.house] == NSOrderedSame) {
+  
+  cell.name.text = ABCreateStringWithAddressDictionary(placemark.addressDictionary, YES);
+  cell.location.text = distanceString;
+}
+
+-(void) formatLocationAddress:(CLPlacemark*)placemark forTableCell:(RTMSearchResultCell*) cell
+{
+  CLLocationDistance distance = [self.currentLocation.location distanceFromLocation:placemark.location];
+  
+  NSString* address = [NSString stringWithFormat:@"%@ %@ %@ %@ %@", STR(placemark.thoroughfare), STR(placemark.locality), STR(placemark.postalCode), STR(placemark.subLocality), STR(placemark.country)];
+  NSString* distanceString = [NSString stringWithFormat:@"%.1f km", distance / 1000];
+  
+  if ([placemark.name length] == 0) {
     cell.name.text = address;
     cell.location.text = distanceString;
   } else {
-    cell.name.text = location.name;
+    cell.name.text = placemark.name;
     cell.location.text = [NSString stringWithFormat:@"%@. %@", distanceString, address];
   }
 }
@@ -310,8 +283,9 @@ static NSString *cellReuseIdentifier = @"SearchResultsTableView_CellId";
     return;
   }
   
-  CMLocation* location  = [self.searchResult objectAtIndex:indexPath.row];
-  [self.delegate showLocationOnMap:location.coordinate withName:location.name];
+  
+  CLPlacemark* placemark  = [self.foundPlacemarks objectAtIndex:indexPath.row];
+  [self.delegate addPinAtLocation:placemark.location.coordinate withName:placemark.name];
 }
 
 @end
