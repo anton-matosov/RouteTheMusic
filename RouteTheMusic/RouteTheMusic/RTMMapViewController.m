@@ -106,6 +106,12 @@
 -(void)tabBarController:(UITabBarController *)tabBarController didSelectViewController:(UIViewController *)viewController
 {
   static id lastViewController;
+  
+  static dispatch_once_t onceToken;
+  dispatch_once(&onceToken, ^{
+    lastViewController = [tabBarController.viewControllers objectAtIndex:0];
+  });
+  
   if (viewController == self
       && lastViewController == self)
   {
