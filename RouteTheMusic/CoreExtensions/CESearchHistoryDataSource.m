@@ -60,6 +60,9 @@ static NSString *cellReuseIdentifier = @"SearchHistoryDataSource_CellId";
 
 -(void) addEntryToHistory:(NSString*) historyEntry
 {
+  if ([self.historyItems containsObject:historyEntry]) {
+    return;
+  }
   [self.historyItems addObject:historyEntry];
   [self filterHistoryByMask:self.filterMask];
 }
