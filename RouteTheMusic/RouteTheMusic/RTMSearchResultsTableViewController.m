@@ -47,6 +47,12 @@ static NSString *cellReuseIdentifier = @"SearchResultsTableView_CellId";
 -(void)doInit
 {
   self.displayMode = displayHistory;
+  
+  for (id viewController in self.tabBarController.viewControllers) {
+    if ([viewController respondsToSelector:@selector(addPinAtLocation:withName:)]) {
+      self.delegate = viewController;
+    }
+  }
 }
 
 - (void)viewDidLoad
@@ -286,6 +292,8 @@ static NSString *cellReuseIdentifier = @"SearchResultsTableView_CellId";
   
   CLPlacemark* placemark  = [self.foundPlacemarks objectAtIndex:indexPath.row];
   [self.delegate addPinAtLocation:placemark.location.coordinate withName:placemark.name];
+  self.tabBarController.selectedViewController = self.delegate;
+  [self.delegate centerMapOnLocation:placemark.location.coordinate];
 }
 
 @end
