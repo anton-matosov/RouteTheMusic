@@ -87,7 +87,8 @@
 {
   [super viewDidLoad];
   (void)self.currentLocation; //initialize ASAP to get current location
-  self.tabBarController.delegate = self;
+  
+  self.locationButton.mapView = self.mapView.mapView;
   
   self.routeTracer.route.delegate = self;
   self.currentLocation.delegate = self.routeTracer;
@@ -104,24 +105,6 @@
    object:nil];
 }
 
--(void)tabBarController:(UITabBarController *)tabBarController didSelectViewController:(UIViewController *)viewController
-{
-  static id lastViewController;
-  
-  static dispatch_once_t onceToken;
-  dispatch_once(&onceToken, ^{
-    lastViewController = [tabBarController.viewControllers objectAtIndex:0];
-  });
-  
-  if (viewController == self
-      && lastViewController == self)
-  {
-    self.mapView.userTrackingMode = MKUserTrackingModeFollow;
-    [self.currentLocation geodecodeCurrentLocation];
-  }
-  lastViewController = viewController;
-}
-
 -(void)locationChanged:(RTMCurrentLocation *)currentLocation
           fromLocation:(CLLocation *)oldLocation
 {
@@ -133,7 +116,6 @@
   
   [self updateLocationLabel:currentLocation];
 }
-
 
 -(void) geopositionChanged:(RTMCurrentLocation*)currentLocation
 {

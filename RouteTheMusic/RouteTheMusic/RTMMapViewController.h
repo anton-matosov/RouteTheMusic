@@ -12,12 +12,15 @@
 #import "RTMMapMarker.h"
 #import "RTMCurrentLocation.h"
 #import "RTMMapDelegate.h"
+#import "NKMapLocationButton.h"
 
-@interface RTMMapViewController : UIViewController<UITabBarControllerDelegate, RTMMapDelegate>
+@interface RTMMapViewController : UIViewController<RTMMapDelegate>
 
 @property (weak, nonatomic) IBOutlet NKMapView* mapView;
+@property (weak, nonatomic) IBOutlet NKMapLocationButton *locationButton;
 
-@property (strong, nonatomic) IBOutlet RTMCurrentLocation* currentLocation;
 @property (weak, nonatomic) IBOutlet UITextView *debugPanelText;
+
+@property (strong, nonatomic) RTMCurrentLocation* currentLocation;
 
 @end
