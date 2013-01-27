@@ -53,6 +53,7 @@ static NSString *cellReuseIdentifier = @"SearchResultsTableView_CellId";
     }
   }
   
+#if DEBUG
   [self.searchHistory addEntryToHistory:@"Apple"];
   [self.searchHistory addEntryToHistory:@"Google"];
   [self.searchHistory addEntryToHistory:@"ул ленина 42 харьков"];
@@ -61,6 +62,7 @@ static NSString *cellReuseIdentifier = @"SearchResultsTableView_CellId";
   [self.searchHistory addEntryToHistory:@"London"];
   [self.searchHistory addEntryToHistory:@"Kiev"];
   [self.searchHistory addEntryToHistory:@"Харьков"];
+#endif
   
   self.displayMode = displayHistory;
 }
