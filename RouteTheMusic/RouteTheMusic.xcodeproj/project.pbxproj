@@ -46,7 +46,6 @@
 		22201F62167BEF610059BE4F /* InfoPlist.strings in Resources */ = {isa = PBXBuildFile; fileRef = 22201F60167BEF610059BE4F /* InfoPlist.strings */; };
 		22201F65167BEF610059BE4F /* RouteTheMusicTests.m in Sources */ = {isa = PBXBuildFile; fileRef = 22201F64167BEF610059BE4F /* RouteTheMusicTests.m */; };
 		2232C05B16B2D80B00746D4B /* CESearchHistoryDataSource.m in Sources */ = {isa = PBXBuildFile; fileRef = 2232C05916B2D80B00746D4B /* CESearchHistoryDataSource.m */; };
-		2232C05C16B2D9E200746D4B /* CESearchHistoryDataSource.m in Sources */ = {isa = PBXBuildFile; fileRef = 2232C05916B2D80B00746D4B /* CESearchHistoryDataSource.m */; };
 		2232C05F16B3D73800746D4B /* NKCloudMadeGeocoder.m in Sources */ = {isa = PBXBuildFile; fileRef = 2232C05E16B3D73800746D4B /* NKCloudMadeGeocoder.m */; };
 		2232C06016B3D73800746D4B /* NKCloudMadeGeocoder.m in Sources */ = {isa = PBXBuildFile; fileRef = 2232C05E16B3D73800746D4B /* NKCloudMadeGeocoder.m */; };
 		2232C07116B3FC2200746D4B /* NKMapLocationButton.m in Sources */ = {isa = PBXBuildFile; fileRef = 2232C07016B3FC2200746D4B /* NKMapLocationButton.m */; };
@@ -69,8 +68,14 @@
 		2232C0A316B4094100746D4B /* Default-568h@2x.png in Resources */ = {isa = PBXBuildFile; fileRef = 2275988D167BFC9100748EC1 /* Default-568h@2x.png */; };
 		2232C0A416B4094100746D4B /* Default.png in Resources */ = {isa = PBXBuildFile; fileRef = 2275988E167BFC9100748EC1 /* Default.png */; };
 		2232C0A516B4094100746D4B /* Default@2x.png in Resources */ = {isa = PBXBuildFile; fileRef = 2275988F167BFC9100748EC1 /* Default@2x.png */; };
-		2232C0A816B5459100746D4B /* CESmallButton.m in Sources */ = {isa = PBXBuildFile; fileRef = 2232C0A716B5459100746D4B /* CESmallButton.m */; };
 		2232C0A916B5459100746D4B /* CESmallButton.m in Sources */ = {isa = PBXBuildFile; fileRef = 2232C0A716B5459100746D4B /* CESmallButton.m */; };
+		2232C0AB16B5D19300746D4B /* CEOperators.mm in Sources */ = {isa = PBXBuildFile; fileRef = 22FF7C5016A9DEAF00780033 /* CEOperators.mm */; };
+		2232C0AC16B5D19300746D4B /* UIImage+AllDevices.m in Sources */ = {isa = PBXBuildFile; fileRef = 22F884B5169D632A0062431E /* UIImage+AllDevices.m */; };
+		2232C0AD16B5D19300746D4B /* CESmallButton.m in Sources */ = {isa = PBXBuildFile; fileRef = 2232C0A716B5459100746D4B /* CESmallButton.m */; };
+		2232C0AE16B5D19300746D4B /* CoreExtensions.m in Sources */ = {isa = PBXBuildFile; fileRef = 22F88492169D62D80062431E /* CoreExtensions.m */; };
+		2232C0AF16B5D19300746D4B /* CEStandardPaths.m in Sources */ = {isa = PBXBuildFile; fileRef = 223A159016AE075D00768794 /* CEStandardPaths.m */; };
+		2232C0B016B5D19300746D4B /* CESearchHistoryDataSource.m in Sources */ = {isa = PBXBuildFile; fileRef = 2232C05916B2D80B00746D4B /* CESearchHistoryDataSource.m */; };
+		2232C0B116B5D19300746D4B /* CoreExtensions.m in Sources */ = {isa = PBXBuildFile; fileRef = 22F88492169D62D80062431E /* CoreExtensions.m */; };
 		223A156D16AB69E900768794 /* NKUserLocation.m in Sources */ = {isa = PBXBuildFile; fileRef = 223A156C16AB69E900768794 /* NKUserLocation.m */; };
 		223A156E16AB69E900768794 /* NKUserLocation.m in Sources */ = {isa = PBXBuildFile; fileRef = 223A156C16AB69E900768794 /* NKUserLocation.m */; };
 		223A157316AB6C7800768794 /* NKMapKitFactory.m in Sources */ = {isa = PBXBuildFile; fileRef = 223A157216AB6C7800768794 /* NKMapKitFactory.m */; };
@@ -81,7 +86,6 @@
 		223A158316AB70B800768794 /* NKFactory.m in Sources */ = {isa = PBXBuildFile; fileRef = 223A158116AB70B800768794 /* NKFactory.m */; };
 		223A158616AB953C00768794 /* NKGoogleMapsFactory.m in Sources */ = {isa = PBXBuildFile; fileRef = 223A158516AB953B00768794 /* NKGoogleMapsFactory.m */; };
 		223A158716AB953C00768794 /* NKGoogleMapsFactory.m in Sources */ = {isa = PBXBuildFile; fileRef = 223A158516AB953B00768794 /* NKGoogleMapsFactory.m */; };
-		223A159116AE075D00768794 /* CEStandardPaths.m in Sources */ = {isa = PBXBuildFile; fileRef = 223A159016AE075D00768794 /* CEStandardPaths.m */; };
 		223A159216AE075D00768794 /* CEStandardPaths.m in Sources */ = {isa = PBXBuildFile; fileRef = 223A159016AE075D00768794 /* CEStandardPaths.m */; };
 		22512771169D740A006497FE /* Ball.png in Resources */ = {isa = PBXBuildFile; fileRef = 2251276A169D740A006497FE /* Ball.png */; };
 		22512773169D740A006497FE /* Bubble.png in Resources */ = {isa = PBXBuildFile; fileRef = 2251276C169D740A006497FE /* Bubble.png */; };
@@ -133,16 +137,13 @@
 		22EF61B816898CF300C35C88 /* RTMCurrentLocation.m in Sources */ = {isa = PBXBuildFile; fileRef = 22EF61B416898CF300C35C88 /* RTMCurrentLocation.m */; };
 		22EF61BD16898E6A00C35C88 /* libLibGeocoding.a in Frameworks */ = {isa = PBXBuildFile; fileRef = 22EF618B16898C0000C35C88 /* libLibGeocoding.a */; };
 		22F8848C169D62D80062431E /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 22201F27167BEF610059BE4F /* Foundation.framework */; };
-		22F88493169D62D80062431E /* CoreExtensions.m in Sources */ = {isa = PBXBuildFile; fileRef = 22F88492169D62D80062431E /* CoreExtensions.m */; };
 		22F8849A169D62D80062431E /* SenTestingKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 22201F57167BEF610059BE4F /* SenTestingKit.framework */; };
 		22F8849B169D62D80062431E /* UIKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 22201F25167BEF610059BE4F /* UIKit.framework */; };
 		22F8849C169D62D80062431E /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 22201F27167BEF610059BE4F /* Foundation.framework */; };
 		22F8849F169D62D80062431E /* libCoreExtensions.a in Frameworks */ = {isa = PBXBuildFile; fileRef = 22F8848B169D62D80062431E /* libCoreExtensions.a */; };
 		22F884A5169D62D80062431E /* InfoPlist.strings in Resources */ = {isa = PBXBuildFile; fileRef = 22F884A3169D62D80062431E /* InfoPlist.strings */; };
 		22F884A8169D62D80062431E /* CoreExtensionsTests.mm in Sources */ = {isa = PBXBuildFile; fileRef = 22F884A7169D62D80062431E /* CoreExtensionsTests.mm */; };
-		22F884B6169D632A0062431E /* UIImage+AllDevices.m in Sources */ = {isa = PBXBuildFile; fileRef = 22F884B5169D632A0062431E /* UIImage+AllDevices.m */; };
 		22F884B7169D632A0062431E /* UIImage+AllDevices.m in Sources */ = {isa = PBXBuildFile; fileRef = 22F884B5169D632A0062431E /* UIImage+AllDevices.m */; };
-		22FF7C5216A9DEAF00780033 /* CEOperators.mm in Sources */ = {isa = PBXBuildFile; fileRef = 22FF7C5016A9DEAF00780033 /* CEOperators.mm */; };
 		22FF7C5316A9DEAF00780033 /* CEOperators.mm in Sources */ = {isa = PBXBuildFile; fileRef = 22FF7C5016A9DEAF00780033 /* CEOperators.mm */; };
 		22FF7C5416AA398500780033 /* MapKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 2217331816A3644A000C816E /* MapKit.framework */; };
 		22FF7C5616AA399900780033 /* CoreLocation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 22759876167BF21800748EC1 /* CoreLocation.framework */; };
@@ -1255,12 +1256,12 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				2232C05C16B2D9E200746D4B /* CESearchHistoryDataSource.m in Sources */,
-				22F88493169D62D80062431E /* CoreExtensions.m in Sources */,
-				22F884B6169D632A0062431E /* UIImage+AllDevices.m in Sources */,
-				22FF7C5216A9DEAF00780033 /* CEOperators.mm in Sources */,
-				223A159116AE075D00768794 /* CEStandardPaths.m in Sources */,
-				2232C0A816B5459100746D4B /* CESmallButton.m in Sources */,
+				2232C0AB16B5D19300746D4B /* CEOperators.mm in Sources */,
+				2232C0AC16B5D19300746D4B /* UIImage+AllDevices.m in Sources */,
+				2232C0AD16B5D19300746D4B /* CESmallButton.m in Sources */,
+				2232C0AE16B5D19300746D4B /* CoreExtensions.m in Sources */,
+				2232C0AF16B5D19300746D4B /* CEStandardPaths.m in Sources */,
+				2232C0B016B5D19300746D4B /* CESearchHistoryDataSource.m in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -1274,6 +1275,7 @@
 				223A159216AE075D00768794 /* CEStandardPaths.m in Sources */,
 				2232C05B16B2D80B00746D4B /* CESearchHistoryDataSource.m in Sources */,
 				2232C0A916B5459100746D4B /* CESmallButton.m in Sources */,
+				2232C0B116B5D19300746D4B /* CoreExtensions.m in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
