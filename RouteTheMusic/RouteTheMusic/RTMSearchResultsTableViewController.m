@@ -65,14 +65,18 @@ static NSString *cellReuseIdentifier = @"SearchResultsTableView_CellId";
 #endif
   
   self.displayMode = displayHistory;
-}
-
-- (void)viewDidLoad
-{
-  [super viewDidLoad];
   
   self.clearsSelectionOnViewWillAppear = YES;
   self.navigationItem.rightBarButtonItem = self.editButtonItem;
+  
+  //HACK: this is the hack to workaround ugly "transition" of the searchDisplayController's tableView from left upper corner  when it is getting activated programatically for the first time. This "transition" doesn't happen when when search bar is activated via the user's touch.
+  self.searchDisplayController.active = YES;
+  self.searchDisplayController.active = NO;
+}
+
+- (void)scrollTableViewToHideSearchBar
+{
+  [self.tableView scrollToRowAtIndexPath:[NSIndexPath indexPathForRow:0 inSection:0] atScrollPosition:UITableViewScrollPositionTop animated:NO];
 }
 
 - (void)didReceiveMemoryWarning
@@ -324,9 +328,15 @@ static NSString *cellReuseIdentifier = @"SearchResultsTableView_CellId";
 
 - (void)tableView:(UITableView *)tableView didSelectRowAtIndexPath:(NSIndexPath *)indexPath
 {
-  if (self.displayMode == displayHistory) {
+  if (self.displayMode == displayHistory)
+  {
+    BOOL wasActive = self.searchDisplayController.isActive;
+    [self.searchDisplayController setActive:YES animated:YES];
     self.searchBar.text = [self.searchHistory historyEntryAtIndex:indexPath.row];
-    [self.searchBar becomeFirstResponder];
+    
+    if ( ! wasActive) {
+      [self.searchBar becomeFirstResponder];
+    }
     return;
   }
   
