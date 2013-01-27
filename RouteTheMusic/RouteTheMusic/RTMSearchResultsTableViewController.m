@@ -12,6 +12,7 @@
 #import <CoreLocation/CLPlacemark.h>
 #import <AddressBookUI/AddressBookUI.h>
 #import "RTMGeocoder.h"
+#import "CECompareMacro.h"
 
 @interface RTMSearchResultsTableViewController ()
 
@@ -98,6 +99,29 @@ static NSString *cellReuseIdentifier = @"SearchResultsTableView_CellId";
   }
   
   return _searchHistory;
+}
+
+-(void) setFoundPlacemarks:(NSArray *)newValue
+{
+  if (_foundPlacemarks != newValue)
+  {
+    CLLocation* currentLocation = self.currentLocation.location;
+    _foundPlacemarks = [newValue sortedArrayWithOptions:NSSortConcurrent
+                                        usingComparator:^NSComparisonResult(CLPlacemark* lhs, CLPlacemark* rhs) {
+      CGFloat lhsDistance = [currentLocation distanceFromLocation:lhs.location];
+      CGFloat rhsDistance = [currentLocation distanceFromLocation:rhs.location];
+      if (FLOAT_EQUAL(lhsDistance, rhsDistance, 0.001))//1 metter precision
+      {
+        return NSOrderedSame;
+      }
+      else if (lhsDistance < rhsDistance)
+      {
+        return NSOrderedAscending;
+      }
+      
+      return NSOrderedDescending;
+    }];
+  }
 }
 
 -(void) setDisplayMode:(enum DisplayMode)newValue
