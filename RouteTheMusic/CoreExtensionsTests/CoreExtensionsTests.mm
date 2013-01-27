@@ -7,7 +7,7 @@
 //
 
 #import "CoreExtensionsTests.h"
-#import "CoreExtensionsOperators.h"
+#import "CEOperators.h"
 
 @implementation CoreExtensionsTests
 {

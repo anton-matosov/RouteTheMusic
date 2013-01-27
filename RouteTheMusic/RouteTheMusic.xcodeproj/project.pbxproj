@@ -124,6 +124,10 @@
 		22C5B61E16B5DA9100F8AD3F /* AddressBookUI.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 22EF616A1683EDAB00C35C88 /* AddressBookUI.framework */; };
 		22C5B61F16B5DA9A00F8AD3F /* AddressBookUI.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 22EF616A1683EDAB00C35C88 /* AddressBookUI.framework */; };
 		22C5B62016B5DAA500F8AD3F /* AddressBookUI.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 22EF616A1683EDAB00C35C88 /* AddressBookUI.framework */; };
+		22C5B62116B5E2C400F8AD3F /* libCoreExtensions.a in Frameworks */ = {isa = PBXBuildFile; fileRef = 22F8848B169D62D80062431E /* libCoreExtensions.a */; };
+		22C5B62216B5E2D700F8AD3F /* CoreLocation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 22759876167BF21800748EC1 /* CoreLocation.framework */; };
+		22C5B62416B5E30400F8AD3F /* CoreGraphics.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 22201F29167BEF610059BE4F /* CoreGraphics.framework */; };
+		22C5B62516B5E33400F8AD3F /* CoreGraphics.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 22201F29167BEF610059BE4F /* CoreGraphics.framework */; };
 		22EF6143168235ED00C35C88 /* RTMAutoHideController.m in Sources */ = {isa = PBXBuildFile; fileRef = 22EF6142168235ED00C35C88 /* RTMAutoHideController.m */; };
 		22EF6144168235ED00C35C88 /* RTMAutoHideController.m in Sources */ = {isa = PBXBuildFile; fileRef = 22EF6142168235ED00C35C88 /* RTMAutoHideController.m */; };
 		22EF614816827E6800C35C88 /* RTMSearchResultsTableViewController.m in Sources */ = {isa = PBXBuildFile; fileRef = 22EF614716827E6800C35C88 /* RTMSearchResultsTableViewController.m */; };
@@ -429,6 +433,9 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				22C5B62416B5E30400F8AD3F /* CoreGraphics.framework in Frameworks */,
+				22C5B62216B5E2D700F8AD3F /* CoreLocation.framework in Frameworks */,
+				22C5B62116B5E2C400F8AD3F /* libCoreExtensions.a in Frameworks */,
 				22FF7C5416AA398500780033 /* MapKit.framework in Frameworks */,
 				22948D7D16A5401D00AD8229 /* SenTestingKit.framework in Frameworks */,
 				22948D7E16A5401D00AD8229 /* UIKit.framework in Frameworks */,
@@ -476,6 +483,7 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				22C5B62516B5E33400F8AD3F /* CoreGraphics.framework in Frameworks */,
 				22F8849A169D62D80062431E /* SenTestingKit.framework in Frameworks */,
 				22F8849B169D62D80062431E /* UIKit.framework in Frameworks */,
 				22F8849C169D62D80062431E /* Foundation.framework in Frameworks */,

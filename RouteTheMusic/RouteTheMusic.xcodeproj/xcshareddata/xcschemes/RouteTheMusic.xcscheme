@@ -136,6 +136,36 @@
                ReferencedContainer = "container:RouteTheMusic.xcodeproj">
             </BuildableReference>
          </TestableReference>
+         <TestableReference
+            skipped = "NO">
+            <BuildableReference
+               BuildableIdentifier = "primary"
+               BlueprintIdentifier = "22F88498169D62D80062431E"
+               BuildableName = "CoreExtensionsTests.octest"
+               BlueprintName = "CoreExtensionsTests"
+               ReferencedContainer = "container:RouteTheMusic.xcodeproj">
+            </BuildableReference>
+         </TestableReference>
+         <TestableReference
+            skipped = "NO">
+            <BuildableReference
+               BuildableIdentifier = "primary"
+               BlueprintIdentifier = "22EF619816898C0100C35C88"
+               BuildableName = "LibGeocodingTests.octest"
+               BlueprintName = "LibGeocodingTests"
+               ReferencedContainer = "container:RouteTheMusic.xcodeproj">
+            </BuildableReference>
+         </TestableReference>
+         <TestableReference
+            skipped = "NO">
+            <BuildableReference
+               BuildableIdentifier = "primary"
+               BlueprintIdentifier = "22948D7B16A5401D00AD8229"
+               BuildableName = "NavigationKitTests.octest"
+               BlueprintName = "NavigationKitTests"
+               ReferencedContainer = "container:RouteTheMusic.xcodeproj">
+            </BuildableReference>
+         </TestableReference>
       </Testables>
       <MacroExpansion>
          <BuildableReference
