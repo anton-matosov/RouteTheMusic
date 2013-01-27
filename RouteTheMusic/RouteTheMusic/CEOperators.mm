@@ -7,10 +7,7 @@
 
 #include "CEOperators.h"
 #include <math.h>
-
-#define FLOAT_EQUAL(__lhs, __rhs, epsilon) (fabs((__lhs) - (__rhs)) < epsilon)
-
-#define COORD_EQUAL(__lhs, __rhs) FLOAT_EQUAL(__lhs, __rhs, DBL_EPSILON)
+#include "CECompareMacro.h"
 
 bool operator==(const CLLocationCoordinate2D& lhs, const CLLocationCoordinate2D& rhs)
 {

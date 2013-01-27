@@ -290,6 +290,7 @@
 		2232C07616B4068600746D4B /* LocationButtonHighlight@2x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "LocationButtonHighlight@2x.png"; sourceTree = "<group>"; };
 		2232C0A616B5459100746D4B /* CESmallButton.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = CESmallButton.h; sourceTree = "<group>"; };
 		2232C0A716B5459100746D4B /* CESmallButton.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = CESmallButton.m; sourceTree = "<group>"; };
+		2232C0AA16B5541A00746D4B /* CECompareMacro.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = CECompareMacro.h; sourceTree = "<group>"; };
 		223A156B16AB69E900768794 /* NKUserLocation.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = NKUserLocation.h; sourceTree = "<group>"; };
 		223A156C16AB69E900768794 /* NKUserLocation.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = NKUserLocation.m; sourceTree = "<group>"; };
 		223A156F16AB6AA700768794 /* NKUserLocationProtocol.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = NKUserLocationProtocol.h; sourceTree = "<group>"; };
@@ -794,6 +795,7 @@
 		22F8848D169D62D80062431E /* CoreExtensions */ = {
 			isa = PBXGroup;
 			children = (
+				2232C0AA16B5541A00746D4B /* CECompareMacro.h */,
 				22FF7C5116A9DEAF00780033 /* CEOperators.h */,
 				22FF7C5016A9DEAF00780033 /* CEOperators.mm */,
 				22F884B4169D632A0062431E /* UIImage+AllDevices.h */,
