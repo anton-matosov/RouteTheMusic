@@ -87,7 +87,6 @@
 {
   [super viewDidLoad];
   (void)self.currentLocation; //initialize ASAP to get current location
-  self.autoHideController.animatedView = self.searchBar;
   self.tabBarController.delegate = self;
   
   self.routeTracer.route.delegate = self;

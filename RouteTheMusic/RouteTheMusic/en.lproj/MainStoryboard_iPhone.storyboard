@@ -220,7 +220,6 @@
                 <relationship kind="outlet" name="currentLocation" candidateClass="RTMCurrentLocation"/>
                 <relationship kind="outlet" name="debugPanelText" candidateClass="UITextView"/>
                 <relationship kind="outlet" name="mapView" candidateClass="NKMapView"/>
-                <relationship kind="outlet" name="searchBar" candidateClass="UISearchBar"/>
             </relationships>
         </class>
         <class className="RTMSearchResultCell" superclassName="UITableViewCell">

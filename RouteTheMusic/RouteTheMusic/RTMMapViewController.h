@@ -16,7 +16,6 @@
 @interface RTMMapViewController : UIViewController<UITabBarControllerDelegate, RTMMapDelegate>
 
 @property (weak, nonatomic) IBOutlet NKMapView* mapView;
-@property (weak, nonatomic) IBOutlet UISearchBar *searchBar;
 
 @property (strong, nonatomic) IBOutlet RTMCurrentLocation* currentLocation;
 @property (weak, nonatomic) IBOutlet UITextView *debugPanelText;
