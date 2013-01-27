@@ -117,13 +117,19 @@
 		22948D9B16A628CF00AD8229 /* NKMapViewMapKit.m in Sources */ = {isa = PBXBuildFile; fileRef = 22948D9916A628CF00AD8229 /* NKMapViewMapKit.m */; };
 		22948D9C16A8D5C800AD8229 /* libNavigationKit.a in Frameworks */ = {isa = PBXBuildFile; fileRef = 22948D6E16A5401D00AD8229 /* libNavigationKit.a */; };
 		22948D9D16A8D5CD00AD8229 /* libCoreExtensions.a in Frameworks */ = {isa = PBXBuildFile; fileRef = 22F8848B169D62D80062431E /* libCoreExtensions.a */; };
+		22C5B61616B5D9F800F8AD3F /* libCoreExtensions.a in Frameworks */ = {isa = PBXBuildFile; fileRef = 22F8848B169D62D80062431E /* libCoreExtensions.a */; };
+		22C5B61716B5D9F800F8AD3F /* libNavigationKit.a in Frameworks */ = {isa = PBXBuildFile; fileRef = 22948D6E16A5401D00AD8229 /* libNavigationKit.a */; };
+		22C5B61816B5D9FD00F8AD3F /* MapKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 2217331816A3644A000C816E /* MapKit.framework */; };
+		22C5B61B16B5DA2400F8AD3F /* MapKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 2217331816A3644A000C816E /* MapKit.framework */; };
+		22C5B61E16B5DA9100F8AD3F /* AddressBookUI.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 22EF616A1683EDAB00C35C88 /* AddressBookUI.framework */; };
+		22C5B61F16B5DA9A00F8AD3F /* AddressBookUI.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 22EF616A1683EDAB00C35C88 /* AddressBookUI.framework */; };
+		22C5B62016B5DAA500F8AD3F /* AddressBookUI.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 22EF616A1683EDAB00C35C88 /* AddressBookUI.framework */; };
 		22EF6143168235ED00C35C88 /* RTMAutoHideController.m in Sources */ = {isa = PBXBuildFile; fileRef = 22EF6142168235ED00C35C88 /* RTMAutoHideController.m */; };
 		22EF6144168235ED00C35C88 /* RTMAutoHideController.m in Sources */ = {isa = PBXBuildFile; fileRef = 22EF6142168235ED00C35C88 /* RTMAutoHideController.m */; };
 		22EF614816827E6800C35C88 /* RTMSearchResultsTableViewController.m in Sources */ = {isa = PBXBuildFile; fileRef = 22EF614716827E6800C35C88 /* RTMSearchResultsTableViewController.m */; };
 		22EF614916827E6800C35C88 /* RTMSearchResultsTableViewController.m in Sources */ = {isa = PBXBuildFile; fileRef = 22EF614716827E6800C35C88 /* RTMSearchResultsTableViewController.m */; };
 		22EF615B1683D34C00C35C88 /* RTMSearchResultCell.m in Sources */ = {isa = PBXBuildFile; fileRef = 22EF615A1683D34C00C35C88 /* RTMSearchResultCell.m */; };
 		22EF615C1683D34C00C35C88 /* RTMSearchResultCell.m in Sources */ = {isa = PBXBuildFile; fileRef = 22EF615A1683D34C00C35C88 /* RTMSearchResultCell.m */; };
-		22EF616B1683EDAB00C35C88 /* AddressBookUI.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 22EF616A1683EDAB00C35C88 /* AddressBookUI.framework */; };
 		22EF618C16898C0000C35C88 /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 22201F27167BEF610059BE4F /* Foundation.framework */; };
 		22EF619A16898C0100C35C88 /* SenTestingKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 22201F57167BEF610059BE4F /* SenTestingKit.framework */; };
 		22EF619B16898C0100C35C88 /* UIKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 22201F25167BEF610059BE4F /* UIKit.framework */; };
@@ -151,12 +157,6 @@
 		22FF7C5816AA39EF00780033 /* libCloudMadeApi.a in Frameworks */ = {isa = PBXBuildFile; fileRef = 2275987D167BF49600748EC1 /* libCloudMadeApi.a */; };
 		22FF7C5916AA39EF00780033 /* libProj4.a in Frameworks */ = {isa = PBXBuildFile; fileRef = 22759880167BF4EA00748EC1 /* libProj4.a */; };
 		22FF7C5A16AA39EF00780033 /* libMapView.a in Frameworks */ = {isa = PBXBuildFile; fileRef = 22759883167BF4F700748EC1 /* libMapView.a */; };
-		22FF7C5C16AA3A1400780033 /* libsqlite3.dylib in Frameworks */ = {isa = PBXBuildFile; fileRef = 22FF7C5B16AA3A1400780033 /* libsqlite3.dylib */; };
-		22FF7C5E16AA3A1B00780033 /* libstdc++.dylib in Frameworks */ = {isa = PBXBuildFile; fileRef = 22FF7C5D16AA3A1B00780033 /* libstdc++.dylib */; };
-		22FF7C5F16AA3A2300780033 /* CoreLocation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 22759876167BF21800748EC1 /* CoreLocation.framework */; };
-		22FF7C6016AA3A3200780033 /* libCloudMadeApi.a in Frameworks */ = {isa = PBXBuildFile; fileRef = 2275987D167BF49600748EC1 /* libCloudMadeApi.a */; };
-		22FF7C6116AA3A3200780033 /* libProj4.a in Frameworks */ = {isa = PBXBuildFile; fileRef = 22759880167BF4EA00748EC1 /* libProj4.a */; };
-		22FF7C6216AA3A3200780033 /* libMapView.a in Frameworks */ = {isa = PBXBuildFile; fileRef = 22759883167BF4F700748EC1 /* libMapView.a */; };
 		22FF7C6316AA3A7200780033 /* libCoreExtensions.a in Frameworks */ = {isa = PBXBuildFile; fileRef = 22F8848B169D62D80062431E /* libCoreExtensions.a */; };
 		22FF7C6416AA3A7200780033 /* libLibGeocoding.a in Frameworks */ = {isa = PBXBuildFile; fileRef = 22EF618B16898C0000C35C88 /* libLibGeocoding.a */; };
 		22FF7C6516AA3A7200780033 /* libNavigationKit.a in Frameworks */ = {isa = PBXBuildFile; fileRef = 22948D6E16A5401D00AD8229 /* libNavigationKit.a */; };
@@ -384,11 +384,11 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				22C5B61F16B5DA9A00F8AD3F /* AddressBookUI.framework in Frameworks */,
 				22948D9D16A8D5CD00AD8229 /* libCoreExtensions.a in Frameworks */,
 				22948D9C16A8D5C800AD8229 /* libNavigationKit.a in Frameworks */,
 				2217331916A3644A000C816E /* MapKit.framework in Frameworks */,
 				22EF61BD16898E6A00C35C88 /* libLibGeocoding.a in Frameworks */,
-				22EF616B1683EDAB00C35C88 /* AddressBookUI.framework in Frameworks */,
 				22759877167BF21800748EC1 /* CoreLocation.framework in Frameworks */,
 				22759874167BF21300748EC1 /* QuartzCore.framework in Frameworks */,
 				22201F26167BEF610059BE4F /* UIKit.framework in Frameworks */,
@@ -403,6 +403,8 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				22C5B62016B5DAA500F8AD3F /* AddressBookUI.framework in Frameworks */,
+				22C5B61B16B5DA2400F8AD3F /* MapKit.framework in Frameworks */,
 				22FF7C6316AA3A7200780033 /* libCoreExtensions.a in Frameworks */,
 				22FF7C6416AA3A7200780033 /* libLibGeocoding.a in Frameworks */,
 				22FF7C6516AA3A7200780033 /* libNavigationKit.a in Frameworks */,
@@ -439,12 +441,6 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				22FF7C6016AA3A3200780033 /* libCloudMadeApi.a in Frameworks */,
-				22FF7C6116AA3A3200780033 /* libProj4.a in Frameworks */,
-				22FF7C6216AA3A3200780033 /* libMapView.a in Frameworks */,
-				22FF7C5F16AA3A2300780033 /* CoreLocation.framework in Frameworks */,
-				22FF7C5E16AA3A1B00780033 /* libstdc++.dylib in Frameworks */,
-				22FF7C5C16AA3A1400780033 /* libsqlite3.dylib in Frameworks */,
 				22EF618C16898C0000C35C88 /* Foundation.framework in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
@@ -453,6 +449,10 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				22C5B61E16B5DA9100F8AD3F /* AddressBookUI.framework in Frameworks */,
+				22C5B61816B5D9FD00F8AD3F /* MapKit.framework in Frameworks */,
+				22C5B61616B5D9F800F8AD3F /* libCoreExtensions.a in Frameworks */,
+				22C5B61716B5D9F800F8AD3F /* libNavigationKit.a in Frameworks */,
 				22FF7C5816AA39EF00780033 /* libCloudMadeApi.a in Frameworks */,
 				22FF7C5916AA39EF00780033 /* libProj4.a in Frameworks */,
 				22FF7C5A16AA39EF00780033 /* libMapView.a in Frameworks */,
