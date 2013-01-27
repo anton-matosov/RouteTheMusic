@@ -222,34 +222,47 @@ static NSString *cellReuseIdentifier = @"SearchResultsTableView_CellId";
   RTMSearchResultCell *cell = [self.tableView dequeueReusableCellWithIdentifier:cellReuseIdentifier];
   
   CLPlacemark* placemark = [self.foundPlacemarks objectAtIndex:indexPath.row];
-  [self formatLocationAddress2:placemark forTableCell:cell];
+  [self formatLocationAddress:placemark forTableCell:cell];
   
   return cell;
-}
-
--(void) formatLocationAddress2:(CLPlacemark*)placemark forTableCell:(RTMSearchResultCell*) cell
-{
-  CLLocationDistance distance = [self.currentLocation.location distanceFromLocation:placemark.location];
-  NSString* distanceString = [NSString stringWithFormat:@"%.1f km", distance / 1000];
-  
-  cell.name.text = ABCreateStringWithAddressDictionary(placemark.addressDictionary, YES);
-  cell.location.text = distanceString;
 }
 
 -(void) formatLocationAddress:(CLPlacemark*)placemark forTableCell:(RTMSearchResultCell*) cell
 {
   CLLocationDistance distance = [self.currentLocation.location distanceFromLocation:placemark.location];
   
-  NSString* address = [NSString stringWithFormat:@"%@ %@ %@ %@ %@", STR(placemark.thoroughfare), STR(placemark.locality), STR(placemark.postalCode), STR(placemark.subLocality), STR(placemark.country)];
+  NSLog(@"%@", placemark.addressDictionary);
+  
+  NSString* address = [self formatLocationAddress:placemark];
   NSString* distanceString = [NSString stringWithFormat:@"%.1f km", distance / 1000];
   
-  if ([placemark.name length] == 0) {
+  cell.distance.text = distanceString;
+  cell.location.text = address;
+  
+  if ([placemark.areasOfInterest count] == 0) {
     cell.name.text = address;
-    cell.location.text = distanceString;
   } else {
-    cell.name.text = placemark.name;
-    cell.location.text = [NSString stringWithFormat:@"%@. %@", distanceString, address];
+    cell.name.text = [placemark.areasOfInterest objectAtIndex:0];
   }
+}
+
+
+-(NSString*) formatLocationAddress:(CLPlacemark*)placemark
+{
+#if 1
+  return ABCreateStringWithAddressDictionary(placemark.addressDictionary, YES);
+#else
+  NSMutableString* addressString = [NSMutableString new];
+  
+  if (placemark.thoroughfare)     { [addressString appendFormat:@"%@ ", placemark.thoroughfare]; }
+  if (placemark.subThoroughfare)  { [addressString appendFormat:@"%@\n", placemark.subThoroughfare]; }
+  if (placemark.locality)         { [addressString appendFormat:@"%@ ", placemark.administrativeArea]; }
+  if (placemark.postalCode)       { [addressString appendFormat:@"%@ ", placemark.postalCode]; }
+  if (placemark.subLocality)      { [addressString appendFormat:@"%@ ", placemark.subLocality]; }
+  if (placemark.country)          { [addressString appendFormat:@"%@ ", placemark.country]; }
+  
+  return addressString;
+#endif
 }
 
 - (CGFloat)tableView:(UITableView *)tableView heightForRowAtIndexPath:(NSIndexPath *)indexPath
@@ -308,7 +321,7 @@ static NSString *cellReuseIdentifier = @"SearchResultsTableView_CellId";
   
   
   CLPlacemark* placemark  = [self.foundPlacemarks objectAtIndex:indexPath.row];
-  [self.delegate addPinAtLocation:placemark.location.coordinate withName:placemark.name];
+  [self.delegate addPinAtLocation:placemark.location.coordinate withName:[self formatLocationAddress:placemark]];
   self.tabBarController.selectedViewController = self.delegate;
   [self.delegate centerMapOnLocation:placemark.location.coordinate];
 }
