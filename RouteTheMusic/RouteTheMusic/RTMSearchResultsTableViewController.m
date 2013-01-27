@@ -16,7 +16,7 @@
 
 @interface RTMSearchResultsTableViewController ()
 
-enum DisplayMode {displayHistory, displaySearchResults};
+enum DisplayMode {displayUninitialized, displayHistory, displaySearchResults};
 
 @property (nonatomic) enum DisplayMode displayMode;
 @property (strong, nonatomic) CESearchHistoryDataSource* searchHistory;
@@ -47,13 +47,22 @@ static NSString *cellReuseIdentifier = @"SearchResultsTableView_CellId";
 
 -(void)doInit
 {
-  self.displayMode = displayHistory;
-  
   for (id viewController in self.tabBarController.viewControllers) {
     if ([viewController respondsToSelector:@selector(addPinAtLocation:withName:)]) {
       self.delegate = viewController;
     }
   }
+  
+  [self.searchHistory addEntryToHistory:@"Apple"];
+  [self.searchHistory addEntryToHistory:@"Google"];
+  [self.searchHistory addEntryToHistory:@"ул ленина 42 харьков"];
+  [self.searchHistory addEntryToHistory:@"1 Infinite Loop"];
+  [self.searchHistory addEntryToHistory:@"New York"];
+  [self.searchHistory addEntryToHistory:@"London"];
+  [self.searchHistory addEntryToHistory:@"Kiev"];
+  [self.searchHistory addEntryToHistory:@"Харьков"];
+  
+  self.displayMode = displayHistory;
 }
 
 - (void)viewDidLoad
