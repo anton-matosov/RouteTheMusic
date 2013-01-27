@@ -7,7 +7,7 @@
       buildImplicitDependencies = "YES">
       <BuildActionEntries>
          <BuildActionEntry
-            buildForTesting = "YES"
+            buildForTesting = "NO"
             buildForRunning = "YES"
             buildForProfiling = "YES"
             buildForArchiving = "YES"
@@ -35,9 +35,9 @@
             </BuildableReference>
          </BuildActionEntry>
          <BuildActionEntry
-            buildForTesting = "YES"
+            buildForTesting = "NO"
             buildForRunning = "NO"
-            buildForProfiling = "NO"
+            buildForProfiling = "YES"
             buildForArchiving = "NO"
             buildForAnalyzing = "YES">
             <BuildableReference
@@ -59,6 +59,62 @@
                BlueprintIdentifier = "22EF619816898C0100C35C88"
                BuildableName = "LibGeocodingTests.octest"
                BlueprintName = "LibGeocodingTests"
+               ReferencedContainer = "container:RouteTheMusic.xcodeproj">
+            </BuildableReference>
+         </BuildActionEntry>
+         <BuildActionEntry
+            buildForTesting = "NO"
+            buildForRunning = "NO"
+            buildForProfiling = "YES"
+            buildForArchiving = "YES"
+            buildForAnalyzing = "YES">
+            <BuildableReference
+               BuildableIdentifier = "primary"
+               BlueprintIdentifier = "22F8848A169D62D70062431E"
+               BuildableName = "libCoreExtensions.a"
+               BlueprintName = "CoreExtensions"
+               ReferencedContainer = "container:RouteTheMusic.xcodeproj">
+            </BuildableReference>
+         </BuildActionEntry>
+         <BuildActionEntry
+            buildForTesting = "YES"
+            buildForRunning = "NO"
+            buildForProfiling = "NO"
+            buildForArchiving = "YES"
+            buildForAnalyzing = "YES">
+            <BuildableReference
+               BuildableIdentifier = "primary"
+               BlueprintIdentifier = "22F88498169D62D80062431E"
+               BuildableName = "CoreExtensionsTests.octest"
+               BlueprintName = "CoreExtensionsTests"
+               ReferencedContainer = "container:RouteTheMusic.xcodeproj">
+            </BuildableReference>
+         </BuildActionEntry>
+         <BuildActionEntry
+            buildForTesting = "NO"
+            buildForRunning = "NO"
+            buildForProfiling = "YES"
+            buildForArchiving = "YES"
+            buildForAnalyzing = "YES">
+            <BuildableReference
+               BuildableIdentifier = "primary"
+               BlueprintIdentifier = "22948D6D16A5401D00AD8229"
+               BuildableName = "libNavigationKit.a"
+               BlueprintName = "NavigationKit"
+               ReferencedContainer = "container:RouteTheMusic.xcodeproj">
+            </BuildableReference>
+         </BuildActionEntry>
+         <BuildActionEntry
+            buildForTesting = "YES"
+            buildForRunning = "NO"
+            buildForProfiling = "NO"
+            buildForArchiving = "YES"
+            buildForAnalyzing = "YES">
+            <BuildableReference
+               BuildableIdentifier = "primary"
+               BlueprintIdentifier = "22948D7B16A5401D00AD8229"
+               BuildableName = "NavigationKitTests.octest"
+               BlueprintName = "NavigationKitTests"
                ReferencedContainer = "container:RouteTheMusic.xcodeproj">
             </BuildableReference>
          </BuildActionEntry>
