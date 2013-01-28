@@ -10,15 +10,31 @@
 
 @implementation CESmallButton
 
+const CGFloat appleRecomendedButtonSize = 44.f;
+
+- (void)awakeFromNib
+{
+  [super awakeFromNib];
+  [self autoInitEdgeInsets];
+}
+
+- (id)initWithFrame:(CGRect)frame
+{
+  self = [super initWithFrame:frame];
+  if (self)
+  {
+    [self autoInitEdgeInsets];
+  }
+  return self;
+}
+
+- (void)autoInitEdgeInsets
+{
+  [self setButtonTouchableSize:CGSizeMake(appleRecomendedButtonSize, appleRecomendedButtonSize)];
+}
+
 - (BOOL)pointInside:(CGPoint)point withEvent:(UIEvent *)event
 {
-  if( ! self.enabled
-     || self.hidden
-     || UIEdgeInsetsEqualToEdgeInsets(self.hitTestEdgeInsets, UIEdgeInsetsZero) )
-  {
-    return [super pointInside:point withEvent:event];
-  }
-  
   CGRect relativeFrame = self.bounds;
   CGRect hitFrame = UIEdgeInsetsInsetRect(relativeFrame, self.hitTestEdgeInsets);
   

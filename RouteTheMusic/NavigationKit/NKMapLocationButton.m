@@ -27,7 +27,6 @@ static NSString* userTrackingModeKeyPath = @"userTrackingMode";
   NSAssert(self.buttonType == UIButtonTypeCustom, @"Button type should be UIButtonTypeCustom");
  
   [self setTitle:@"" forState:UIControlStateNormal];
-  [self setButtonTouchableSize:CGSizeMake(44, 44)];
   [self setupStateImages];
   
   [self addTarget:self action:@selector(switchUserTrackingMode) forControlEvents:UIControlEventTouchUpInside];

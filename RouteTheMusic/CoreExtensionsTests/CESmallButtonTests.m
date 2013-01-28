@@ -12,27 +12,32 @@
 @implementation CESmallButtonTests
 
 CESmallButton* button;
-CGSize enlargedSize = {44, 44};
+
+CGRect defaultSmallSize = {0, 0, 22, 22};
+CGSize enlargedSize = {66, 66};
+CGFloat defaultInsets = -11;
+CGFloat enlargedInsets = -22;
+
 CGPoint pointInsideDefaultSize = {11, 11};
-CGPoint pointOutsideDefaultSize = {25, 25};
-CGPoint pointOutsideEnlargedSize = {50, 50};
+CGPoint pointOutsideDefaultSize = {45, 45};
+CGPoint pointOutsideEnlargedSize = {70, 70};
 
 - (void)setUp
 {
-  button = [[CESmallButton alloc] initWithFrame:CGRectMake(0, 0, 22, 22)];
+  button = [[CESmallButton alloc] initWithFrame:defaultSmallSize];
 }
 
 - (void) testSmallButtonDefaults
 {
-  STAssertTrue(UIEdgeInsetsEqualToEdgeInsets(button.hitTestEdgeInsets, UIEdgeInsetsZero), @"Default hitTestEdgeInsets should be nil");
+  STAssertTrue(UIEdgeInsetsEqualToEdgeInsets(button.hitTestEdgeInsets, [self makeSimetricEdgeInsetsWithEdge:defaultInsets]), @"Default hitTestEdgeInsets should be zero");
 }
 
 - (void) testSizeToEdgeInsets
 {
   [button setButtonTouchableSize:enlargedSize];
   
-  UIEdgeInsets expectedEdgeInsets = [self makeSimetricEdgeInsetsWithEdge:-11];
-  UIEdgeInsets unExpectedEdgeInsets = [self makeSimetricEdgeInsetsWithEdge:-1];
+  UIEdgeInsets expectedEdgeInsets = [self makeSimetricEdgeInsetsWithEdge:enlargedInsets];
+  UIEdgeInsets unExpectedEdgeInsets = [self makeSimetricEdgeInsetsWithEdge:-20];
   
   STAssertTrue(UIEdgeInsetsEqualToEdgeInsets(button.hitTestEdgeInsets, expectedEdgeInsets), @"hitTestEdgeInsets are not equal to expected");
   
