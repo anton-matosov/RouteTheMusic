@@ -128,6 +128,7 @@
 		22C5B62216B5E2D700F8AD3F /* CoreLocation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 22759876167BF21800748EC1 /* CoreLocation.framework */; };
 		22C5B62416B5E30400F8AD3F /* CoreGraphics.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 22201F29167BEF610059BE4F /* CoreGraphics.framework */; };
 		22C5B62516B5E33400F8AD3F /* CoreGraphics.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 22201F29167BEF610059BE4F /* CoreGraphics.framework */; };
+		22C5B62816B5FC2800F8AD3F /* CESmallButtonTests.m in Sources */ = {isa = PBXBuildFile; fileRef = 22C5B62716B5FC2800F8AD3F /* CESmallButtonTests.m */; };
 		22EF6143168235ED00C35C88 /* RTMAutoHideController.m in Sources */ = {isa = PBXBuildFile; fileRef = 22EF6142168235ED00C35C88 /* RTMAutoHideController.m */; };
 		22EF6144168235ED00C35C88 /* RTMAutoHideController.m in Sources */ = {isa = PBXBuildFile; fileRef = 22EF6142168235ED00C35C88 /* RTMAutoHideController.m */; };
 		22EF614816827E6800C35C88 /* RTMSearchResultsTableViewController.m in Sources */ = {isa = PBXBuildFile; fileRef = 22EF614716827E6800C35C88 /* RTMSearchResultsTableViewController.m */; };
@@ -347,6 +348,8 @@
 		22948D9816A628CF00AD8229 /* NKMapViewMapKit.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = NKMapViewMapKit.h; sourceTree = "<group>"; };
 		22948D9916A628CF00AD8229 /* NKMapViewMapKit.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = NKMapViewMapKit.m; sourceTree = "<group>"; };
 		22948D9E16A8D60B00AD8229 /* RTMCloudMadeConfig.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = RTMCloudMadeConfig.h; sourceTree = "<group>"; };
+		22C5B62616B5FC2800F8AD3F /* CESmallButtonTests.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = CESmallButtonTests.h; sourceTree = "<group>"; };
+		22C5B62716B5FC2800F8AD3F /* CESmallButtonTests.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = CESmallButtonTests.m; sourceTree = "<group>"; };
 		22EF6141168235ED00C35C88 /* RTMAutoHideController.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = RTMAutoHideController.h; sourceTree = "<group>"; };
 		22EF6142168235ED00C35C88 /* RTMAutoHideController.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = RTMAutoHideController.m; sourceTree = "<group>"; };
 		22EF614616827E6800C35C88 /* RTMSearchResultsTableViewController.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = RTMSearchResultsTableViewController.h; sourceTree = "<group>"; };
@@ -836,6 +839,8 @@
 				22F884A6169D62D80062431E /* CoreExtensionsTests.h */,
 				22F884A7169D62D80062431E /* CoreExtensionsTests.mm */,
 				22F884A1169D62D80062431E /* Supporting Files */,
+				22C5B62616B5FC2800F8AD3F /* CESmallButtonTests.h */,
+				22C5B62716B5FC2800F8AD3F /* CESmallButtonTests.m */,
 			);
 			path = CoreExtensionsTests;
 			sourceTree = "<group>";
@@ -1284,6 +1289,7 @@
 				2232C05B16B2D80B00746D4B /* CESearchHistoryDataSource.m in Sources */,
 				2232C0A916B5459100746D4B /* CESmallButton.m in Sources */,
 				2232C0B116B5D19300746D4B /* CoreExtensions.m in Sources */,
+				22C5B62816B5FC2800F8AD3F /* CESmallButtonTests.m in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
