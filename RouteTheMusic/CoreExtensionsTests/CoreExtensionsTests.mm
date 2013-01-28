@@ -8,6 +8,7 @@
 
 #import "CoreExtensionsTests.h"
 #import "CEOperators.h"
+#include "CECompareMacro.h"
 
 @implementation CoreExtensionsTests
 {
@@ -29,6 +30,12 @@
   // Tear-down code here.
   
   [super tearDown];
+}
+
+- (void)testEqualCoordinatesMacro
+{ 
+  STAssertTrue(COORD_EQUAL(coordinates.latitude, coordinates.latitude), @"Test COORD_EQUAL positive");
+  STAssertFalse(COORD_EQUAL(coordinates.latitude, coordinates.longitude), @"Test COORD_EQUAL negative");
 }
 
 - (void)testEqualCoordinatesOperator
