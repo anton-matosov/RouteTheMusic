@@ -40,4 +40,6 @@
 
 @property (nonatomic) MKUserTrackingMode userTrackingMode;
 
+@property (nonatomic) MKMapType mapType;
+
 @end

@@ -98,6 +98,7 @@
 -(void)viewDidLoad
 {
   [super viewDidLoad];
+  self.mapView.mapType = MKMapTypeHybrid;
   (void)self.currentLocation; //initialize ASAP to get current location
   
   self.locationButton.mapView = self.mapView.mapView;
