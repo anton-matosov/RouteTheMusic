@@ -10,10 +10,10 @@
 #import <UIKit/UITableView.h>
 
 
-@interface CESearchHistoryDataSource : NSObject<UITableViewDataSource>
+@interface CEStringListTableDataSource : NSObject<UITableViewDataSource>
 
--(NSString*) historyEntryAtIndex:(NSInteger) index;
--(void) addEntryToHistory:(NSString*) historyEntry;
--(void) filterHistoryByMask:(NSString*) mask;
+-(NSString*) stringAtIndex:(NSInteger) index;
+-(void) addString:(NSString*) historyEntry;
+-(void) filterListByMask:(NSString*) mask;
 
 @end

@@ -45,7 +45,7 @@
 		22201F5A167BEF610059BE4F /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 22201F27167BEF610059BE4F /* Foundation.framework */; };
 		22201F62167BEF610059BE4F /* InfoPlist.strings in Resources */ = {isa = PBXBuildFile; fileRef = 22201F60167BEF610059BE4F /* InfoPlist.strings */; };
 		22201F65167BEF610059BE4F /* RouteTheMusicTests.m in Sources */ = {isa = PBXBuildFile; fileRef = 22201F64167BEF610059BE4F /* RouteTheMusicTests.m */; };
-		2232C05B16B2D80B00746D4B /* CESearchHistoryDataSource.m in Sources */ = {isa = PBXBuildFile; fileRef = 2232C05916B2D80B00746D4B /* CESearchHistoryDataSource.m */; };
+		2232C05B16B2D80B00746D4B /* CEStringListTableDataSource.m in Sources */ = {isa = PBXBuildFile; fileRef = 2232C05916B2D80B00746D4B /* CEStringListTableDataSource.m */; };
 		2232C05F16B3D73800746D4B /* NKCloudMadeGeocoder.m in Sources */ = {isa = PBXBuildFile; fileRef = 2232C05E16B3D73800746D4B /* NKCloudMadeGeocoder.m */; };
 		2232C06016B3D73800746D4B /* NKCloudMadeGeocoder.m in Sources */ = {isa = PBXBuildFile; fileRef = 2232C05E16B3D73800746D4B /* NKCloudMadeGeocoder.m */; };
 		2232C07116B3FC2200746D4B /* NKMapLocationButton.m in Sources */ = {isa = PBXBuildFile; fileRef = 2232C07016B3FC2200746D4B /* NKMapLocationButton.m */; };
@@ -74,7 +74,7 @@
 		2232C0AD16B5D19300746D4B /* CESmallButton.m in Sources */ = {isa = PBXBuildFile; fileRef = 2232C0A716B5459100746D4B /* CESmallButton.m */; };
 		2232C0AE16B5D19300746D4B /* CoreExtensions.m in Sources */ = {isa = PBXBuildFile; fileRef = 22F88492169D62D80062431E /* CoreExtensions.m */; };
 		2232C0AF16B5D19300746D4B /* CEStandardPaths.m in Sources */ = {isa = PBXBuildFile; fileRef = 223A159016AE075D00768794 /* CEStandardPaths.m */; };
-		2232C0B016B5D19300746D4B /* CESearchHistoryDataSource.m in Sources */ = {isa = PBXBuildFile; fileRef = 2232C05916B2D80B00746D4B /* CESearchHistoryDataSource.m */; };
+		2232C0B016B5D19300746D4B /* CEStringListTableDataSource.m in Sources */ = {isa = PBXBuildFile; fileRef = 2232C05916B2D80B00746D4B /* CEStringListTableDataSource.m */; };
 		2232C0B116B5D19300746D4B /* CoreExtensions.m in Sources */ = {isa = PBXBuildFile; fileRef = 22F88492169D62D80062431E /* CoreExtensions.m */; };
 		223A156D16AB69E900768794 /* NKUserLocation.m in Sources */ = {isa = PBXBuildFile; fileRef = 223A156C16AB69E900768794 /* NKUserLocation.m */; };
 		223A156E16AB69E900768794 /* NKUserLocation.m in Sources */ = {isa = PBXBuildFile; fileRef = 223A156C16AB69E900768794 /* NKUserLocation.m */; };
@@ -278,8 +278,8 @@
 		22201F61167BEF610059BE4F /* en */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = en; path = en.lproj/InfoPlist.strings; sourceTree = "<group>"; };
 		22201F63167BEF610059BE4F /* RouteTheMusicTests.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; name = RouteTheMusicTests.h; path = RouteTheMusicTests/RouteTheMusicTests.h; sourceTree = SOURCE_ROOT; };
 		22201F64167BEF610059BE4F /* RouteTheMusicTests.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = RouteTheMusicTests.m; sourceTree = "<group>"; };
-		2232C05816B2D80B00746D4B /* CESearchHistoryDataSource.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = CESearchHistoryDataSource.h; sourceTree = "<group>"; };
-		2232C05916B2D80B00746D4B /* CESearchHistoryDataSource.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = CESearchHistoryDataSource.m; sourceTree = "<group>"; };
+		2232C05816B2D80B00746D4B /* CEStringListTableDataSource.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = CEStringListTableDataSource.h; sourceTree = "<group>"; };
+		2232C05916B2D80B00746D4B /* CEStringListTableDataSource.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = CEStringListTableDataSource.m; sourceTree = "<group>"; };
 		2232C05D16B3D73800746D4B /* NKCloudMadeGeocoder.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = NKCloudMadeGeocoder.h; sourceTree = "<group>"; };
 		2232C05E16B3D73800746D4B /* NKCloudMadeGeocoder.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = NKCloudMadeGeocoder.m; sourceTree = "<group>"; };
 		2232C06316B3FA4B00746D4B /* LocationDisabled.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = LocationDisabled.png; sourceTree = "<group>"; };
@@ -818,8 +818,8 @@
 				22F88492169D62D80062431E /* CoreExtensions.m */,
 				223A158F16AE075D00768794 /* CEStandardPaths.h */,
 				223A159016AE075D00768794 /* CEStandardPaths.m */,
-				2232C05816B2D80B00746D4B /* CESearchHistoryDataSource.h */,
-				2232C05916B2D80B00746D4B /* CESearchHistoryDataSource.m */,
+				2232C05816B2D80B00746D4B /* CEStringListTableDataSource.h */,
+				2232C05916B2D80B00746D4B /* CEStringListTableDataSource.m */,
 				22F8848E169D62D80062431E /* Supporting Files */,
 			);
 			path = CoreExtensions;
@@ -1274,7 +1274,7 @@
 				2232C0AD16B5D19300746D4B /* CESmallButton.m in Sources */,
 				2232C0AE16B5D19300746D4B /* CoreExtensions.m in Sources */,
 				2232C0AF16B5D19300746D4B /* CEStandardPaths.m in Sources */,
-				2232C0B016B5D19300746D4B /* CESearchHistoryDataSource.m in Sources */,
+				2232C0B016B5D19300746D4B /* CEStringListTableDataSource.m in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -1286,7 +1286,7 @@
 				22F884B7169D632A0062431E /* UIImage+AllDevices.m in Sources */,
 				22FF7C5316A9DEAF00780033 /* CEOperators.mm in Sources */,
 				223A159216AE075D00768794 /* CEStandardPaths.m in Sources */,
-				2232C05B16B2D80B00746D4B /* CESearchHistoryDataSource.m in Sources */,
+				2232C05B16B2D80B00746D4B /* CEStringListTableDataSource.m in Sources */,
 				2232C0A916B5459100746D4B /* CESmallButton.m in Sources */,
 				2232C0B116B5D19300746D4B /* CoreExtensions.m in Sources */,
 				22C5B62816B5FC2800F8AD3F /* CESmallButtonTests.m in Sources */,

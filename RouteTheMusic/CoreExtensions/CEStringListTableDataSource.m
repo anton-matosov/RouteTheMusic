@@ -6,89 +6,89 @@
 //  Copyright (c) 2012 Anton Matosov. All rights reserved.
 //
 
-#import "CESearchHistoryDataSource.h"
+#import "CEStringListTableDataSource.h"
 #import <UIKit/UITableViewCell.h>
 #import <UIKit/UILabel.h>
 
-@interface CESearchHistoryDataSource ()
+@interface CEStringListTableDataSource ()
 
 @property (strong, nonatomic) NSArray* displayItems;
-@property (strong, nonatomic) NSMutableArray* historyItems;
-@property (strong, nonatomic) NSMutableArray* filteredHistoryItems;
+@property (strong, nonatomic) NSMutableArray* items;
+@property (strong, nonatomic) NSMutableArray* filteredItems;
 @property (strong, nonatomic) NSString* filterMask;
 
 @end
 
-@implementation CESearchHistoryDataSource
+@implementation CEStringListTableDataSource
 
-static NSString *cellReuseIdentifier = @"SearchHistoryDataSource_CellId";
+static NSString *cellReuseIdentifier = @"CEStringListTableDataSource_Cell";
 
 -(NSArray*) displayItems
 {
   if (!_displayItems)
   {
-    _displayItems = self.historyItems;
+    _displayItems = self.items;
   }
   
   return _displayItems;
 }
 
--(NSMutableArray*) historyItems
+-(NSMutableArray*) items
 {
-  if (!_historyItems)
+  if (!_items)
   {
-    _historyItems = [NSMutableArray new];
+    _items = [NSMutableArray new];
   }
   
-  return _historyItems;
+  return _items;
 }
 
--(NSMutableArray*) filteredHistoryItems
+-(NSMutableArray*) filteredItems
 {
-  if (!_filteredHistoryItems)
+  if (!_filteredItems)
   {
-    _filteredHistoryItems = [NSMutableArray new];
+    _filteredItems = [NSMutableArray new];
   }
   
-  return _filteredHistoryItems;
+  return _filteredItems;
 }
 
--(NSString*) historyEntryAtIndex:(NSInteger) index
+-(NSString*) stringAtIndex:(NSInteger) index
 {
   return [self.displayItems objectAtIndex:index];
 }
 
--(void) addEntryToHistory:(NSString*) historyEntry
+-(void) addString:(NSString*) historyEntry
 {
-  if ([self.historyItems containsObject:historyEntry]) {
+  if ([self.items containsObject:historyEntry]) {
     return;
   }
-  [self.historyItems addObject:historyEntry];
-  [self filterHistoryByMask:self.filterMask];
+  [self.items addObject:historyEntry];
+  [self filterListByMask:self.filterMask];
 }
 
--(void) filterHistoryByMask:(NSString*) filterMask
+-(void) filterListByMask:(NSString*) filterMask
 {
   self.filterMask = filterMask;
   
   if (filterMask.length == 0)
   {
-    self.displayItems = self.historyItems.mutableCopy;
+    self.displayItems = self.items.mutableCopy;
     return;
   }
   
-  [self.filteredHistoryItems removeAllObjects]; // First clear the filtered array.
+  [self.filteredItems removeAllObjects]; // First clear the filtered array.
   
   NSPredicate *predicate = [NSPredicate predicateWithFormat:@"(SELF contains[cd] %@)", filterMask];
-  for (NSString* historyEntry in self.historyItems)
+  for (NSString* historyEntry in self.items)
   {
     if([predicate evaluateWithObject:historyEntry])
     {
-      [self.filteredHistoryItems addObject:historyEntry];
+      [self.filteredItems addObject:historyEntry];
     }
   }
   
-  self.displayItems = self.filteredHistoryItems;
+  self.displayItems = self.filteredItems;
 }
 
 - (NSInteger)numberOfSectionsInTableView:(UITableView *)tableView

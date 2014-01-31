@@ -8,7 +8,7 @@
 
 #import "RTMSearchResultsTableViewController.h"
 #import "RTMConfig.h"
-#import "CESearchHistoryDataSource.h"
+#import "CEStringListTableDataSource.h"
 #import <CoreLocation/CLPlacemark.h>
 #import <AddressBookUI/AddressBookUI.h>
 #import "RTMGeocoder.h"
@@ -19,7 +19,7 @@
 enum DisplayMode {displayUninitialized, displayHistory, displaySearchResults};
 
 @property (nonatomic) enum DisplayMode displayMode;
-@property (strong, nonatomic) CESearchHistoryDataSource* searchHistory;
+@property (strong, nonatomic) CEStringListTableDataSource* searchHistory;
 @property (strong, nonatomic) NSArray* foundPlacemarks;
 @property (strong, nonatomic) RTMGeocoder* geocoder;
 
@@ -54,14 +54,14 @@ static NSString *cellReuseIdentifier = @"SearchResultsTableView_CellId";
   }
   
 #if DEBUG
-  [self.searchHistory addEntryToHistory:@"Apple"];
-  [self.searchHistory addEntryToHistory:@"Google"];
-  [self.searchHistory addEntryToHistory:@"ул ленина 42 харьков"];
-  [self.searchHistory addEntryToHistory:@"1 Infinite Loop"];
-  [self.searchHistory addEntryToHistory:@"New York"];
-  [self.searchHistory addEntryToHistory:@"London"];
-  [self.searchHistory addEntryToHistory:@"Kiev"];
-  [self.searchHistory addEntryToHistory:@"Харьков"];
+  [self.searchHistory addString:@"Apple"];
+  [self.searchHistory addString:@"Google"];
+  [self.searchHistory addString:@"ул ленина 42 харьков"];
+  [self.searchHistory addString:@"1 Infinite Loop"];
+  [self.searchHistory addString:@"New York"];
+  [self.searchHistory addString:@"London"];
+  [self.searchHistory addString:@"Kiev"];
+  [self.searchHistory addString:@"Харьков"];
 #endif
   
   self.displayMode = displayHistory;
@@ -106,11 +106,11 @@ static NSString *cellReuseIdentifier = @"SearchResultsTableView_CellId";
   return _geocoder;
 }
 
--(CESearchHistoryDataSource*) searchHistory
+-(CEStringListTableDataSource*) searchHistory
 {
   if (!_searchHistory)
   {
-    _searchHistory = [CESearchHistoryDataSource new];
+    _searchHistory = [CEStringListTableDataSource new];
   }
   
   return _searchHistory;
@@ -172,7 +172,7 @@ static NSString *cellReuseIdentifier = @"SearchResultsTableView_CellId";
 {
   //  scope = [[self.searchDisplayController.searchBar scopeButtonTitles] objectAtIndex:[self.searchDisplayController.searchBar selectedScopeButtonIndex]];
   
-  [self.searchHistory filterHistoryByMask:searchString];
+  [self.searchHistory filterListByMask:searchString];
   self.displayMode = displayHistory;
   
   // Return YES to cause the search result table view to be reloaded.
@@ -211,12 +211,12 @@ static NSString *cellReuseIdentifier = @"SearchResultsTableView_CellId";
     [UIApplication sharedApplication].networkActivityIndicatorVisible = NO;
   }];
   
-  [self.searchHistory addEntryToHistory:searchBar.text];
+  [self.searchHistory addString:searchBar.text];
 }
 
 - (void)searchBarCancelButtonClicked:(UISearchBar *) searchBar
 {
-  [self.searchHistory filterHistoryByMask:nil];
+  [self.searchHistory filterListByMask:nil];
   self.displayMode = displayHistory;
 }
 
@@ -332,7 +332,7 @@ static NSString *cellReuseIdentifier = @"SearchResultsTableView_CellId";
   {
     BOOL wasActive = self.searchDisplayController.isActive;
     [self.searchDisplayController setActive:YES animated:YES];
-    self.searchBar.text = [self.searchHistory historyEntryAtIndex:indexPath.row];
+    self.searchBar.text = [self.searchHistory stringAtIndex:indexPath.row];
     
     if ( ! wasActive) {
       [self.searchBar becomeFirstResponder];
