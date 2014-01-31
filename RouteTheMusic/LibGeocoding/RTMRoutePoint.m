@@ -10,13 +10,23 @@
 
 @implementation RTMRoutePoint
 
-NSString* coordinateLatitudeKey = @"latitude";
-NSString* coordinateLongitudeKey = @"longitude";
+static NSString* coordinateLatitudeKey = @"latitude";
+static NSString* coordinateLongitudeKey = @"longitude";
+static NSString* versionKey = @"version";
+static NSString* locationKey = @"location";
 
-+(RTMRoutePoint*) withCoordinate:(CLLocationCoordinate2D) coordinate
+enum Versions
+{
+  coordinatesOnly = 0,
+  fullClLocationInsteadCoordinates,
+  
+  currentVersion
+};
+
++(RTMRoutePoint*) withLocation:(CLLocation*) location;
 {
   RTMRoutePoint* point = [RTMRoutePoint new];
-  point.coordinate = coordinate;
+  point.location = location;
   
   return point;
 }
@@ -25,8 +35,7 @@ NSString* coordinateLongitudeKey = @"longitude";
 
 - (void)encodeWithCoder:(NSCoder *)encoder;
 {
-  [encoder encodeDouble:self.coordinate.latitude forKey:coordinateLatitudeKey];
-  [encoder encodeDouble:self.coordinate.longitude forKey:coordinateLongitudeKey];
+  [encoder encodeObject:self.location forKey:locationKey];
 }
 
 - (id)initWithCoder:(NSCoder *)decoder
@@ -36,7 +45,15 @@ NSString* coordinateLongitudeKey = @"longitude";
     return nil;
   }
   
-  self.coordinate = CLLocationCoordinate2DMake([decoder decodeDoubleForKey:coordinateLatitudeKey], [decoder decodeDoubleForKey:coordinateLongitudeKey]);
+  CLLocationCoordinate2D coordinate = CLLocationCoordinate2DMake([decoder decodeDoubleForKey:coordinateLatitudeKey], [decoder decodeDoubleForKey:coordinateLongitudeKey]);
+  
+  if (CLLocationCoordinate2DIsValid(coordinate)) {
+    self.location = [[CLLocation alloc] initWithLatitude:coordinate.latitude longitude:coordinate.longitude];
+  }
+  else
+  {
+    self.location = [decoder decodeObjectForKey:locationKey];
+  }
   
   return self;
 }

@@ -52,11 +52,11 @@
 
 #pragma mark - Methods
 
--(void) addPoint:(CLLocationCoordinate2D) coordinate
+-(void) addPoint:(CLLocation*) location
 {
-  RTMRoutePoint* point = [RTMRoutePoint withCoordinate:coordinate];
+  RTMRoutePoint* point = [RTMRoutePoint withLocation:location];
   [self.routePoints addObject:point];
-  point.marker = [self.delegate addRouteMarkerAtLocation:point.coordinate];
+  point.marker = [self.delegate addRouteMarkerAtLocation:point.location.coordinate];
   
   self.isDirty = true;
 }
@@ -81,7 +81,7 @@
   }
   for (RTMRoutePoint* point in self.points)
   {
-    point.marker = [self.delegate addRouteMarkerAtLocation:point.coordinate];
+    point.marker = [self.delegate addRouteMarkerAtLocation:point.location.coordinate];
   }
   
   self.isVisible = YES;

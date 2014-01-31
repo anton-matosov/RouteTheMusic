@@ -22,7 +22,7 @@
 {
   if (self.enabled)
   {
-    [self.route addPoint:currentLocation.location.coordinate];
+    [self.route addPoint:currentLocation.location];
   }
 }
 

@@ -16,7 +16,7 @@
 
 @property (strong, nonatomic) NSObject<RTMMapDelegate>* delegate;
 
--(void) addPoint:(CLLocationCoordinate2D) coordinate;
+-(void) addPoint:(CLLocation*) location;
 -(void) clear;
 
 -(void) showOnMap;

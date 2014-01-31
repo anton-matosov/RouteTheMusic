@@ -11,9 +11,9 @@
 
 @interface RTMRoutePoint : NSObject
 
-@property (nonatomic) CLLocationCoordinate2D coordinate;
+@property (strong, nonatomic) CLLocation* location;
 @property (strong, nonatomic) id marker;
 
-+(RTMRoutePoint*) withCoordinate:(CLLocationCoordinate2D) coordinate;
++(RTMRoutePoint*) withLocation:(CLLocation*) location;
 
 @end
