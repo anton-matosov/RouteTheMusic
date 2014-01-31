@@ -24,7 +24,7 @@ NSString* factoryInstanceKeyName = @"NKFactoryInstanceType";
       nil];
     
     NSNumber* instanceClassId = [[NSUserDefaults standardUserDefaults] valueForKey:factoryInstanceKeyName];
-    int classId = [instanceClassId integerValue];
+    NSInteger classId = [instanceClassId integerValue];
     if (classId < NKFactoryTypeMax)
     {
       _instance = [[instanceClasses objectAtIndex:classId] new];
