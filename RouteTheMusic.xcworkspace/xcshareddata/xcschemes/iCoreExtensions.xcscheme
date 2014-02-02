@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <Scheme
-   LastUpgradeVersion = "0460"
+   LastUpgradeVersion = "0510"
    version = "1.3">
    <BuildAction
       parallelizeBuildables = "YES"
@@ -14,10 +14,10 @@
             buildForAnalyzing = "YES">
             <BuildableReference
                BuildableIdentifier = "primary"
-               BlueprintIdentifier = "22948D6D16A5401D00AD8229"
-               BuildableName = "libNavigationKit.a"
-               BlueprintName = "NavigationKit"
-               ReferencedContainer = "container:RouteTheMusic.xcodeproj">
+               BlueprintIdentifier = "221D8821189EF019003C9A3D"
+               BuildableName = "libiCoreExtensions.a"
+               BlueprintName = "iCoreExtensions"
+               ReferencedContainer = "container:iCoreExtensions/iCoreExtensions.xcodeproj">
             </BuildableReference>
          </BuildActionEntry>
       </BuildActionEntries>
@@ -32,10 +32,10 @@
             skipped = "NO">
             <BuildableReference
                BuildableIdentifier = "primary"
-               BlueprintIdentifier = "22948D7B16A5401D00AD8229"
-               BuildableName = "NavigationKitTests.octest"
-               BlueprintName = "NavigationKitTests"
-               ReferencedContainer = "container:RouteTheMusic.xcodeproj">
+               BlueprintIdentifier = "221D8831189EF019003C9A3D"
+               BuildableName = "iCoreExtensionsTests.xctest"
+               BlueprintName = "iCoreExtensionsTests"
+               ReferencedContainer = "container:iCoreExtensions/iCoreExtensions.xcodeproj">
             </BuildableReference>
          </TestableReference>
       </Testables>

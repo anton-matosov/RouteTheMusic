@@ -7,7 +7,7 @@
 //
 
 #import "RTMRoute.h"
-#import "CoreExtensions.h"
+#import "iCoreExtensions.h"
 #import "RTMRoutePoint.h"
 
 @interface RTMRoute()
@@ -40,7 +40,7 @@
 {
   if (!_filePath)
   {
-    NSString* date = [CoreExtensions date:[NSDate date] withFormat:@"dd_MM_yyyy hh_mm_ss"];
+    NSString* date = [iCoreExtensions date:[NSDate date] withFormat:@"dd_MM_yyyy hh_mm_ss"];
     NSString* currentRoute = [NSString stringWithFormat:@"route [%@].xml", date];
     
     NSURL* routeFileUrl = [[CEStandardPaths documents] URLByAppendingPathComponent:currentRoute];

@@ -17,7 +17,7 @@
                BlueprintIdentifier = "22201F20167BEF610059BE4F"
                BuildableName = "Route The Music.app"
                BlueprintName = "Route The Music"
-               ReferencedContainer = "container:RouteTheMusic.xcodeproj">
+               ReferencedContainer = "container:RouteTheMusic/RouteTheMusic.xcodeproj">
             </BuildableReference>
          </BuildActionEntry>
          <BuildActionEntry
@@ -31,7 +31,7 @@
                BlueprintIdentifier = "22201F55167BEF610059BE4F"
                BuildableName = "RouteTheMusicTests.octest"
                BlueprintName = "RouteTheMusicTests"
-               ReferencedContainer = "container:RouteTheMusic.xcodeproj">
+               ReferencedContainer = "container:RouteTheMusic/RouteTheMusic.xcodeproj">
             </BuildableReference>
          </BuildActionEntry>
          <BuildActionEntry
@@ -45,7 +45,7 @@
                BlueprintIdentifier = "22EF618A16898C0000C35C88"
                BuildableName = "libLibGeocoding.a"
                BlueprintName = "LibGeocoding"
-               ReferencedContainer = "container:RouteTheMusic.xcodeproj">
+               ReferencedContainer = "container:RouteTheMusic/RouteTheMusic.xcodeproj">
             </BuildableReference>
          </BuildActionEntry>
          <BuildActionEntry
@@ -59,7 +59,7 @@
                BlueprintIdentifier = "22EF619816898C0100C35C88"
                BuildableName = "LibGeocodingTests.octest"
                BlueprintName = "LibGeocodingTests"
-               ReferencedContainer = "container:RouteTheMusic.xcodeproj">
+               ReferencedContainer = "container:RouteTheMusic/RouteTheMusic.xcodeproj">
             </BuildableReference>
          </BuildActionEntry>
          <BuildActionEntry
@@ -73,7 +73,7 @@
                BlueprintIdentifier = "22F8848A169D62D70062431E"
                BuildableName = "libCoreExtensions.a"
                BlueprintName = "CoreExtensions"
-               ReferencedContainer = "container:RouteTheMusic.xcodeproj">
+               ReferencedContainer = "container:RouteTheMusic/RouteTheMusic.xcodeproj">
             </BuildableReference>
          </BuildActionEntry>
          <BuildActionEntry
@@ -87,7 +87,7 @@
                BlueprintIdentifier = "22F88498169D62D80062431E"
                BuildableName = "CoreExtensionsTests.octest"
                BlueprintName = "CoreExtensionsTests"
-               ReferencedContainer = "container:RouteTheMusic.xcodeproj">
+               ReferencedContainer = "container:RouteTheMusic/RouteTheMusic.xcodeproj">
             </BuildableReference>
          </BuildActionEntry>
          <BuildActionEntry
@@ -101,7 +101,7 @@
                BlueprintIdentifier = "22948D6D16A5401D00AD8229"
                BuildableName = "libNavigationKit.a"
                BlueprintName = "NavigationKit"
-               ReferencedContainer = "container:RouteTheMusic.xcodeproj">
+               ReferencedContainer = "container:RouteTheMusic/RouteTheMusic.xcodeproj">
             </BuildableReference>
          </BuildActionEntry>
          <BuildActionEntry
@@ -115,7 +115,7 @@
                BlueprintIdentifier = "22948D7B16A5401D00AD8229"
                BuildableName = "NavigationKitTests.octest"
                BlueprintName = "NavigationKitTests"
-               ReferencedContainer = "container:RouteTheMusic.xcodeproj">
+               ReferencedContainer = "container:RouteTheMusic/RouteTheMusic.xcodeproj">
             </BuildableReference>
          </BuildActionEntry>
       </BuildActionEntries>
@@ -133,7 +133,7 @@
                BlueprintIdentifier = "22201F55167BEF610059BE4F"
                BuildableName = "RouteTheMusicTests.octest"
                BlueprintName = "RouteTheMusicTests"
-               ReferencedContainer = "container:RouteTheMusic.xcodeproj">
+               ReferencedContainer = "container:RouteTheMusic/RouteTheMusic.xcodeproj">
             </BuildableReference>
          </TestableReference>
          <TestableReference
@@ -143,7 +143,7 @@
                BlueprintIdentifier = "22F88498169D62D80062431E"
                BuildableName = "CoreExtensionsTests.octest"
                BlueprintName = "CoreExtensionsTests"
-               ReferencedContainer = "container:RouteTheMusic.xcodeproj">
+               ReferencedContainer = "container:RouteTheMusic/RouteTheMusic.xcodeproj">
             </BuildableReference>
          </TestableReference>
          <TestableReference
@@ -153,7 +153,7 @@
                BlueprintIdentifier = "22EF619816898C0100C35C88"
                BuildableName = "LibGeocodingTests.octest"
                BlueprintName = "LibGeocodingTests"
-               ReferencedContainer = "container:RouteTheMusic.xcodeproj">
+               ReferencedContainer = "container:RouteTheMusic/RouteTheMusic.xcodeproj">
             </BuildableReference>
          </TestableReference>
          <TestableReference
@@ -163,7 +163,7 @@
                BlueprintIdentifier = "22948D7B16A5401D00AD8229"
                BuildableName = "NavigationKitTests.octest"
                BlueprintName = "NavigationKitTests"
-               ReferencedContainer = "container:RouteTheMusic.xcodeproj">
+               ReferencedContainer = "container:RouteTheMusic/RouteTheMusic.xcodeproj">
             </BuildableReference>
          </TestableReference>
       </Testables>
@@ -173,7 +173,7 @@
             BlueprintIdentifier = "22201F20167BEF610059BE4F"
             BuildableName = "Route The Music.app"
             BlueprintName = "Route The Music"
-            ReferencedContainer = "container:RouteTheMusic.xcodeproj">
+            ReferencedContainer = "container:RouteTheMusic/RouteTheMusic.xcodeproj">
          </BuildableReference>
       </MacroExpansion>
    </TestAction>
@@ -192,7 +192,7 @@
             BlueprintIdentifier = "22201F20167BEF610059BE4F"
             BuildableName = "Route The Music.app"
             BlueprintName = "Route The Music"
-            ReferencedContainer = "container:RouteTheMusic.xcodeproj">
+            ReferencedContainer = "container:RouteTheMusic/RouteTheMusic.xcodeproj">
          </BuildableReference>
       </BuildableProductRunnable>
       <AdditionalOptions>
@@ -214,7 +214,7 @@
             BlueprintIdentifier = "22201F20167BEF610059BE4F"
             BuildableName = "Route The Music.app"
             BlueprintName = "Route The Music"
-            ReferencedContainer = "container:RouteTheMusic.xcodeproj">
+            ReferencedContainer = "container:RouteTheMusic/RouteTheMusic.xcodeproj">
          </BuildableReference>
       </BuildableProductRunnable>
    </ProfileAction>

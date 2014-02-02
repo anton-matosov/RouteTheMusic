@@ -1,0 +1,4 @@
+[submodule "iCoreExtensions"]
+	path = iCoreExtensions
+	url = git@bitbucket.org:anton_matosov/icoreextensions.git
+	branch = master
