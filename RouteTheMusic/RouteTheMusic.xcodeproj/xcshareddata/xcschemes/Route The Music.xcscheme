@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <Scheme
-   LastUpgradeVersion = "0450"
+   LastUpgradeVersion = "0510"
    version = "1.3">
    <BuildAction
       parallelizeBuildables = "YES"
@@ -14,10 +14,10 @@
             buildForAnalyzing = "YES">
             <BuildableReference
                BuildableIdentifier = "primary"
-               BlueprintIdentifier = "22EF618A16898C0000C35C88"
-               BuildableName = "libLibGeocoding.a"
-               BlueprintName = "LibGeocoding"
-               ReferencedContainer = "container:RouteTheMusic/RouteTheMusic.xcodeproj">
+               BlueprintIdentifier = "22201F20167BEF610059BE4F"
+               BuildableName = "Route The Music.app"
+               BlueprintName = "Route The Music"
+               ReferencedContainer = "container:RouteTheMusic.xcodeproj">
             </BuildableReference>
          </BuildActionEntry>
       </BuildActionEntries>
@@ -32,13 +32,22 @@
             skipped = "NO">
             <BuildableReference
                BuildableIdentifier = "primary"
-               BlueprintIdentifier = "22EF619816898C0100C35C88"
-               BuildableName = "LibGeocodingTests.octest"
-               BlueprintName = "LibGeocodingTests"
-               ReferencedContainer = "container:RouteTheMusic/RouteTheMusic.xcodeproj">
+               BlueprintIdentifier = "22201F55167BEF610059BE4F"
+               BuildableName = "RouteTheMusicTests.octest"
+               BlueprintName = "RouteTheMusicTests"
+               ReferencedContainer = "container:RouteTheMusic.xcodeproj">
             </BuildableReference>
          </TestableReference>
       </Testables>
+      <MacroExpansion>
+         <BuildableReference
+            BuildableIdentifier = "primary"
+            BlueprintIdentifier = "22201F20167BEF610059BE4F"
+            BuildableName = "Route The Music.app"
+            BlueprintName = "Route The Music"
+            ReferencedContainer = "container:RouteTheMusic.xcodeproj">
+         </BuildableReference>
+      </MacroExpansion>
    </TestAction>
    <LaunchAction
       selectedDebuggerIdentifier = "Xcode.DebuggerFoundation.Debugger.LLDB"
@@ -49,6 +58,15 @@
       ignoresPersistentStateOnLaunch = "NO"
       debugDocumentVersioning = "YES"
       allowLocationSimulation = "YES">
+      <BuildableProductRunnable>
+         <BuildableReference
+            BuildableIdentifier = "primary"
+            BlueprintIdentifier = "22201F20167BEF610059BE4F"
+            BuildableName = "Route The Music.app"
+            BlueprintName = "Route The Music"
+            ReferencedContainer = "container:RouteTheMusic.xcodeproj">
+         </BuildableReference>
+      </BuildableProductRunnable>
       <AdditionalOptions>
       </AdditionalOptions>
    </LaunchAction>
@@ -58,6 +76,15 @@
       useCustomWorkingDirectory = "NO"
       buildConfiguration = "Release"
       debugDocumentVersioning = "YES">
+      <BuildableProductRunnable>
+         <BuildableReference
+            BuildableIdentifier = "primary"
+            BlueprintIdentifier = "22201F20167BEF610059BE4F"
+            BuildableName = "Route The Music.app"
+            BlueprintName = "Route The Music"
+            ReferencedContainer = "container:RouteTheMusic.xcodeproj">
+         </BuildableReference>
+      </BuildableProductRunnable>
    </ProfileAction>
    <AnalyzeAction
       buildConfiguration = "Debug">

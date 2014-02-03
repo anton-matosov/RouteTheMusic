@@ -9,7 +9,7 @@
 #import <Foundation/Foundation.h>
 #import "NKMapViewProtocol.h"
 #import <CoreLocation/CLLocation.h>
-#import <RMMarker.h>
+//#import <RMMarker.h>
 #import "RTMCurrentLocation.h"
 
 @interface RTMMapMarker : NSObject<RTMCurrentLocationNotifications, NKAnnotationProtocol>

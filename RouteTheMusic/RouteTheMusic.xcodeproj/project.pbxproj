@@ -101,11 +101,7 @@
 		22C5B62016B5DAA500F8AD3F /* AddressBookUI.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 22EF616A1683EDAB00C35C88 /* AddressBookUI.framework */; };
 		22C5B62216B5E2D700F8AD3F /* CoreLocation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 22759876167BF21800748EC1 /* CoreLocation.framework */; };
 		22C5B62416B5E30400F8AD3F /* CoreGraphics.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 22201F29167BEF610059BE4F /* CoreGraphics.framework */; };
-		22E1EACA189EFDE80090C43B /* libiCoreExtensions.a in Frameworks */ = {isa = PBXBuildFile; fileRef = 221D8874189EF9DD003C9A3D /* libiCoreExtensions.a */; };
-		22E1EACB189EFDEC0090C43B /* libiCoreExtensions.a in Frameworks */ = {isa = PBXBuildFile; fileRef = 221D8874189EF9DD003C9A3D /* libiCoreExtensions.a */; };
-		22E1EACE189EFE370090C43B /* libiCoreExtensions.a in Frameworks */ = {isa = PBXBuildFile; fileRef = 221D8874189EF9DD003C9A3D /* libiCoreExtensions.a */; };
 		22E1EAD5189F01BD0090C43B /* AddressBookUI.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 22EF616A1683EDAB00C35C88 /* AddressBookUI.framework */; };
-		22E1EAD6189F01C50090C43B /* libiCoreExtensions.a in Frameworks */ = {isa = PBXBuildFile; fileRef = 221D8874189EF9DD003C9A3D /* libiCoreExtensions.a */; };
 		22EF6143168235ED00C35C88 /* RTMAutoHideController.m in Sources */ = {isa = PBXBuildFile; fileRef = 22EF6142168235ED00C35C88 /* RTMAutoHideController.m */; };
 		22EF6144168235ED00C35C88 /* RTMAutoHideController.m in Sources */ = {isa = PBXBuildFile; fileRef = 22EF6142168235ED00C35C88 /* RTMAutoHideController.m */; };
 		22EF614816827E6800C35C88 /* RTMSearchResultsTableViewController.m in Sources */ = {isa = PBXBuildFile; fileRef = 22EF614716827E6800C35C88 /* RTMSearchResultsTableViewController.m */; };
@@ -126,23 +122,10 @@
 		22FF7C5716AA39B000780033 /* CoreLocation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 22759876167BF21800748EC1 /* CoreLocation.framework */; };
 		22FF7C6416AA3A7200780033 /* libLibGeocoding.a in Frameworks */ = {isa = PBXBuildFile; fileRef = 22EF618B16898C0000C35C88 /* libLibGeocoding.a */; };
 		22FF7C6516AA3A7200780033 /* libNavigationKit.a in Frameworks */ = {isa = PBXBuildFile; fileRef = 22948D6E16A5401D00AD8229 /* libNavigationKit.a */; };
+		A8FF92562FCD4809B6BAB3F5 /* libPods.a in Frameworks */ = {isa = PBXBuildFile; fileRef = CBD25B0663CD44689AEBB196 /* libPods.a */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
-		221D8873189EF9DD003C9A3D /* PBXContainerItemProxy */ = {
-			isa = PBXContainerItemProxy;
-			containerPortal = 221D886E189EF9DD003C9A3D /* iCoreExtensions.xcodeproj */;
-			proxyType = 2;
-			remoteGlobalIDString = 221D8822189EF019003C9A3D;
-			remoteInfo = iCoreExtensions;
-		};
-		221D8875189EF9DD003C9A3D /* PBXContainerItemProxy */ = {
-			isa = PBXContainerItemProxy;
-			containerPortal = 221D886E189EF9DD003C9A3D /* iCoreExtensions.xcodeproj */;
-			proxyType = 2;
-			remoteGlobalIDString = 221D8832189EF019003C9A3D;
-			remoteInfo = iCoreExtensionsTests;
-		};
 		22201F5B167BEF610059BE4F /* PBXContainerItemProxy */ = {
 			isa = PBXContainerItemProxy;
 			containerPortal = 22201F18167BEF610059BE4F /* Project object */;
@@ -217,8 +200,6 @@
 		221B7ED916B13B1300662D92 /* NKGeocoderProtocol.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = NKGeocoderProtocol.h; sourceTree = "<group>"; };
 		221B7EDA16B13E2200662D92 /* NKStdGeocoder.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = NKStdGeocoder.h; sourceTree = "<group>"; };
 		221B7EDB16B13E2200662D92 /* NKStdGeocoder.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = NKStdGeocoder.m; sourceTree = "<group>"; };
-		221D886E189EF9DD003C9A3D /* iCoreExtensions.xcodeproj */ = {isa = PBXFileReference; lastKnownFileType = "wrapper.pb-project"; name = iCoreExtensions.xcodeproj; path = ../iCoreExtensions/iCoreExtensions.xcodeproj; sourceTree = "<group>"; };
-		221D8877189EFA8F003C9A3D /* Config.xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; path = Config.xcconfig; sourceTree = "<group>"; };
 		22201F21167BEF610059BE4F /* Route The Music.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "Route The Music.app"; sourceTree = BUILT_PRODUCTS_DIR; };
 		22201F25167BEF610059BE4F /* UIKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = UIKit.framework; path = System/Library/Frameworks/UIKit.framework; sourceTree = SDKROOT; };
 		22201F27167BEF610059BE4F /* Foundation.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Foundation.framework; path = System/Library/Frameworks/Foundation.framework; sourceTree = SDKROOT; };
@@ -323,6 +304,8 @@
 		22EF61B416898CF300C35C88 /* RTMCurrentLocation.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = RTMCurrentLocation.m; sourceTree = "<group>"; };
 		22FF7C5B16AA3A1400780033 /* libsqlite3.dylib */ = {isa = PBXFileReference; lastKnownFileType = "compiled.mach-o.dylib"; name = libsqlite3.dylib; path = usr/lib/libsqlite3.dylib; sourceTree = SDKROOT; };
 		22FF7C5D16AA3A1B00780033 /* libstdc++.dylib */ = {isa = PBXFileReference; lastKnownFileType = "compiled.mach-o.dylib"; name = "libstdc++.dylib"; path = "usr/lib/libstdc++.dylib"; sourceTree = SDKROOT; };
+		8EE4C3E1A40445EF974DC79F /* Pods.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = Pods.xcconfig; path = Pods/Pods.xcconfig; sourceTree = "<group>"; };
+		CBD25B0663CD44689AEBB196 /* libPods.a */ = {isa = PBXFileReference; explicitFileType = archive.ar; includeInIndex = 0; path = libPods.a; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -330,7 +313,6 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				22E1EACA189EFDE80090C43B /* libiCoreExtensions.a in Frameworks */,
 				22C5B61F16B5DA9A00F8AD3F /* AddressBookUI.framework in Frameworks */,
 				22948D9C16A8D5C800AD8229 /* libNavigationKit.a in Frameworks */,
 				2217331916A3644A000C816E /* MapKit.framework in Frameworks */,
@@ -342,6 +324,7 @@
 				22201F2A167BEF610059BE4F /* CoreGraphics.framework in Frameworks */,
 				22759887167BF55600748EC1 /* libsqlite3.dylib in Frameworks */,
 				227598AC167C045A00748EC1 /* libstdc++.6.0.9.dylib in Frameworks */,
+				A8FF92562FCD4809B6BAB3F5 /* libPods.a in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -349,7 +332,6 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				22E1EACB189EFDEC0090C43B /* libiCoreExtensions.a in Frameworks */,
 				22C5B62016B5DAA500F8AD3F /* AddressBookUI.framework in Frameworks */,
 				22C5B61B16B5DA2400F8AD3F /* MapKit.framework in Frameworks */,
 				22FF7C6416AA3A7200780033 /* libLibGeocoding.a in Frameworks */,
@@ -375,7 +357,6 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				22E1EACE189EFE370090C43B /* libiCoreExtensions.a in Frameworks */,
 				22C5B62416B5E30400F8AD3F /* CoreGraphics.framework in Frameworks */,
 				22C5B62216B5E2D700F8AD3F /* CoreLocation.framework in Frameworks */,
 				22FF7C5416AA398500780033 /* MapKit.framework in Frameworks */,
@@ -398,7 +379,6 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				22E1EAD6189F01C50090C43B /* libiCoreExtensions.a in Frameworks */,
 				22E1EAD5189F01BD0090C43B /* AddressBookUI.framework in Frameworks */,
 				22C5B61816B5D9FD00F8AD3F /* MapKit.framework in Frameworks */,
 				22C5B61716B5D9F800F8AD3F /* libNavigationKit.a in Frameworks */,
@@ -439,20 +419,9 @@
 			name = GoogleMaps;
 			sourceTree = "<group>";
 		};
-		221D886F189EF9DD003C9A3D /* Products */ = {
-			isa = PBXGroup;
-			children = (
-				221D8874189EF9DD003C9A3D /* libiCoreExtensions.a */,
-				221D8876189EF9DD003C9A3D /* iCoreExtensionsTests.xctest */,
-			);
-			name = Products;
-			sourceTree = "<group>";
-		};
 		22201F16167BEF610059BE4F = {
 			isa = PBXGroup;
 			children = (
-				221D8877189EFA8F003C9A3D /* Config.xcconfig */,
-				221D886E189EF9DD003C9A3D /* iCoreExtensions.xcodeproj */,
 				22FF7C5D16AA3A1B00780033 /* libstdc++.dylib */,
 				22FF7C5B16AA3A1400780033 /* libsqlite3.dylib */,
 				2217331816A3644A000C816E /* MapKit.framework */,
@@ -465,6 +434,7 @@
 				22201F24167BEF610059BE4F /* Frameworks */,
 				22201F22167BEF610059BE4F /* Products */,
 				2275988C167BFBB100748EC1 /* Images */,
+				8EE4C3E1A40445EF974DC79F /* Pods.xcconfig */,
 			);
 			sourceTree = "<group>";
 		};
@@ -497,6 +467,7 @@
 				22201F27167BEF610059BE4F /* Foundation.framework */,
 				22201F29167BEF610059BE4F /* CoreGraphics.framework */,
 				22201F57167BEF610059BE4F /* SenTestingKit.framework */,
+				CBD25B0663CD44689AEBB196 /* libPods.a */,
 			);
 			name = Frameworks;
 			sourceTree = "<group>";
@@ -733,9 +704,11 @@
 			isa = PBXNativeTarget;
 			buildConfigurationList = 22201F68167BEF610059BE4F /* Build configuration list for PBXNativeTarget "Route The Music" */;
 			buildPhases = (
+				B1415C39ABD84269B244D451 /* Check Pods Manifest.lock */,
 				22201F1D167BEF610059BE4F /* Sources */,
 				22201F1E167BEF610059BE4F /* Frameworks */,
 				22201F1F167BEF610059BE4F /* Resources */,
+				94273A606E2446E6A3F441D9 /* Copy Pods Resources */,
 			);
 			buildRules = (
 			);
@@ -858,12 +831,6 @@
 			mainGroup = 22201F16167BEF610059BE4F;
 			productRefGroup = 22201F22167BEF610059BE4F /* Products */;
 			projectDirPath = "";
-			projectReferences = (
-				{
-					ProductGroup = 221D886F189EF9DD003C9A3D /* Products */;
-					ProjectRef = 221D886E189EF9DD003C9A3D /* iCoreExtensions.xcodeproj */;
-				},
-			);
 			projectRoot = "";
 			targets = (
 				22201F20167BEF610059BE4F /* Route The Music */,
@@ -875,23 +842,6 @@
 			);
 		};
 /* End PBXProject section */
-
-/* Begin PBXReferenceProxy section */
-		221D8874189EF9DD003C9A3D /* libiCoreExtensions.a */ = {
-			isa = PBXReferenceProxy;
-			fileType = archive.ar;
-			path = libiCoreExtensions.a;
-			remoteRef = 221D8873189EF9DD003C9A3D /* PBXContainerItemProxy */;
-			sourceTree = BUILT_PRODUCTS_DIR;
-		};
-		221D8876189EF9DD003C9A3D /* iCoreExtensionsTests.xctest */ = {
-			isa = PBXReferenceProxy;
-			fileType = wrapper.cfbundle;
-			path = iCoreExtensionsTests.xctest;
-			remoteRef = 221D8875189EF9DD003C9A3D /* PBXContainerItemProxy */;
-			sourceTree = BUILT_PRODUCTS_DIR;
-		};
-/* End PBXReferenceProxy section */
 
 /* Begin PBXResourcesBuildPhase section */
 		22201F1F167BEF610059BE4F /* Resources */ = {
@@ -1012,6 +962,36 @@
 			runOnlyForDeploymentPostprocessing = 0;
 			shellPath = /bin/sh;
 			shellScript = "# Run the unit tests in this test bundle.\n\"${SYSTEM_DEVELOPER_DIR}/Tools/RunUnitTests\"\n";
+		};
+		94273A606E2446E6A3F441D9 /* Copy Pods Resources */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputPaths = (
+			);
+			name = "Copy Pods Resources";
+			outputPaths = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "\"${SRCROOT}/Pods/Pods-resources.sh\"\n";
+			showEnvVarsInLog = 0;
+		};
+		B1415C39ABD84269B244D451 /* Check Pods Manifest.lock */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputPaths = (
+			);
+			name = "Check Pods Manifest.lock";
+			outputPaths = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "diff \"${PODS_ROOT}/../Podfile.lock\" \"${PODS_ROOT}/Manifest.lock\" > /dev/null\nif [[ $? != 0 ]] ; then\n    cat << EOM\nerror: The sandbox is not in sync with the Podfile.lock. Run 'pod install' or update your CocoaPods installation.\nEOM\n    exit 1\nfi\n";
+			showEnvVarsInLog = 0;
 		};
 /* End PBXShellScriptBuildPhase section */
 
@@ -1166,7 +1146,7 @@
 /* Begin XCBuildConfiguration section */
 		22201F66167BEF610059BE4F /* Debug */ = {
 			isa = XCBuildConfiguration;
-			baseConfigurationReference = 221D8877189EFA8F003C9A3D /* Config.xcconfig */;
+			baseConfigurationReference = 8EE4C3E1A40445EF974DC79F /* Pods.xcconfig */;
 			buildSettings = {
 				ALWAYS_SEARCH_USER_PATHS = NO;
 				CLANG_CXX_LANGUAGE_STANDARD = "gnu++0x";
@@ -1187,7 +1167,7 @@
 				GCC_WARN_ABOUT_RETURN_TYPE = YES;
 				GCC_WARN_UNINITIALIZED_AUTOS = YES;
 				GCC_WARN_UNUSED_VARIABLE = YES;
-				IPHONEOS_DEPLOYMENT_TARGET = 5.0;
+				IPHONEOS_DEPLOYMENT_TARGET = 7.1;
 				ONLY_ACTIVE_ARCH = YES;
 				SDKROOT = iphoneos;
 				TARGETED_DEVICE_FAMILY = "1,2";
@@ -1196,7 +1176,7 @@
 		};
 		22201F67167BEF610059BE4F /* Release */ = {
 			isa = XCBuildConfiguration;
-			baseConfigurationReference = 221D8877189EFA8F003C9A3D /* Config.xcconfig */;
+			baseConfigurationReference = 8EE4C3E1A40445EF974DC79F /* Pods.xcconfig */;
 			buildSettings = {
 				ALWAYS_SEARCH_USER_PATHS = NO;
 				CLANG_CXX_LANGUAGE_STANDARD = "gnu++0x";
@@ -1210,7 +1190,7 @@
 				GCC_WARN_ABOUT_RETURN_TYPE = YES;
 				GCC_WARN_UNINITIALIZED_AUTOS = YES;
 				GCC_WARN_UNUSED_VARIABLE = YES;
-				IPHONEOS_DEPLOYMENT_TARGET = 5.0;
+				IPHONEOS_DEPLOYMENT_TARGET = 7.1;
 				OTHER_CFLAGS = "-DNS_BLOCK_ASSERTIONS=1";
 				SDKROOT = iphoneos;
 				TARGETED_DEVICE_FAMILY = "1,2";
@@ -1220,7 +1200,7 @@
 		};
 		22201F69167BEF610059BE4F /* Debug */ = {
 			isa = XCBuildConfiguration;
-			baseConfigurationReference = 221D8877189EFA8F003C9A3D /* Config.xcconfig */;
+			baseConfigurationReference = 8EE4C3E1A40445EF974DC79F /* Pods.xcconfig */;
 			buildSettings = {
 				GCC_PRECOMPILE_PREFIX_HEADER = YES;
 				GCC_PREFIX_HEADER = "RouteTheMusic/RouteTheMusic-Prefix.pch";
@@ -1230,10 +1210,6 @@
 					"$(SRCROOT)/../CloudMade/lib/CloudMade",
 					"$(SRCROOT)/../CloudMade/lib/Proj4",
 					"$(SRCROOT)/../CloudMade/lib/route-me",
-				);
-				OTHER_LDFLAGS = (
-					"-all_load",
-					"-v",
 				);
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				WRAPPER_EXTENSION = app;
@@ -1242,7 +1218,7 @@
 		};
 		22201F6A167BEF610059BE4F /* Release */ = {
 			isa = XCBuildConfiguration;
-			baseConfigurationReference = 221D8877189EFA8F003C9A3D /* Config.xcconfig */;
+			baseConfigurationReference = 8EE4C3E1A40445EF974DC79F /* Pods.xcconfig */;
 			buildSettings = {
 				GCC_PRECOMPILE_PREFIX_HEADER = YES;
 				GCC_PREFIX_HEADER = "RouteTheMusic/RouteTheMusic-Prefix.pch";
@@ -1253,10 +1229,6 @@
 					"$(SRCROOT)/../CloudMade/lib/Proj4",
 					"$(SRCROOT)/../CloudMade/lib/route-me",
 				);
-				OTHER_LDFLAGS = (
-					"-all_load",
-					"-v",
-				);
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				WRAPPER_EXTENSION = app;
 			};
@@ -1264,7 +1236,7 @@
 		};
 		22201F6C167BEF610059BE4F /* Debug */ = {
 			isa = XCBuildConfiguration;
-			baseConfigurationReference = 221D8877189EFA8F003C9A3D /* Config.xcconfig */;
+			baseConfigurationReference = 8EE4C3E1A40445EF974DC79F /* Pods.xcconfig */;
 			buildSettings = {
 				FRAMEWORK_SEARCH_PATHS = (
 					"\"$(SDKROOT)/Developer/Library/Frameworks\"",
@@ -1280,16 +1252,14 @@
 					"\"$(SRCROOT)/../CloudMade/lib/Proj4\"",
 					"\"$(SRCROOT)/../CloudMade/lib/route-me\"",
 				);
-				OTHER_LDFLAGS = "";
 				PRODUCT_NAME = "$(TARGET_NAME)";
-				TEST_HOST = "$(BUNDLE_LOADER)";
 				WRAPPER_EXTENSION = octest;
 			};
 			name = Debug;
 		};
 		22201F6D167BEF610059BE4F /* Release */ = {
 			isa = XCBuildConfiguration;
-			baseConfigurationReference = 221D8877189EFA8F003C9A3D /* Config.xcconfig */;
+			baseConfigurationReference = 8EE4C3E1A40445EF974DC79F /* Pods.xcconfig */;
 			buildSettings = {
 				FRAMEWORK_SEARCH_PATHS = (
 					"\"$(SDKROOT)/Developer/Library/Frameworks\"",
@@ -1305,16 +1275,14 @@
 					"\"$(SRCROOT)/../CloudMade/lib/Proj4\"",
 					"\"$(SRCROOT)/../CloudMade/lib/route-me\"",
 				);
-				OTHER_LDFLAGS = "";
 				PRODUCT_NAME = "$(TARGET_NAME)";
-				TEST_HOST = "$(BUNDLE_LOADER)";
 				WRAPPER_EXTENSION = octest;
 			};
 			name = Release;
 		};
 		22948D8C16A5401D00AD8229 /* Debug */ = {
 			isa = XCBuildConfiguration;
-			baseConfigurationReference = 221D8877189EFA8F003C9A3D /* Config.xcconfig */;
+			baseConfigurationReference = 8EE4C3E1A40445EF974DC79F /* Pods.xcconfig */;
 			buildSettings = {
 				CLANG_WARN_CONSTANT_CONVERSION = YES;
 				CLANG_WARN_ENUM_CONVERSION = YES;
@@ -1323,7 +1291,6 @@
 				GCC_PRECOMPILE_PREFIX_HEADER = YES;
 				GCC_PREFIX_HEADER = "NavigationKit/NavigationKit-Prefix.pch";
 				IPHONEOS_DEPLOYMENT_TARGET = 5.1;
-				OTHER_LDFLAGS = "-ObjC";
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SKIP_INSTALL = YES;
 			};
@@ -1331,7 +1298,7 @@
 		};
 		22948D8D16A5401D00AD8229 /* Release */ = {
 			isa = XCBuildConfiguration;
-			baseConfigurationReference = 221D8877189EFA8F003C9A3D /* Config.xcconfig */;
+			baseConfigurationReference = 8EE4C3E1A40445EF974DC79F /* Pods.xcconfig */;
 			buildSettings = {
 				CLANG_WARN_CONSTANT_CONVERSION = YES;
 				CLANG_WARN_ENUM_CONVERSION = YES;
@@ -1340,7 +1307,6 @@
 				GCC_PRECOMPILE_PREFIX_HEADER = YES;
 				GCC_PREFIX_HEADER = "NavigationKit/NavigationKit-Prefix.pch";
 				IPHONEOS_DEPLOYMENT_TARGET = 5.1;
-				OTHER_LDFLAGS = "-ObjC";
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SKIP_INSTALL = YES;
 			};
@@ -1348,7 +1314,7 @@
 		};
 		22948D9016A5401D00AD8229 /* Debug */ = {
 			isa = XCBuildConfiguration;
-			baseConfigurationReference = 221D8877189EFA8F003C9A3D /* Config.xcconfig */;
+			baseConfigurationReference = 8EE4C3E1A40445EF974DC79F /* Pods.xcconfig */;
 			buildSettings = {
 				CLANG_WARN_CONSTANT_CONVERSION = YES;
 				CLANG_WARN_ENUM_CONVERSION = YES;
@@ -1368,7 +1334,7 @@
 		};
 		22948D9116A5401D00AD8229 /* Release */ = {
 			isa = XCBuildConfiguration;
-			baseConfigurationReference = 221D8877189EFA8F003C9A3D /* Config.xcconfig */;
+			baseConfigurationReference = 8EE4C3E1A40445EF974DC79F /* Pods.xcconfig */;
 			buildSettings = {
 				CLANG_WARN_CONSTANT_CONVERSION = YES;
 				CLANG_WARN_ENUM_CONVERSION = YES;
@@ -1388,7 +1354,7 @@
 		};
 		22EF61AA16898C0100C35C88 /* Debug */ = {
 			isa = XCBuildConfiguration;
-			baseConfigurationReference = 221D8877189EFA8F003C9A3D /* Config.xcconfig */;
+			baseConfigurationReference = 8EE4C3E1A40445EF974DC79F /* Pods.xcconfig */;
 			buildSettings = {
 				DSTROOT = /tmp/LibGeocoding.dst;
 				GCC_PRECOMPILE_PREFIX_HEADER = YES;
@@ -1400,7 +1366,6 @@
 					"\"$(SRCROOT)/../CloudMade/lib/Proj4\"",
 					"\"$(SRCROOT)/../CloudMade/lib/route-me\"",
 				);
-				OTHER_LDFLAGS = "-ObjC";
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SKIP_INSTALL = YES;
 			};
@@ -1408,7 +1373,7 @@
 		};
 		22EF61AB16898C0100C35C88 /* Release */ = {
 			isa = XCBuildConfiguration;
-			baseConfigurationReference = 221D8877189EFA8F003C9A3D /* Config.xcconfig */;
+			baseConfigurationReference = 8EE4C3E1A40445EF974DC79F /* Pods.xcconfig */;
 			buildSettings = {
 				DSTROOT = /tmp/LibGeocoding.dst;
 				GCC_PRECOMPILE_PREFIX_HEADER = YES;
@@ -1420,7 +1385,6 @@
 					"\"$(SRCROOT)/../CloudMade/lib/Proj4\"",
 					"\"$(SRCROOT)/../CloudMade/lib/route-me\"",
 				);
-				OTHER_LDFLAGS = "-ObjC";
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SKIP_INSTALL = YES;
 			};
@@ -1428,7 +1392,7 @@
 		};
 		22EF61AD16898C0100C35C88 /* Debug */ = {
 			isa = XCBuildConfiguration;
-			baseConfigurationReference = 221D8877189EFA8F003C9A3D /* Config.xcconfig */;
+			baseConfigurationReference = 8EE4C3E1A40445EF974DC79F /* Pods.xcconfig */;
 			buildSettings = {
 				FRAMEWORK_SEARCH_PATHS = (
 					"\"$(SDKROOT)/Developer/Library/Frameworks\"",
@@ -1451,7 +1415,7 @@
 		};
 		22EF61AE16898C0100C35C88 /* Release */ = {
 			isa = XCBuildConfiguration;
-			baseConfigurationReference = 221D8877189EFA8F003C9A3D /* Config.xcconfig */;
+			baseConfigurationReference = 8EE4C3E1A40445EF974DC79F /* Pods.xcconfig */;
 			buildSettings = {
 				FRAMEWORK_SEARCH_PATHS = (
 					"\"$(SDKROOT)/Developer/Library/Frameworks\"",

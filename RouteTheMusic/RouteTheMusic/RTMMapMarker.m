@@ -7,7 +7,7 @@
 //
 
 #import "RTMMapMarker.h"
-#import <RMMarkerManager.h>
+//#import <RMMarkerManager.h>
 
 @interface RTMMapMarker ()
 
